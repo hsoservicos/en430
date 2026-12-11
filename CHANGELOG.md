@@ -12,6 +12,14 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ## [Não lançado]
 
+### Adicionado
+
+- **BMAD Method 6.12.4 e Riaworks Waves** instalados para elaborar as aplicações Web com agentes
+  (Claude Code e OpenCode): `_bmad/` (módulos `core` e `bmm`, em Português do Brasil), 61 skills
+  (50 BMAD + 11 Waves), hooks do Waves em `.claude/settings.json` e guia em
+  `docs/ferramentas/BMAD_E_WAVES.md`. `.gitignore` passa a ignorar `.claude/worktrees/` e
+  `.claude/settings.local.json`.
+
 ### Corrigido
 
 - **Banco canônico de 495 questões (achado P2) e cópias com prefixo no sorteio (complemento do P1)**:

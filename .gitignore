@@ -74,3 +74,12 @@ sistema_avaliacao/php/avaliacao_test_int.db
 *.bak
 *.orig
 *.exe
+.waves/loop/runs/
+.waves/loop/cache/
+.waves/loop/policy.toml
+_bmad/render/
+_waves/custom/*.user.toml
+
+# Agentes de código — sobrescritas pessoais/locais (configs compartilhadas ficam versionadas)
+.claude/settings.local.json
+.claude/worktrees/

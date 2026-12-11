@@ -35,6 +35,12 @@
 > estudantes ou informações comerciais do projeto. O exemplar assinado não é versionado neste
 > repositório público.
 
+## 🤖 Ferramentas de desenvolvimento
+
+| Documento | Descrição |
+|-----------|-----------|
+| [**BMAD_E_WAVES.md**](ferramentas/BMAD_E_WAVES.md) | **BMAD 6.12.4 + Riaworks Waves:** instalação, fluxo de uso para aplicações Web, pré-requisitos e regras do projeto que continuam valendo |
+
 ## 🚀 Deploy
 
 | Documento | Conteúdo |
