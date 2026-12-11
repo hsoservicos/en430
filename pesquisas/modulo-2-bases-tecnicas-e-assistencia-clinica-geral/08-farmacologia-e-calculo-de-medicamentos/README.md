@@ -8,7 +8,7 @@
 | Prioridade | Alta |
 | Cobertura atual no projeto | 🟪 parcial reaproveitável (conteúdo dos módulos 4 e 5 do banco atual) |
 | Pré-requisitos | 01, 03, 07 |
-| Status | 🟪 Em revisão (7 entregáveis + banco de imagens; fontes de alta vigilância e diluição a conferir) |
+| Status | 🟪 Em revisão (7 entregáveis + banco de imagens; fontes de alta vigilância e diluição dependem de Q1; pacote de validação em `validacao/`) |
 
 ## 1. Escopo na ementa
 
@@ -27,11 +27,11 @@ unidade, arredondamento e conferência explícitos.
 | 1 | Farmacocinética | 6 | 24 | Absorção, distribuição, metabolismo, excreção | Aplicação ao horário e via |
 | 2 | Farmacodinâmica | 5 | 18 | Receptor, agonista, antagonista, dose-resposta | Efeito esperado x adverso |
 | 3 | Vias de administração | 9 | 36 | Oral, sublingual, tópica, ID, SC, IM, EV | Técnica e sítios |
-| 4 | Os "certos" | 7 | 30 | Paciente, medicamento, dose, via, hora, registro; dupla checagem | **Bloqueada por F5** |
+| 4 | Os "certos" | 7 | 30 | Nove certos (ANVISA): paciente, medicamento, via, hora, dose, registro, orientação, forma, resposta; dupla checagem | Desbloqueada em 2026-12-11 (F5 🟢) |
 | 5 | Cálculo de doses | 12 | 56 | Regra de três, unidades, transformações | Progressão de dificuldade |
 | 6 | Diluição e rediluição | 6 | 30 | Concentração, solvente, reconstituição | **Bloqueada por F15** |
 | 7 | Gotejamento e infusão | 6 | 30 | Gotas/min, mL/h, bomba de infusão | **Fator do equipo + F16** |
-| 8 | Classes terapêuticas | 9 | 34 | Analgésicos, antibióticos, anti-hipertensivos, hipoglicemiantes, etc. | **Bloqueada por F12/F13** |
+| 8 | Classes terapêuticas | 9 | 34 | Analgésicos, antibióticos, anti-hipertensivos, hipoglicemiantes, etc. | Desbloqueada em 2026-12-11 (RENAME 2024; bula conferida por item) |
 | 9 | Reações adversas e interações | 5 | 18 | RAM, notificação, interação medicamentosa | Farmacovigilância (F7) |
 | 10 | Medicamentos de alta vigilância | 3 | 14 | Potencial de dano, dupla checagem, rotulagem | **Bloqueada por F8** |
 | 11 | Administração segura e descarte | 2 | 10 | Preparo, assepsia, descarte de perfurocortante | NR-32 e PGRSS |
@@ -75,7 +75,7 @@ unidade, arredondamento e conferência explícitos.
 - [x] Materiais e recursos indicados.
 - [x] Banco de imagens licenciadas criado (RM-04).
 - [x] Riscos de desatualização anotados.
-- [ ] F5, F7, F8, F12, F13, F15 e F16 conferidas.
+- [ ] F5, F7, F8, F12, F13, F15 e F16 conferidas. **Parcial em 2026-12-11:** F5, F7, F12 e F13 conferidas; F8, F15 e F16 dependem da instituição (Q1).
 - [ ] Validação por enfermeiro e educador.
 
 
@@ -85,3 +85,4 @@ unidade, arredondamento e conferência explícitos.
 |------|-------|-----------|
 | 2026-11-21 | Ficha criada | Escopo proposto; aguardando confirmação para iniciar a pesquisa |
 | 2026-11-23 | Pesquisa | 7 entregáveis + banco de imagens; U4, U6, U7, U8 e U10 marcadas como bloqueadas até as fontes pendentes |
+| 2026-12-11 | Fontes | F5 (nove certos, cartaz ANVISA/GGTES), F7 (VigiMed), F12 (RENAME 2024) e F13 (Bulário) conferidas; U4 e U8 desbloqueadas; U6, U7 e U10 seguem bloqueadas por Q1; pacote de validação criado |

@@ -28,8 +28,8 @@
 **Próxima matéria sugerida:** `09 — Nutrição e Dietética` (Módulo II, prioridade Média) — 01, 03,
 04, 05, 07 e 08 estão em revisão. Nenhuma pesquisa é iniciada sem confirmação explícita.
 
-**Bloqueio novo:** a 08 depende de fontes institucionais (lista de "certos", medicamentos de alta
-vigilância, protocolo de diluição). Cinco unidades estão marcadas como bloqueadas.
+**Bloqueio:** a 08 depende de fontes institucionais (medicamentos de alta vigilância, protocolo de
+diluição, manual da bomba). Em 2026-12-11, U4 e U8 foram desbloqueadas; seguem bloqueadas U6, U7 e U10.
 
 ---
 
@@ -52,9 +52,9 @@ vigilância, protocolo de diluição). Cinco unidades estão marcadas como bloqu
 |:-:|---------|:------:|:------:|:-------------:|:-------------:|:---------:|-----------|
 | 01 | [Anatomia e Fisiologia Humana](modulo-1-fundamentos-basicos-e-saude-coletiva/01-anatomia-e-fisiologia-humana/) | Alta | 🟪 | 2026-11-21 | 2026-11-21 | 7 | Validação por enfermeiro e educador |
 | 02 | [Microbiologia e Parasitologia](modulo-1-fundamentos-basicos-e-saude-coletiva/02-microbiologia-e-parasitologia/) | Média | ⬜ | — | — | 0 | — |
-| 03 | [Biossegurança e Controle de Infecção (CCIH)](modulo-1-fundamentos-basicos-e-saude-coletiva/03-biosseguranca-e-controle-de-infeccao-ccih/) | Alta | 🟪 | 2026-11-23 | 2026-11-23 | 6 | Validação por enfermeiro e educador |
+| 03 | [Biossegurança e Controle de Infecção (CCIH)](modulo-1-fundamentos-basicos-e-saude-coletiva/03-biosseguranca-e-controle-de-infeccao-ccih/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 6 | Validação por enfermeiro e educador (pacote não enviado); texto consolidado da NR-1 |
 | 04 | [Políticas Públicas de Saúde e SUS](modulo-1-fundamentos-basicos-e-saude-coletiva/04-politicas-publicas-de-saude-e-sus/) | Alta | 🟪 | 2026-11-23 | 2026-11-23 | 6 | Validação por enfermeiro e educador |
-| 05 | [Ética, Bioética e Legislação em Enfermagem](modulo-1-fundamentos-basicos-e-saude-coletiva/05-etica-bioetica-e-legislacao-em-enfermagem/) | Alta | 🟪 | 2026-11-23 | 2026-11-23 | 6 | Validação por enfermeiro e educador |
+| 05 | [Ética, Bioética e Legislação em Enfermagem](modulo-1-fundamentos-basicos-e-saude-coletiva/05-etica-bioetica-e-legislacao-em-enfermagem/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 6 | Validação por enfermeiro e educador (pacote criado, não enviado) |
 | 06 | [Psicologia Aplicada à Saúde e Humanização](modulo-1-fundamentos-basicos-e-saude-coletiva/06-psicologia-aplicada-a-saude-e-humanizacao/) | Média | ⬜ | — | — | 0 | — |
 
 ---
@@ -63,8 +63,8 @@ vigilância, protocolo de diluição). Cinco unidades estão marcadas como bloqu
 
 | # | Matéria | Prior. | Status | Confirmada em | Atualizado em | Artefatos | Pendência |
 |:-:|---------|:------:|:------:|:-------------:|:-------------:|:---------:|-----------|
-| 07 | [Fundamentos e Semiotécnica de Enfermagem](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/07-fundamentos-e-semiotecnica-de-enfermagem/) | Alta | 🟪 | 2026-11-23 | 2026-11-23 | 6 | Validação humana; fontes ⚪ a abrir; deduplicação bloqueada |
-| 08 | [Farmacologia e Cálculo de Medicamentos](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/08-farmacologia-e-calculo-de-medicamentos/) | Alta | 🟪 | 2026-11-23 | 2026-11-23 | 7 | F5, F8, F12, F13, F15 e F16 (institucionais); validação humana |
+| 07 | [Fundamentos e Semiotécnica de Enfermagem](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/07-fundamentos-e-semiotecnica-de-enfermagem/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 6 | Validação humana (pacote criado, não enviado); F7 (anexos), F17 e F18 ⚪; deduplicação |
+| 08 | [Farmacologia e Cálculo de Medicamentos](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/08-farmacologia-e-calculo-de-medicamentos/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 7 | F8, F15 e F16 (institucionais, Q1) bloqueiam U6, U7 e U10; validação humana (pacote criado, não enviado) |
 | 09 | [Nutrição e Dietética](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/09-nutricao-e-dietetica/) | Média | ⬜ | — | — | 0 | — |
 | 10 | [Enfermagem em Clínica Médica](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/10-enfermagem-em-clinica-medica/) | Alta | ⬜ | — | — | 0 | — |
 
@@ -149,3 +149,6 @@ artefatos — é medido à parte (nº de imagens, licenças e unidades cobertas)
 | 2026-11-23 | — | Ilustração | Banco da 07 criado (7 imagens: U2, U6, U7, U9); total do acervo em 33 imagens |
 | 2026-11-23 | 07 | Fontes | F3, F11, F13 e F16 conferidas e registradas (COFEN 736/2024, Diretriz SBC 2020, guia LPP 2019, Protocolo ANVISA 2025); F18 remanejada para o laboratório de referência |
 | 2026-11-23 | 08 | Pesquisa | 7 entregáveis produzidos (11 unidades, 70h, 300 itens especificados) e banco com 4 imagens; status 🟪 com 5 unidades bloqueadas |
+| 2026-12-11 | 03, 05, 07, 08 | Fontes | 13 fontes ⚪ do MVP reabertas nos sítios oficiais: 10 passam a 🟢 ou 🔵 (03 F10, F20; 05 F11, F22; 07 F6, F19; 08 F5, F7, F12, F13) e 3 ficam parciais (03 F11, 07 F7, 07 F17). Nova fonte 07 F20 (Res. COFEN 787/2025) |
+| 2026-12-11 | 08 | Fontes | F5 fixada nos nove certos da ANVISA; U4 e U8 desbloqueadas; U6, U7 e U10 seguem bloqueadas por Q1 |
+| 2026-12-11 | 05, 07, 08 | Pacote de validação | `validacao/README.md` criado nas três matérias (8, 8 e 9 arquivos; 917, 891 e 879 linhas); envio pendente de designação; prazo de 15 dias corridos a partir do envio; status segue 🟪 |

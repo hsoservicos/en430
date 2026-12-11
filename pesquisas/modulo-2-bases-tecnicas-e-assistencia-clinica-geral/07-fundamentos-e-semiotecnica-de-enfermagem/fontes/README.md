@@ -1,6 +1,6 @@
 # Fontes — 07 Fundamentos e Semiotécnica de Enfermagem
 
-**Consulta:** 2026-11-23 · **Responsável:** pesquisa assistida (revisão humana pendente)
+**Consulta:** 2026-11-23 (fontes ⚪ reabertas em 2026-12-11) · **Responsável:** pesquisa assistida (revisão humana pendente)
 **Regra:** autor/órgão, data, **status de vigência** e link. Conteúdo de terceiros é **citado e
 parafraseado**, nunca copiado integralmente ([RM-02](../../../../docs/RM-02_PRECISAO_DIDATICA_E_VERACIDADE.md)).
 
@@ -31,8 +31,8 @@ parafraseado**, nunca copiado integralmente ([RM-02](../../../../docs/RM-02_PREC
 | # | Fonte | Órgão | Data | Status | Uso |
 |:-:|-------|-------|------|--------|-----|
 | F5 | RDC ANVISA nº 36/2013 — ações de segurança do paciente | ANVISA | 2013 | 🟢 vigente com alterações (matéria 03) | Citação e paráfrase |
-| F6 | Portaria MS/GM nº 529/2013 — Programa Nacional de Segurança do Paciente | MS | 2013 | ⚪ conferir texto consolidado | Citação |
-| F7 | Protocolos de Segurança do Paciente do MS (identificação, higiene, cirurgia segura, medicação, quedas, úlcera) | MS/Fiocruz | 2013 | ⚪ abrir cada protocolo usado | Paráfrase com citação |
+| F6 | Portaria MS/GM nº 529/2013 — Programa Nacional de Segurança do Paciente | MS | 01/04/2013 | 🟢 texto original aberto em 2026-12-11 (Saúde Legis, sem nota de revogação); ⚪ conferir a redação da Portaria de Consolidação nº 5/2017 antes de citar artigo | Citação |
+| F7 | Protocolos Básicos de Segurança do Paciente do MS (identificação, higiene, cirurgia segura, medicação, quedas, úlcera) | MS/ANVISA/Fiocruz | Portarias MS/GM 1.377/2013 e 2.095/2013 | 🟢 Portaria 2.095/2013 aberta em 2026-12-11 (aprova quedas, identificação e medicação); ⚪ abrir a 1.377/2013 e o texto de cada protocolo usado (os anexos não estão na página do Saúde Legis) | Paráfrase com citação |
 | F8 | RDC ANVISA nº 15/2012 — processamento de produtos para saúde | ANVISA | 2012 | 🟢 vigente, em revisão (matéria 03) | Citação |
 | F9 | NR-32 — segurança e saúde no trabalho em serviços de saúde | MTE | atualizada | 🟢 vigente (matéria 03) | Citação |
 | F10 | RDC ANVISA nº 222/2018 — gerenciamento de resíduos (PGRSS) | ANVISA | 2018 | 🟢 vigente (matéria 03) | Citação |
@@ -52,9 +52,10 @@ parafraseado**, nunca copiado integralmente ([RM-02](../../../../docs/RM-02_PREC
 |:-:|-------|-------|------|--------|-----|
 | F15 | Manual de higienização das mãos / precauções | ANVISA | — | 🟢 núcleo verificado na matéria 03 | Citação |
 | F16 | Protocolo 3 — Prevenção de infecção do trato urinário relacionada a cateter vesical de demora (ITU-AC), v. 1 | ANVISA (GVIMS/GGTES) | 2025; Nota Técnica 11/2025 | 🟢 **conferido em 2026-11-23**: sistema fechado, bolsa abaixo da bexiga, troca do sistema em desconexão ou quebra de técnica | Técnica e complicações |
-| F17 | Diretriz de terapia compressiva e coberturas | Sociedade científica | — | ⚪ conferir edição | Escolha de cobertura |
+| F17 | Diretriz de terapia compressiva e coberturas | Sociedade científica | — | ⚪ conferir edição (não localizada); o **limite de escopo** passa a vir de F20 | Escolha de cobertura (conteúdo do enfermeiro) |
 | F18 | Manual de coleta, acondicionamento e transporte do **laboratório de referência da instituição** (não há manual nacional único) | Instituição / laboratório local | a definir | ⚪ **depende de Q1**: os exemplos encontrados são municipais (Campinas v03/2026, Curitiba 2024, Ceará 2024) e não valem como norma do curso | Técnica e segurança |
-| F19 | Resolução COFEN sobre administração de medicamentos e checagem | COFEN | — | ⚪ conferir número e vigência | Limite de escopo |
+| F19 | Checagem da prescrição e registro da administração — Parecer COFEN 14/2024/CAMTEC/CTLNENF e Parecer COFEN 11/2026/Câmaras Técnicas | COFEN | 2024; 29/01/2026 | 🔵 orientação técnica (parecer, não resolução). **Não há resolução COFEN específica**: a base normativa é F3 (Res. 736/2024). Conferido em 2026-12-11 | Limite de escopo; checagem imediata, não no fim do plantão |
+| F20 | Resolução COFEN nº 787/2025 — atuação da equipe de enfermagem em lesões cutâneas (revoga a Res. 567/2018) | COFEN | 21/08/2025 | 🟢 vigente (aberta em 2026-12-11). Enfermeiro seleciona, indica e prescreve coberturas (art. 4º); técnico cuida "conforme prescrição e supervisão do enfermeiro"; auxiliar faz curativos simples | Limite de escopo em U10 |
 
 ## 5. Marco legal do SUS (contexto do cuidado)
 
@@ -76,6 +77,16 @@ parafraseado**, nunca copiado integralmente ([RM-02](../../../../docs/RM-02_PREC
 | F16 | Protocolo 3 — Prevenção de ITU-AC (ANVISA, 2025) | <https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/publicacoes/Protocolo3PrevenodeITUFINAL.pdf> |
 | F16 | Nota Técnica GVIMS/GGTES/DIRE3/ANVISA nº 11/2025 | <https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/notas-tecnicas/notas-tecnicas-vigentes/nota-tecnica-11_2025-implementacao-protocolos-de-iras-gvims.pdf> |
 
+## Links conferidos em 2026-12-11
+
+| # | Documento | Link |
+|:-:|-----------|------|
+| F6 | Portaria MS/GM 529/2013 (Saúde Legis) | <https://bvsms.saude.gov.br/bvs/saudelegis/gm/2013/prt0529_01_04_2013.html> |
+| F7 | Portaria MS/GM 2.095/2013 — Protocolos Básicos (Saúde Legis) | <https://bvsms.saude.gov.br/bvs/saudelegis/gm/2013/prt2095_24_09_2013.html> |
+| F19 | Parecer COFEN 14/2024/CAMTEC/CTLNENF (PDF) | <https://cofen.gov.br/wp-content/uploads/2025/02/PARECER-14-2024-COFEN-CAMTEC-CTLNENF.pdf> |
+| F19 | Parecer COFEN 11/2026/Câmaras Técnicas | <https://www.cofen.gov.br/parecer-no-11-2026-camaras-tecnicas-de-enfermagem/> |
+| F20 | Resolução COFEN 787/2025 | <https://www.cofen.gov.br/resolucao-cofen-no-787-de-21-de-agosto-de-2025> |
+
 ---
 
 ## Pendências de verificação (bloqueiam publicação, não a pesquisa)
@@ -86,8 +97,10 @@ parafraseado**, nunca copiado integralmente ([RM-02](../../../../docs/RM-02_PREC
 | ~~F11~~ | **Resolvido em 2026-11-23.** Diretriz SBC 2020: manguito 22–26 cm (adulto pequeno), 27–34 cm (adulto), 35–44 cm (adulto grande); 5 min sentado, braço na altura do coração | — |
 | ~~F13~~ | **Resolvido em 2026-11-23.** Guia PT-BR 2019/2020: estágios 1 a 4, não classificável e lesão tissular profunda | — |
 | ~~F16~~ | **Resolvido em 2026-11-23.** Protocolo ANVISA 2025 (ITU-AC, v. 1) | — |
-| F7 | Escolher e abrir os protocolos do MS realmente usados nas unidades | 2026-12-06 |
-| F17, F19 | Abrir diretriz de coberturas e resolução de medicação/checagem | 2026-12-08 |
+| F7 | Abrir a Portaria 1.377/2013 e o texto de cada protocolo usado nas unidades (2.095/2013 conferida em 2026-12-11) | na revisão humana |
+| F6 | Conferir a redação consolidada (PC nº 5/2017) se algum item citar artigo | na revisão humana |
+| F17 | Localizar a diretriz de coberturas (opcional: o escopo já está em F20) | na revisão humana |
+| ~~F19~~ | **Resolvido em 2026-12-11.** Não existe resolução COFEN própria; usar F3 + Pareceres 14/2024 e 11/2026 | — |
 | F18 | Definir o laboratório de referência (Q1) e adotar o manual dele | com Q1 |
 
 **Regra de uso:** item de avaliação que dependa de F3, F7, F11, F13 ou F16–F19 **não** vai para

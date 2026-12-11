@@ -85,3 +85,4 @@ classificar por unidade e Bloom, corrigir erros e completar lacunas (ex.: LPP, r
 | 2026-11-21 | Ficha criada | Escopo proposto; aguardando confirmação para iniciar a pesquisa |
 | 2026-11-23 | Pesquisa | 6 entregáveis produzidos (fontes + 5 artefatos) e banco de imagens com 7 ativos; 400 itens especificados; status 🟪 |
 | 2026-11-23 | Fontes | Núcleo normativo herdado e declarado 🟢 (01/03/04/05); fontes novas de semiotécnica marcadas ⚪ até abertura e conferência; deduplicação bloqueada por falta de acesso ao banco |
+| 2026-12-11 | Fontes | F6 e F7 (Portarias 529/2013 e 2.095/2013) abertas; F19 resolvida (não há resolução COFEN própria: F3 + Pareceres 14/2024 e 11/2026); F20 nova (Res. COFEN 787/2025, lesões cutâneas); F17 e anexos dos protocolos seguem ⚪; pacote de validação criado |

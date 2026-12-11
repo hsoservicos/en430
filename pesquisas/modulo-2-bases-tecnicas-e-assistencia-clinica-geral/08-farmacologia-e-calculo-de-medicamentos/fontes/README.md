@@ -1,6 +1,6 @@
 # Fontes — 08 Farmacologia e Cálculo de Medicamentos
 
-**Consulta:** 2026-11-23 · **Responsável:** pesquisa assistida (revisão humana pendente)
+**Consulta:** 2026-11-23 (fontes ⚪ reabertas em 2026-12-11) · **Responsável:** pesquisa assistida (revisão humana pendente)
 **Regra:** autor/órgão, data, **status de vigência** e link. Conteúdo de terceiros é citado e
 parafraseado ([RM-02](../../../../docs/RM-02_PRECISAO_DIDATICA_E_VERACIDADE.md)).
 
@@ -26,9 +26,9 @@ parafraseado ([RM-02](../../../../docs/RM-02_PRECISAO_DIDATICA_E_VERACIDADE.md))
 
 | # | Fonte | Órgão | Data | Status | Uso |
 |:-:|-------|-------|------|--------|-----|
-| F5 | Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (PNSP) | MS/Fiocruz | 2013 | ⚪ abrir e conferir a lista de "certos" adotada | Base dos "certos" |
+| F5 | Protocolo de Segurança na Prescrição, Uso e Administração de Medicamentos (PNSP), aprovado pela Portaria MS/GM 2.095/2013 | MS/ANVISA/Fiocruz | 24/09/2013 | 🟢 lista conferida em 2026-12-11 no cartaz oficial ANVISA/GGTES "Práticas seguras para prevenção de erros na administração de medicamentos": **nove certos** — paciente, medicamento, via, hora, dose, documentação (registro), razão/orientação, forma e resposta. ⚪ O anexo integral do protocolo não foi aberto | Base dos "certos" |
 | F6 | RDC ANVISA nº 36/2013 — segurança do paciente | ANVISA | 2013 | 🟢 vigente com alterações (matéria 03) | Citação |
-| F7 | Notificação de eventos adversos / farmacovigilância (VigiMed) | ANVISA | vigente | ⚪ conferir fluxo no portal da ANVISA | Fluxo de notificação |
+| F7 | Notificação de eventos adversos / farmacovigilância (VigiMed) | ANVISA | página gov.br modificada em 15/12/2025 | 🟢 conferido em 2026-12-11: VigiMed recebe suspeitas de eventos adversos de **medicamentos e vacinas** (cidadãos, profissionais, detentores de registro, patrocinadores); outros produtos e queixa técnica vão pela página de Notificações da ANVISA. ⚪ Responsável local depende de Q1 | Fluxo de notificação |
 | F8 | Lista de medicamentos potencialmente perigosos (alta vigilância) | ISMP / protocolo institucional | — | ⚪ **não há lista nacional única**; adotar a da instituição | U10 inteira depende disso |
 | F9 | NR-32 — segurança no trabalho em serviços de saúde | MTE | atualizada | 🟢 vigente (matéria 03) | Descarte e exposição |
 | F10 | RDC ANVISA nº 222/2018 — PGRSS | ANVISA | 2018 | 🟢 vigente (matéria 03) | Descarte de resíduos |
@@ -38,8 +38,8 @@ parafraseado ([RM-02](../../../../docs/RM-02_PRECISAO_DIDATICA_E_VERACIDADE.md))
 | # | Fonte | Órgão/autor | Data | Status | Uso |
 |:-:|-------|-------------|------|--------|-----|
 | F11 | Farmacologia aplicada à enfermagem — referência de ensino | Literatura de enfermagem | — | 🔵 apoio (não normativo) | Síntese de farmacocinética e farmacodinâmica |
-| F12 | Formulário Terapêutico Nacional / RENAME vigente | MS | vigente | ⚪ conferir a edição vigente no portal do MS | Classes e nomes padronizados |
-| F13 | Bulário/rotulagem aprovada pela ANVISA para cada medicamento usado em item | ANVISA | — | ⚪ conferir bula aprovada antes de citar efeito ou RAM | Efeitos e reações |
+| F12 | Formulário Terapêutico Nacional / RENAME vigente | MS | RENAME 2024 | 🟢 edição mais recente listada no portal do MS em 2026-12-11 (sem edição 2025/2026). ⚪ Portaria GM/MS 6.324/2024 citada por fonte secundária, não aberta | Classes e nomes padronizados |
+| F13 | Bulário/rotulagem aprovada pela ANVISA para cada medicamento usado em item | ANVISA | — | 🟢 sistema conferido em 2026-12-11: <https://consultas.anvisa.gov.br/#/bulario/>. Regra de processo: abrir a bula de cada medicamento antes de citar efeito ou RAM em item | Efeitos e reações |
 
 ## 4. Cálculo, diluição e infusão
 
@@ -68,14 +68,26 @@ arredonda por conta própria.
 
 ---
 
+## Links conferidos em 2026-12-11
+
+| # | Documento | Link |
+|:-:|-----------|------|
+| F5 | Portaria MS/GM 2.095/2013 (Saúde Legis) | <https://bvsms.saude.gov.br/bvs/saudelegis/gm/2013/prt2095_24_09_2013.html> |
+| F5 | Cartaz ANVISA/GGTES — nove certos | <https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/servicosdesaude/cartazes/cartaz_12-ggtes_web.pdf/@@download/file> |
+| F7 | Serviço gov.br — notificar no VigiMed | <https://www.gov.br/pt-br/servicos/notificar-eventos-adversos-de-medicamentos-e-vacinas-no-vigimed> |
+| F12 | RENAME — publicações do MS | <https://www.gov.br/saude/pt-br/composicao/sectics/rename/publicacoes> |
+| F13 | Bulário Eletrônico (página e sistema) | <https://www.gov.br/anvisa/pt-br/sistemas/bulario-eletronico> · <https://consultas.anvisa.gov.br/#/bulario/> |
+
+---
+
 ## Pendências de verificação
 
 | Item | O que falta | Prazo |
 |------|-------------|-------|
-| F5 | Abrir o protocolo do MS e fixar **uma** lista de "certos" | 2026-12-06 |
+| ~~F5~~ | **Resolvido em 2026-12-11.** Nove certos da ANVISA (ver tabela). Atenção: o Parecer COFEN 11/2026 cita "13 certos" (Souza et al., 2025), que é literatura, não norma | — |
 | F8 | Adotar a lista de alta vigilância da instituição (Q1) | 2026-12-06 |
-| F7 | Confirmar o fluxo de notificação (VigiMed) e o responsável local | 2026-12-08 |
-| F12, F13 | Conferir RENAME vigente e bulas dos medicamentos citados | 2026-12-08 |
+| F7 | Fluxo VigiMed conferido em 2026-12-11; falta o responsável local (NSP da instituição) | com Q1 |
+| F12, F13 | RENAME 2024 e Bulário conferidos em 2026-12-11; conferir a bula de cada medicamento ao redigir o item | ao redigir |
 | F15, F16 | Protocolo de diluição e manual do dispositivo | com Q1 |
 
 **Consequência:** U10 (alta vigilância) e parte de U5–U7 **não vão para produção** antes de F5, F8,

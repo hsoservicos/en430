@@ -35,6 +35,10 @@
 - Os **200 itens** existem como especificação, não como questões redigidas.
 - Os **materiais** estão propostos, não produzidos.
 - Links marcados ⚪ em `fontes/README.md` (F10, F11, F20) e a reabertura de F1/F8/F9 no Planalto.
+  **Atualização 2026-12-11:** F10 e F20 conferidas (🟢). F11 ficou parcial: a nova redação do
+  cap. 1.5 da NR-1 (fatores de risco psicossociais) está em vigor desde 26/05/2026, mas o texto
+  consolidado não abriu (404). O prazo de 2026-12-08 venceu sem envio: contar 15 dias a partir do
+  envio real.
 - A confirmação de que a CP 1.371/2025 gerou RDC publicada após a consulta.
 
 Se o parecer for favorável, a etapa seguinte é produzir itens e materiais — com **nova rodada** de

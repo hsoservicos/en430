@@ -2,7 +2,8 @@
 
 **Alvo:** 300 itens · **Status:** 🟪 especificação em revisão · **Data:** 2026-11-23
 
-> **Trava:** U4 e U10 ficam **bloqueadas** até F5 e F8 serem conferidas; U6 e U7, até F15 e F16. Os
+> **Trava:** U10 fica **bloqueada** até F8 ser conferida; U6 e U7, até F15 e F16. U4 foi liberada em
+> 2026-12-11 (F5: nove certos da ANVISA), sujeita à validação humana. Os
 > exemplares abaixo das unidades bloqueadas são **modelos de formato**, não itens liberados.
 
 ---
@@ -43,7 +44,7 @@ a dose é igual". **Evidência:** justificativa citando absorção e primeira pa
 sítio com massa muscular suficiente. **Distratores:** agulha ID curta; seringa de insulina.
 **Evidência:** bandeja montada e justificada. *Depende de F15 para calibre exato.*
 
-### Ex. A3 · U4 · An · **bloqueado por F5**
+### Ex. A3 · U4 · An · liberado em 2026-12-11 (F5 🟢)
 **Enunciado.** Prescrição: "Dipirona 1 g EV 6/6 h". No posto há ampolas de 500 mg/2 mL. Qual é a
 falha a apontar **antes** de administrar?
 
