@@ -14,6 +14,13 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Corrigido
 
+- **Questão repetida na mesma prova** (achado P1 da auditoria de 2026-12-11): o sorteio evitava
+  repetir o **ID**, mas o banco de produção tem o mesmo enunciado em vários registros (2.803
+  registros para ~495 enunciados). Agora `selecionarQuestoesUnicas()` agrupa por enunciado
+  normalizado (`chaveEnunciado()`: espaços e caixa), sorteia um registro por enunciado e trata como
+  respondido o **enunciado**, não só o ID. A prova pode ter menos de 20 questões se o filtro tiver
+  menos de 20 enunciados únicos. 6 testes novos; PHPUnit 192/693 sem falhas.
+
 - **Varredura Trivy da imagem voltou a passar** (falhava desde 2026-11-23): o Dockerfile remove o
   toolchain de compilação mantido pela imagem oficial (`$PHPIZE_DEPS`, `libc6-dev`,
   `linux-libc-dev`) depois de compilar o mbstring e aplica `apt-get upgrade` na base Debian.

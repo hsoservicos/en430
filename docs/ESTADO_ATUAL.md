@@ -113,8 +113,8 @@ expandido por `recriar_questoes.php` (ciclos de 5 a 7 por módulo).
 
 | Item | Valor |
 |------|-------|
-| Casos de teste | **186** (contagem de `public function test*` em `tests/*.php`, 2026-12-11) |
-| Asserções | **485** (execução do PHPUnit em PHP 8.6.0, 2026-12-11, 0 falhas; antes 469) |
+| Casos de teste | **192** (contagem de `public function test*` em `tests/*.php`, 2026-12-11; antes 186) |
+| Asserções | **693** (execução do PHPUnit em PHP 8.6.0, 2026-12-11, 0 falhas; antes 485 — os testes de sorteio repetem 50 vezes) |
 | Framework | PHPUnit 11.x |
 | Arquivos | `AuthTest`, `AvaliacaoTest`, `DatabaseTest`, `FunctionsUtilTest`, `FrontControllerTest`, `FrontControllerDatabaseTest`, `InatividadeTest`, `IntegrationTest` |
 
@@ -122,7 +122,7 @@ expandido por `recriar_questoes.php` (ciclos de 5 a 7 por módulo).
 
 | Item | Valor |
 |------|-------|
-| Questões por avaliação | 20 (aleatórias, sem repetição) |
+| Questões por avaliação | Até 20, aleatórias, **sem repetir enunciado** na mesma prova (correção P1, 2026-12-11; antes evitava só o ID) |
 | Módulos | 10 |
 | Materiais HTML / PDF | 12 / 16 |
 | Links locais verificados | 676 (0 quebrados em 2026-11-21) |

@@ -238,11 +238,11 @@ function handleNovaAvaliacao(): void {
     
     // Montar query com filtro
     if (in_array($dificuldade, ['Fácil', 'Médio', 'Difícil'])) {
-        $sql = "SELECT id FROM questoes WHERE dificuldade = ?";
+        $sql = "SELECT id, texto FROM questoes WHERE dificuldade = ?";
         $params = [$dificuldade];
         $filtroNome = ['Fácil' => '🟢 Fáceis', 'Médio' => '🟡 Médias', 'Difícil' => '🔴 Difíceis'][$dificuldade];
     } else {
-        $sql = "SELECT id FROM questoes";
+        $sql = "SELECT id, texto FROM questoes";
         $params = [];
         $dificuldade = 'todas';
         $filtroNome = 'Todas';
@@ -250,26 +250,19 @@ function handleNovaAvaliacao(): void {
     
     $stmt = $db->prepare($sql);
     $stmt->execute($params);
-    $disponiveis = $stmt->fetchAll(PDO::FETCH_COLUMN);
+    $disponiveis = $stmt->fetchAll(PDO::FETCH_KEY_PAIR);
     
-    // Filtrar não respondidas
-    $naoRespondidas = array_values(array_diff($disponiveis, $respondidasSet));
+    // Sortear sem repetir enunciado (P1): o mesmo texto pode existir em vários IDs.
+    // Enunciados já respondidos só voltam quando todos os elegíveis foram respondidos.
+    $selecionadas = selecionarQuestoesUnicas($disponiveis, $respondidasSet, QUESTOES_POR_AVALIACAO);
     
-    if (empty($naoRespondidas)) {
-        // Se todas já foram respondidas, permitir repetir
-        $naoRespondidas = $disponiveis;
-    }
-    
-    if (empty($naoRespondidas)) {
+    if (empty($selecionadas)) {
         flash('erro', "❌ Não há questões {$filtroNome} disponíveis. Tente outro nível.");
         redirect('painel');
+        return;
     }
-    
-    // Selecionar questões aleatórias
-    $quantidade = min(QUESTOES_POR_AVALIACAO, count($naoRespondidas));
-    $selecionadas = array_rand(array_flip($naoRespondidas), $quantidade);
-    if (!is_array($selecionadas)) $selecionadas = [$selecionadas];
-    
+
+    $quantidade = count($selecionadas);
     $questoesIdsJson = json_encode(array_values($selecionadas));
     
     // Criar avaliação
