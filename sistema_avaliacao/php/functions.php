@@ -548,6 +548,36 @@ function validarSenha(string $senha): bool {
 }
 
 // ═══════════════════════════════════════════════════════════════
+// SEGREDO DO ADMIN
+// ═══════════════════════════════════════════════════════════════
+
+/**
+ * Lê ADMIN_SECRET do ambiente a cada uso (sem valor padrão).
+ * O painel admin só fica habilitado com ADMIN_SECRET definido no ambiente
+ * e com pelo menos ADMIN_SECRET_MIN_LEN caracteres.
+ */
+function segredoAdmin(): string {
+    return (string) getenv('ADMIN_SECRET');
+}
+
+function adminHabilitado(?string $segredo = null): bool {
+    $segredo ??= segredoAdmin();
+    return strlen($segredo) >= ADMIN_SECRET_MIN_LEN;
+}
+
+/**
+ * Compara a senha informada com o segredo em tempo constante.
+ * Com o admin desabilitado, nenhuma senha é aceita (nem a vazia).
+ */
+function verificarSenhaAdmin(string $senha, ?string $segredo = null): bool {
+    $segredo ??= segredoAdmin();
+    if (!adminHabilitado($segredo)) {
+        return false;
+    }
+    return hash_equals($segredo, $senha);
+}
+
+// ═══════════════════════════════════════════════════════════════
 // DATAS
 // ═══════════════════════════════════════════════════════════════
 

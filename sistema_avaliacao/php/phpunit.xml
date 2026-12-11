@@ -29,5 +29,7 @@
     <php>
         <env name="APP_ENV" value="testing"/>
         <env name="APP_DEBUG" value="true"/>
+        <!-- Segredo só para testes; em produção vem do ambiente (Coolify) -->
+        <env name="ADMIN_SECRET" value="segredo_de_teste_admin_en430"/>
     </php>
 </phpunit>

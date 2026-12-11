@@ -686,4 +686,46 @@ class FunctionsUtilTest extends PHPUnit\Framework\TestCase
         $this->assertStringContainsString('estudar', badgeNota(0));
     }
 
+
+    // ═══════════════════════════════════════════════════════
+    // SEGREDO DO ADMIN (sem fallback no código)
+    // ═══════════════════════════════════════════════════════
+
+    public function testAdminDesabilitadoSemSegredoNoAmbiente(): void
+    {
+        $this->assertFalse(adminHabilitado(''));
+        $this->assertFalse(verificarSenhaAdmin('', ''), 'Senha vazia não pode abrir o admin sem segredo');
+        $this->assertFalse(verificarSenhaAdmin('admin_enfermagem_2026', ''), 'O antigo valor padrão não pode ser aceito');
+    }
+
+    public function testAdminDesabilitadoComSegredoCurto(): void
+    {
+        $curto = str_repeat('a', ADMIN_SECRET_MIN_LEN - 1);
+        $this->assertFalse(adminHabilitado($curto));
+        $this->assertFalse(verificarSenhaAdmin($curto, $curto), 'Segredo abaixo do mínimo não autentica');
+    }
+
+    public function testVerificarSenhaAdminComSegredoValido(): void
+    {
+        $segredo = 'segredo_valido_de_teste';
+        $this->assertTrue(adminHabilitado($segredo));
+        $this->assertTrue(verificarSenhaAdmin($segredo, $segredo));
+        $this->assertFalse(verificarSenhaAdmin('segredo_valido_de_test', $segredo));
+        $this->assertFalse(verificarSenhaAdmin('', $segredo));
+    }
+
+    public function testAdminSecretVemDoAmbiente(): void
+    {
+        $this->assertSame((string) getenv('ADMIN_SECRET'), segredoAdmin());
+        $this->assertTrue(adminHabilitado(), 'O ambiente de teste define um ADMIN_SECRET válido');
+    }
+
+    public function testConfigNaoTemSegredoPadrao(): void
+    {
+        $config = file_get_contents(dirname(__DIR__) . '/config.php')
+            . file_get_contents(dirname(__DIR__) . '/functions.php');
+        $this->assertDoesNotMatchRegularExpression("/getenv\\('ADMIN_SECRET'\\)\\s*\\?:/", $config);
+        $this->assertStringNotContainsString('admin_enfermagem_2026', $config);
+        $this->assertStringNotContainsString('enfermagem_en430_secret_key_2026', $config);
+    }
 }

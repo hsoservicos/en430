@@ -454,7 +454,7 @@ class IntegrationTest extends PHPUnit\Framework\TestCase
         $csrf = $this->extractCsrf($res['body']);
         $res = $this->httpPost('/admin-login', [
             'csrf_token' => $csrf,
-            'senha_admin' => 'admin_enfermagem_2026',
+            'senha_admin' => getenv('ADMIN_SECRET'),
         ]);
         $this->assertEquals(302, $res['code'], 'Admin login deve redirecionar');
         $this->assertStringContainsString('admin', $res['headers']);
