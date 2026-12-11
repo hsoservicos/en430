@@ -1,6 +1,6 @@
 # 📍 Estado Atual do Projeto — EN_430
 
-**Atualizado em:** 2026-11-22
+**Atualizado em:** 2026-12-11
 **Versão:** 2.2.0
 **Branch de produção:** `master`
 
@@ -24,7 +24,8 @@ Substitui métricas e procedimentos de documentos históricos (auditorias e guia
 | **Banco** | SQLite em volume persistente `/data/avaliacao.db` |
 | **Health check** | `GET /` → 200 |
 | **Status** | `running:healthy` |
-| **Deploy** | automático a cada push na `master` |
+| **Deploy** | **manual** (auto-deploy desligado desde 2026-11-23; app estacionado): `coolify deploy uuid 2iweyqxekxmminhiwgyv5bvk` |
+| **Commit publicado** | `7a873c2` (deploy de 2026-12-11, ver §9) |
 
 **Rotas principais:**
 
@@ -112,10 +113,10 @@ expandido por `recriar_questoes.php` (ciclos de 5 a 7 por módulo).
 
 | Item | Valor |
 |------|-------|
-| Casos de teste | **180** |
-| Asserções documentadas | **469** |
+| Casos de teste | **186** (contagem de `public function test*` em `tests/*.php`, 2026-12-11) |
+| Asserções | **485** (execução do PHPUnit em PHP 8.6.0, 2026-12-11, 0 falhas; antes 469) |
 | Framework | PHPUnit 11.x |
-| Arquivos | `AuthTest`, `AvaliacaoTest`, `DatabaseTest`, `FunctionsUtilTest`, `FrontControllerTest`, `FrontControllerDatabaseTest`, `IntegrationTest` |
+| Arquivos | `AuthTest`, `AvaliacaoTest`, `DatabaseTest`, `FunctionsUtilTest`, `FrontControllerTest`, `FrontControllerDatabaseTest`, `InatividadeTest`, `IntegrationTest` |
 
 ### 4.3 Outros
 
@@ -317,3 +318,33 @@ Checagem dos serviços de publicação após o endurecimento e a migração para
    não foi usada por falta de token.
 3. **Cloudflare saudável:** DNS, certificado e túnel (4 conexões) operando; a falha registrada em
    `localhost:8000` é da aplicação `cpainel`, não do EN_430.
+
+---
+
+## 9. Deploy de 2026-12-11 — imagem sem CVEs corrigíveis e segredo do admin
+
+Publicação manual dos PRs [#1](https://github.com/hsoservicos/en430/pull/1) (imagem Docker) e
+[#2](https://github.com/hsoservicos/en430/pull/2) (segredos), após a
+auditoria geral de 2026-12-11 (achados S1 e S2).
+Esta seção **supera** as observações "produção ainda roda a imagem de 22/11" e "produção ainda roda
+o código antigo" registradas nas linhas de 2026-12-11 da §8.4, que ficam como histórico (RM-01, P4).
+
+| Item | Valor |
+|------|-------|
+| Commit publicado | `7a873c2` — merge do PR #2 sobre `43d98e8` (merge do PR #1) |
+| Deploy Coolify | `a9e6u50lmpo4kldjtxxrhvue` → `finished`; app `running:healthy` |
+| `ADMIN_SECRET` | variável de runtime presente no app, 32 caracteres, diferente do antigo padrão (conferido sem exibir o valor) |
+| `SECRET_KEY` | segue definida no Coolify, mas **não é mais lida** pelo código; pode ser removida |
+
+| Verificação em produção | Resultado |
+|---|---|
+| `GET /`, `/login`, `/cadastro`, `/admin-login`, `/politica-de-privacidade`, `/materiais/html/index_estudos.html` | 200 |
+| `GET /politica.md` · `/scripts/migrate.php` | 403 |
+| Cabeçalhos | HSTS, CSP e `X-Frame-Options` presentes |
+| Painel admin | habilitado: senha errada → "incorreta" (não "indisponível") |
+| Imagem publicada (`2iweyqxekxmminhiwgyv5bvk:7a873c2…`) | PHP 8.6.0; 0 pacotes de toolchain (`-dev`, gcc, make, autoconf) |
+| Trivy 0.77.0 na imagem publicada (HIGH/CRITICAL corrigíveis) | **0** (antes: 195 na medição local; 135 no CI de 07/12) |
+| CI `Segurança da imagem` | sucesso nos PRs #1 e #2 |
+
+**Pendências que seguem abertas:** *Always Use HTTPS* na Cloudflare para `en430` (HTTP ainda
+responde 200 sem redirect) e remoção da `SECRET_KEY` sem uso no Coolify.
