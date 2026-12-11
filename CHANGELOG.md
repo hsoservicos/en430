@@ -14,6 +14,12 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Corrigido
 
+- **Varredura Trivy da imagem voltou a passar** (falhava desde 2026-11-23): o Dockerfile remove o
+  toolchain de compilação mantido pela imagem oficial (`$PHPIZE_DEPS`, `libc6-dev`,
+  `linux-libc-dev`) depois de compilar o mbstring e aplica `apt-get upgrade` na base Debian.
+  Medição local com Trivy 0.77.0 (HIGH/CRITICAL corrigíveis): **195 → 0**; PHPUnit 180/469 sem
+  falhas e rotas 200/403 conferidas em container. **Não publicado** (app estacionado).
+
 - **Build da imagem Docker** voltou a funcionar: o `.dockerignore` excluía `docs/` e o `COPY` da
   política quebrava o build; adicionada exceção para o arquivo canônico.
 - **`/scripts/*.php` bloqueado por HTTP** no `.htaccess` (antes a rotina de inativas respondia 200
