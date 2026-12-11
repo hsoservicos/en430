@@ -283,6 +283,7 @@ Relatório completo: [`docs/auditorias/RELATORIO_SEGURANCA_STACK_2026-11-22.md`]
 | Hardening aplicado | `expose_php=Off`, `display_errors=Off` com log em stderr, sessão `HttpOnly` + `use_strict_mode`, `upload_progress=0`, `ServerTokens Prod`, bloqueio de `.xml/.ini/.sh/.sql` por HTTP |
 | Compatibilidade | suíte completa em PHP 8.6.0: **180 testes, 469 asserções, 0 falhas e 0 depreciações**; metadados dos testes em attributes (`#[RunInSeparateProcess]`) e `curl_close()` removido |
 | Varredura de imagem | `.github/workflows/trivy.yml` — build + Trivy (HIGH/CRITICAL corrigíveis) em push/PR na `master` e semanalmente |
+| Varredura de imagem (2026-12-11) | Execuções agendadas de 23/11, 30/11 e 07/12 falharam (135 CVEs corrigíveis no CI de 07/12; 195 na medição local). Correção na branch `fix/imagem-trivy`: toolchain e cabeçalhos de C removidos após compilar o mbstring + `apt-get upgrade`; Trivy local **0** HIGH/CRITICAL corrigíveis, PHPUnit 180/469 sem falhas. **Produção ainda roda a imagem de 22/11** até o deploy manual |
 | Deploy | **em produção roda PHP 8.6.0** desde o redeploy de 22/11/2026 (`0cf5ed2`); rotas novas publicadas (ver 8.5) |
 | HTTPS na aplicação | `.htaccess` envia HSTS; `requisicaoSegura()` lê `CF-Visitor`/`X-Forwarded-Proto` para marcar o cookie `Secure`. O redirect HTTP→HTTPS fica na borda (Cloudflare), porque o Apache recebe sempre HTTP do túnel |
 
