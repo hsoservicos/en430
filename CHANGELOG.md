@@ -14,6 +14,19 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Corrigido
 
+- **Banco canônico de 495 questões (achado P2) e cópias com prefixo no sorteio (complemento do P1)**:
+  - Os 2.803 registros de produção são os mesmos 495 enunciados, copiados de 5 a 7 vezes com
+    prefixos ("Assinale a alternativa correta: …") pelo script `recriar_questoes.php`. O volume
+    novo (`migrate.php`, 495) é o banco correto; a documentação e as páginas que diziam "2.803
+    questões" passam a dizer 495.
+  - A correção P1 anterior não reconhecia as cópias com prefixo: em simulação com o banco de 2.803,
+    **50 de 200 provas** ainda repetiam a questão. `chaveEnunciado()` agora remove os prefixos
+    (`PREFIXOS_ENUNCIADO_LEGADO` em `config.php`): 2.803 registros → 495 chaves; **0 de 200**.
+  - `recriar_questoes.php` marcado como legado: só executa com `--confirmar-legado`, porque apaga a
+    tabela de questões e invalida o histórico. O banco de produção não foi alterado.
+  - Guias de implantação (Linux, Windows, XAMPP, checklist) passam a usar `migrate.php`.
+  - 3 testes novos; PHPUnit 195 testes sem falhas.
+
 - **Questão repetida na mesma prova** (achado P1 da auditoria de 2026-12-11): o sorteio evitava
   repetir o **ID**, mas o banco de produção tem o mesmo enunciado em vários registros (2.803
   registros para ~495 enunciados). Agora `selecionarQuestoesUnicas()` agrupa por enunciado

@@ -70,7 +70,7 @@ sistema_avaliacao/php/
 ├── functions.php           # 🔧 Funções principais (auth, CSRF, helpers)
 ├── router.php              # 🚀 Roteador para PHP built-in server
 ├── .htaccess               # 📜 Regras de rewrite (Apache)
-├── avaliacao.db            # 🗄️ Banco de dados SQLite (2.803 questões)
+├── avaliacao.db            # 🗄️ Banco de dados SQLite (495 questões)
 ├── .gitignore              # 🔒 Arquivos ignorados pelo Git
 ├── phpunit.xml             # 🧪 Configuração do PHPUnit
 ├── composer.json           # 📦 Dependências (PHPUnit para teste)
@@ -93,7 +93,8 @@ sistema_avaliacao/php/
 │   └── admin.php           # Painel administrativo
 │
 ├── scripts/                # 🔧 Scripts de manutenção
-│   ├── recriar_questoes.php     # Recria banco com 2.803 questões
+│   ├── migrate.php              # Cria o banco (495 questões)
+│   ├── recriar_questoes.php     # LEGADO: 2.803 cópias com prefixo (exige --confirmar-legado)
 │   └── questions_data.php       # Fonte de dados das questões
 │
 ├── tests/                  # 🧪 Testes automatizados
@@ -363,28 +364,33 @@ CREATE TABLE respostas (
 
 ### 8.2. Distribuição das questões
 
+> O banco de produção atual tem **2.803 registros**: os mesmos 495 enunciados copiados de 5 a 7
+> vezes com prefixos textuais pelo script legado `recriar_questoes.php`. O sorteio trata cada cópia
+> como a mesma questão (`chaveEnunciado()`), então nenhuma prova repete enunciado.
+
 | Módulo | Tema | Fácil | Médio | Difícil | Total |
 |:------:|:-----|:----:|:-----:|:-------:|:-----:|
-| 1 | Fundamentos — Teoria das Necessidades Básicas | 240 | 120 | 150 | **510** |
-| 2 | Processo de Enfermagem (SAE) | 150 | 50 | 50 | **250** |
-| 3 | Terminologias e Sinais Vitais | 145 | 55 | 50 | **250** |
-| 4 | Administração de Medicamentos — Vias Enterais | 138 | 66 | 54 | **258** |
-| 5 | Administração de Medicamentos — Vias Parenterais | 126 | 78 | 54 | **258** |
-| 6 | Assepsia, Antissepsia e Higiene do Paciente | 126 | 78 | 60 | **264** |
-| 7 | Curativos, Feridas e Coberturas | 132 | 78 | 60 | **270** |
-| 8 | Oxigenoterapia e Cateterismos | 108 | 66 | 66 | **240** |
-| 9 | Exames, Coletas, Medidas, Crioterapia e Termoterapia | 108 | 78 | 72 | **258** |
-| 10 | Admissão, Alta, Contenção e Processo Pós-Morte | 105 | 70 | 70 | **245** |
-| | **Total** | **1.378** | **739** | **686** | **2.803** |
+| 1 | Fundamentos — Teoria das Necessidades Básicas | 48 | 24 | 30 | **102** |
+| 2 | Processo de Enfermagem (SAE) | 30 | 10 | 10 | **50** |
+| 3 | Terminologias e Sinais Vitais | 29 | 11 | 10 | **50** |
+| 4 | Administração de Medicamentos — Vias Enterais | 23 | 11 | 9 | **43** |
+| 5 | Administração de Medicamentos — Vias Parenterais | 21 | 13 | 9 | **43** |
+| 6 | Assepsia, Antissepsia e Higiene do Paciente | 21 | 13 | 10 | **44** |
+| 7 | Curativos, Feridas e Coberturas | 22 | 13 | 10 | **45** |
+| 8 | Oxigenoterapia e Cateterismos | 18 | 11 | 11 | **40** |
+| 9 | Exames, Coletas, Medidas, Crioterapia e Termoterapia | 18 | 13 | 12 | **43** |
+| 10 | Admissão, Alta, Contenção e Processo Pós-Morte | 15 | 10 | 10 | **35** |
+| | **Total** | **245** | **129** | **121** | **495** |
 
-### 8.3. Recriar o banco
-
-⚠️ **Atenção:** Recriar o banco **APAGA todos os dados** de estudantes e avaliações!
+### 8.3. Criar o banco
 
 ```bash
 cd sistema_avaliacao/php
-php scripts/recriar_questoes.php
+php scripts/migrate.php   # cria o schema e carrega as 495 questões
 ```
+
+> ⚠️ `scripts/recriar_questoes.php` é **legado**: apaga a tabela de questões, gera 2.803 cópias com
+> prefixo e invalida o histórico de avaliações. Só roda com `--confirmar-legado`.
 
 ### 8.4. Backup do banco
 
@@ -559,7 +565,7 @@ php composer.phar install
 - **Ano:** 2026
 - **Linguagem:** PHP 8
 - **Banco:** SQLite
-- **Total de questões:** 2.803
+- **Total de questões:** 495
 - **Guias de implantação:** Linux (`docs/deploy/APACHE_LINUX.md`) | Windows (`docs/deploy/APACHE_WINDOWS.md`)
 - **Produção:** Docker + Coolify (`docs/deploy/COOLIFY.md`)
 

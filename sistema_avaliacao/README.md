@@ -1,6 +1,6 @@
 # 📝 Sistema de Avaliação — Introdução à Enfermagem
 
-Sistema web para avaliação de múltipla escolha com **2.803 questões**
+Sistema web para avaliação de múltipla escolha com **495 questões**
 distribuídas pelos **10 módulos** da disciplina 
 **Introdução à Enfermagem (EN_430)**, com **3 níveis de dificuldade**: 
 🟢 Fácil, 🟡 Médio e 🔴 Difícil.
@@ -73,8 +73,8 @@ Visão consolidada com total de avaliações, média de acertos e melhor desempe
 # 1. Ir para o diretório PHP
 cd sistema_avaliacao/php
 
-# 2. Recriar banco de dados (2.803 questões balanceadas)
-php scripts/recriar_questoes.php
+# 2. Criar o banco de dados (495 questões)
+php scripts/migrate.php
 
 # 3. Iniciar servidor embutido
 php -S 127.0.0.1:8080 -t . router.php
@@ -146,19 +146,23 @@ Não é necessário configurar servidor SMTP ou serviço de email.
 
 ## 📊 Distribuição das Questões
 
+> O banco de produção atual tem **2.803 registros**: os mesmos 495 enunciados copiados de 5 a 7
+> vezes com prefixos textuais pelo script legado `recriar_questoes.php`. O sorteio trata cada cópia
+> como a mesma questão (`chaveEnunciado()`), então nenhuma prova repete enunciado.
+
 | Módulo | Tema | Fácil | Médio | Difícil | Total |
 |:------:|------|:-----:|:-----:|:-------:|:-----:|
-| 1 | 🧩 Teoria das Necessidades Básicas (Wanda Horta) | 240 | 120 | 150 | **510** |
-| 2 | 🔄 SAE — Sistematização da Assistência de Enfermagem | 150 | 50 | 50 | **250** |
-| 3 | 📝 Anotação de Enfermagem + Terminologias | 145 | 55 | 50 | **250** |
-| 4 | 💊 Administração de Medicamentos — Vias Enterais | 138 | 66 | 54 | **258** |
-| 5 | 💉 Administração de Medicamentos — Vias Parenterais | 126 | 78 | 54 | **258** |
-| 6 | 🧼 Assepsia, Antissepsia e Higiene do Paciente | 126 | 78 | 60 | **264** |
-| 7 | 🩹 Curativos, Feridas e Coberturas | 132 | 78 | 60 | **270** |
-| 8 | 🫁 Oxigenoterapia + Cateterismos | 108 | 66 | 66 | **240** |
-| 9 | 📏 Exames, Coletas, Medidas, Crioterapia e Termoterapia | 108 | 78 | 72 | **258** |
-| 10 | 📋 Admissão, Alta, Contenção e Processo Pós-Morte | 105 | 70 | 70 | **245** |
-| | **Total** | **1.378** | **739** | **686** | **2.803** |
+| 1 | 🧩 Teoria das Necessidades Básicas (Wanda Horta) | 48 | 24 | 30 | **102** |
+| 2 | 🔄 SAE — Sistematização da Assistência de Enfermagem | 30 | 10 | 10 | **50** |
+| 3 | 📝 Anotação de Enfermagem + Terminologias | 29 | 11 | 10 | **50** |
+| 4 | 💊 Administração de Medicamentos — Vias Enterais | 23 | 11 | 9 | **43** |
+| 5 | 💉 Administração de Medicamentos — Vias Parenterais | 21 | 13 | 9 | **43** |
+| 6 | 🧼 Assepsia, Antissepsia e Higiene do Paciente | 21 | 13 | 10 | **44** |
+| 7 | 🩹 Curativos, Feridas e Coberturas | 22 | 13 | 10 | **45** |
+| 8 | 🫁 Oxigenoterapia + Cateterismos | 18 | 11 | 11 | **40** |
+| 9 | 📏 Exames, Coletas, Medidas, Crioterapia e Termoterapia | 18 | 13 | 12 | **43** |
+| 10 | 📋 Admissão, Alta, Contenção e Processo Pós-Morte | 15 | 10 | 10 | **35** |
+| | **Total** | **245** | **129** | **121** | **495** |
 
 > **Níveis de dificuldade:** 🟢 Fácil (49,2%), 🟡 Médio (26,4%), 🔴 Difícil (24,5%).
 > As 495 questões-base são multiplicadas por 5 a 7 variações textuais por módulo.

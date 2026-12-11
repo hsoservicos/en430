@@ -14,6 +14,17 @@ define('VIEWS_PATH', BASE_PATH . '/views');
 define('ASSETS_PATH', BASE_PATH . '/assets');
 define('QUESTOES_POR_AVALIACAO', 20);
 
+// Prefixos usados pelo script legado scripts/recriar_questoes.php para multiplicar
+// os 495 enunciados em 2.803 registros. Uma cópia com prefixo é o MESMO enunciado:
+// chaveEnunciado() remove estes prefixos para o sorteio não repetir a questão.
+define('PREFIXOS_ENUNCIADO_LEGADO', [
+    'Considerando seus conhecimentos, ',
+    'Assinale a alternativa correta: ',
+    'Sobre o tema, é correto afirmar que ',
+    'Em relação a este assunto, ',
+    'Analise a seguinte questão: ',
+]);
+
 // ─── Segurança ──────────────────────────────────────────────
 // Segredos vêm SOMENTE do ambiente: não há valor padrão no código.
 // ADMIN_SECRET é lido no momento do uso por segredoAdmin() (functions.php).

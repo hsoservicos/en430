@@ -90,31 +90,35 @@ en430/
 
 ## 4. Números atuais
 
-### 4.1 Banco de questões — 2.803
+### 4.1 Banco de questões — 495
 
-Fonte: `sistema_avaliacao/php/scripts/questions_data.php` (495 questões-base)
-expandido por `recriar_questoes.php` (ciclos de 5 a 7 por módulo).
+Fonte: `sistema_avaliacao/php/scripts/questions_data.php`, carregado por `migrate.php` (executado
+pelo `entrypoint.sh` em volume novo). Correção P2 de 2026-12-11.
+
+> O banco de produção atual tem **2.803 registros**: os mesmos 495 enunciados copiados de 5 a 7
+> vezes com prefixos textuais pelo script legado `recriar_questoes.php`. O sorteio trata cada cópia
+> como a mesma questão (`chaveEnunciado()`), então nenhuma prova repete enunciado.
 
 | Módulo | Tema | Fácil | Médio | Difícil | Total |
 |:------:|:-----|:----:|:-----:|:-------:|:-----:|
-| 1 | Fundamentos — Teoria das Necessidades Básicas | 240 | 120 | 150 | **510** |
-| 2 | Processo de Enfermagem (SAE) | 150 | 50 | 50 | **250** |
-| 3 | Terminologias e Sinais Vitais | 145 | 55 | 50 | **250** |
-| 4 | Administração de Medicamentos — Vias Enterais | 138 | 66 | 54 | **258** |
-| 5 | Administração de Medicamentos — Vias Parenterais | 126 | 78 | 54 | **258** |
-| 6 | Assepsia, Antissepsia e Higiene do Paciente | 126 | 78 | 60 | **264** |
-| 7 | Curativos, Feridas e Coberturas | 132 | 78 | 60 | **270** |
-| 8 | Oxigenoterapia e Cateterismos | 108 | 66 | 66 | **240** |
-| 9 | Exames, Coletas, Medidas, Crioterapia e Termoterapia | 108 | 78 | 72 | **258** |
-| 10 | Admissão, Alta, Contenção e Processo Pós-Morte | 105 | 70 | 70 | **245** |
-| | **Total** | **1.378** | **739** | **686** | **2.803** |
+| 1 | Fundamentos — Teoria das Necessidades Básicas | 48 | 24 | 30 | **102** |
+| 2 | Processo de Enfermagem (SAE) | 30 | 10 | 10 | **50** |
+| 3 | Terminologias e Sinais Vitais | 29 | 11 | 10 | **50** |
+| 4 | Administração de Medicamentos — Vias Enterais | 23 | 11 | 9 | **43** |
+| 5 | Administração de Medicamentos — Vias Parenterais | 21 | 13 | 9 | **43** |
+| 6 | Assepsia, Antissepsia e Higiene do Paciente | 21 | 13 | 10 | **44** |
+| 7 | Curativos, Feridas e Coberturas | 22 | 13 | 10 | **45** |
+| 8 | Oxigenoterapia e Cateterismos | 18 | 11 | 11 | **40** |
+| 9 | Exames, Coletas, Medidas, Crioterapia e Termoterapia | 18 | 13 | 12 | **43** |
+| 10 | Admissão, Alta, Contenção e Processo Pós-Morte | 15 | 10 | 10 | **35** |
+| | **Total** | **245** | **129** | **121** | **495** |
 
 ### 4.2 Testes
 
 | Item | Valor |
 |------|-------|
-| Casos de teste | **192** (contagem de `public function test*` em `tests/*.php`, 2026-12-11; antes 186) |
-| Asserções | **693** (execução do PHPUnit em PHP 8.6.0, 2026-12-11, 0 falhas; antes 485 — os testes de sorteio repetem 50 vezes) |
+| Casos de teste | **195** (contagem de `public function test*` em `tests/*.php`, 2026-12-11; antes 192) |
+| Asserções | **951** (execução do PHPUnit em PHP 8.6.0, 2026-12-11, 0 falhas; antes 693 — os testes de sorteio repetem 50 vezes) |
 | Framework | PHPUnit 11.x |
 | Arquivos | `AuthTest`, `AvaliacaoTest`, `DatabaseTest`, `FunctionsUtilTest`, `FrontControllerTest`, `FrontControllerDatabaseTest`, `InatividadeTest`, `IntegrationTest` |
 

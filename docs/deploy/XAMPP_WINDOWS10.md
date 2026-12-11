@@ -406,53 +406,35 @@ O sistema usa um banco SQLite que já está incluso nos arquivos. Mas precisamos
 5. Desmarque a opção **"Somente leitura"** (se estiver marcada)
 6. Clique em **"Aplicar"** e depois em **"OK"**
 
-### 10.2. Recriar o banco de dados (opcional)
+### 10.2. Criar o banco de dados (opcional)
 
 > ⚠️ **ATENÇÃO:** Só faça este passo se o banco `avaliacao.db` não existir ou estiver vazio.
-> Este comando **irá apagar** todas as questões existentes e recriá-las.
 
-Para recriar o banco com todas as 2.800 questões:
+Para criar o banco com as 495 questões:
 
-1. **Abra o Prompt de Comando como Administrador:**
-   - Clique no menu Iniciar
-   - Digite: `cmd`
-   - **Clique com o botão direito** em "Prompt de Comando"
-   - Selecione **"Executar como administrador"**
-   - Clique em **"Sim"** na janela de confirmação
+1. **Abra o Prompt de Comando** (menu Iniciar → digite `cmd` → Enter).
 
 2. **Navegue até a pasta do sistema:**
    ```cmd
    cd C:\xampp\htdocs\en430\sistema_avaliacao\php
    ```
-   > Digite este comando e pressione Enter
 
-3. **Execute o script de recriação:**
+3. **Execute a migração:**
    ```cmd
-   php scripts\recriar_questoes.php
+   php scripts\migrate.php
    ```
 
-4. **Resultado esperado:** Você verá uma mensagem como:
+4. **Resultado esperado** (trecho final):
    ```
-   ========================================
-     🔄 RECRIAR QUESTÕES (3000+)
-   ========================================
-   
-      ✅ Tabela 'questoes' removida
-      ✅ Tabela recriada
-   
-      Módulo 1: 510 questões
-      Módulo 2: 250 questões
-      Módulo 3: 250 questões
-      Módulo 4: 258 questões
-      ...
-      Módulo 10: 245 questões
-   
-   ───────────────────────────────────────
-     ✅ RECRIAÇÃO CONCLUÍDA!
-   ───────────────────────────────────────
-   
-     📊 Total: 2803 questões
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+     ✅ MIGRAÇÃO CONCLUÍDA!
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+     📊 Total: 495 questões
    ```
+
+> `scripts\recriar_questoes.php` é **legado** (gera 2.803 cópias com prefixo e apaga a tabela de
+> questões). Não use em instalação nova.
 
 ### 10.3. Testar o banco de dados
 
@@ -464,7 +446,7 @@ php -r "$db = new PDO('sqlite:avaliacao.db'); echo 'Banco OK! Total: ' . $db->qu
 
 **Resultado esperado:**
 ```
-Banco OK! Total: 2803 questões
+Banco OK! Total: 495 questões
 ```
 
 ---

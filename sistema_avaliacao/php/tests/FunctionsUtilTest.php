@@ -772,4 +772,44 @@ class FunctionsUtilTest extends PHPUnit\Framework\TestCase
         $this->assertCount(20, selecionarQuestoesUnicas($disponiveis, [], 20));
         $this->assertSame([], selecionarQuestoesUnicas([], [], 20));
     }
+
+    // --- P1/P2: cópias com prefixo legado (recriar_questoes.php) são o mesmo enunciado ---
+
+    public function testChaveEnunciadoIgnoraPrefixosLegados(): void
+    {
+        $original = 'Qual teórica da enfermagem desenvolveu a Teoria das Necessidades Humanas Básicas?';
+        foreach (PREFIXOS_ENUNCIADO_LEGADO as $prefixo) {
+            $copia = $prefixo . lcfirst($original);
+            $this->assertSame(chaveEnunciado($original), chaveEnunciado($copia), "Prefixo: '$prefixo'");
+        }
+        // Prefixo só é removido no início, uma vez
+        $this->assertNotSame(chaveEnunciado('Texto X'), chaveEnunciado('Texto X Analise a seguinte questão: '));
+    }
+
+    public function testSelecaoNaoRepeteCopiaComPrefixo(): void
+    {
+        $disponiveis = [
+            1 => 'Afebril significa?',
+            2 => 'Assinale a alternativa correta: afebril significa?',
+            3 => 'Em relação a este assunto, afebril significa?',
+            4 => 'Cianose significa?',
+            5 => 'Considerando seus conhecimentos, cianose significa?',
+        ];
+        for ($i = 0; $i < 50; $i++) {
+            $todas = selecionarQuestoesUnicas($disponiveis, [], 20);
+            $this->assertCount(2, $todas, 'Duas questões reais, cinco registros');
+            $this->assertCount(1, array_intersect($todas, [1, 2, 3]));
+            $this->assertCount(1, array_intersect($todas, [4, 5]));
+            $semA = selecionarQuestoesUnicas($disponiveis, [2], 20);
+            $this->assertCount(1, $semA, 'Respondida a cópia 2, as cópias 1 e 3 também contam como respondidas');
+            $this->assertContains($semA[0], [4, 5]);
+        }
+    }
+
+    public function testRecriarQuestoesExigeConfirmacao(): void
+    {
+        $script = file_get_contents(dirname(__DIR__) . '/scripts/recriar_questoes.php');
+        $this->assertStringContainsString('--confirmar-legado', $script);
+        $this->assertStringContainsString('PREFIXOS_ENUNCIADO_LEGADO', $script, 'Usa a mesma lista da aplicação');
+    }
 }
