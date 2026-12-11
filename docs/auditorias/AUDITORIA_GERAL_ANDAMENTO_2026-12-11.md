@@ -157,8 +157,27 @@ atrasa e, pelo roadmap único (§6 do painel de planejamento), o MVP inteiro des
 
 ---
 
+## 6.1 Status dos achados após a auditoria (atualizado em 2026-12-11)
+
+O texto das seções 1 a 6 registra o estado **no momento da auditoria** e não foi alterado. Esta
+tabela registra o que mudou depois, no mesmo dia.
+
+| Achado | Status | Evidência |
+|--------|--------|-----------|
+| S1 — Trivy falhando | ✅ Corrigido e publicado | PR #1 (merge `43d98e8`, `master`): imagem sem toolchain, Trivy 0 HIGH/CRITICAL |
+| S2 — Segredos com fallback | ✅ Corrigido e publicado | PR #2 (merge `7a873c2`, `master`): sem valor padrão, `hash_equals`, admin desativado sem `ADMIN_SECRET` (≥ 12 caracteres); deploy verificado. A senha mínima de estudante (4) segue aberta |
+| G1, G3 — `ESTADO_ATUAL` desatualizado | ✅ Corrigido | PR #3 (merge `d9fc2a8`, `master`): deploy manual, commit publicado, 186 testes / 485 asserções |
+| R1, R2 — Rolagem horizontal e evidência RM-03 | ✅ Corrigido e publicado | PR #5 (merge `6b48763`): 30/30 OK local e 24/24 OK no site publicado após deploy manual; evidência em `EVIDENCIA_RM-03_MOCKUPS_2026-12-11.md` |
+| V1 — Validação humana parada | 🟦 Parcial | PR #4 (merge `7b5e475`): 13 fontes ⚪ do MVP conferidas e pacotes 05, 07 e 08 criados; **nenhum pacote enviado** e validador ainda não designado |
+| S3, P1, P2, P3, G2, G4–G8 | ⬜ Abertos | Sem alteração |
+
+**Achado novo (N1, média):** o app do mock no Coolify não tem integração nem webhook do GitHub. O
+merge na `mock/landing-enfermagem` **não** publica sozinho; os deploys foram manuais. A
+documentação que dizia "auto-deploy" estava errada.
+
 ## 7. Controle
 
 | Data | Item | Etapa | Resultado |
 |------|------|-------|-----------|
 | 2026-12-11 | Repositório completo | Auditoria geral | 19 achados (5 altos, 10 médios, 4 baixos) em 4 frentes; evidências E1–E12 reproduzidas; nenhum estado alterado |
+| 2026-12-11 | Achados S1, S2, G1, G3, R1, R2, V1 | Acompanhamento | Seção 6.1 adicionada: 6 achados corrigidos (PRs #1, #2, #3, #5), V1 parcial (PR #4) e achado novo N1 (deploy do mock não automático) |
