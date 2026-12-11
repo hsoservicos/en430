@@ -44,8 +44,8 @@ e endovenosa; sítios, ângulo, volume e calibre; material por via; rodízio de 
 
 ## U4 — Os "certos" e dupla checagem · 7h · 30 itens
 
-**Assuntos:** paciente, medicamento, dose, via, hora e registro; ampliações do protocolo (orientação,
-forma farmacêutica, resposta); dupla checagem; leitura de prescrição; abreviaturas proibidas;
+**Assuntos:** os nove certos do cartaz ANVISA/GGTES (F5, conferido em 2026-12-11): paciente,
+medicamento, via, hora, dose, documentação (registro), razão/orientação, forma e resposta; dupla checagem; leitura de prescrição; abreviaturas proibidas;
 identificação do paciente; conferência de rótulo.
 
 **Objetivo:** conferir uma prescrição e apontar a falha antes de administrar.

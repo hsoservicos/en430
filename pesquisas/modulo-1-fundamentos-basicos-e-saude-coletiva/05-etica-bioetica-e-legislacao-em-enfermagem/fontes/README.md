@@ -1,6 +1,6 @@
 # Fontes — 05 Ética, Bioética e Legislação em Enfermagem
 
-**Consulta:** 2026-11-23 · **Responsável:** pesquisa assistida (revisão humana pendente)
+**Consulta:** 2026-11-23 (fontes ⚪ reabertas em 2026-12-11) · **Responsável:** pesquisa assistida (revisão humana pendente)
 **Regra:** autor/órgão, data, **status de vigência**, licença e link. Conteúdo de terceiros é
 **citado e parafraseado**, nunca copiado integralmente (RM-02 §2 e §5).
 
@@ -32,7 +32,7 @@
 | F8 | Resolução COFEN nº 564/2017 — Código de Ética dos Profissionais de Enfermagem (CEPE) | COFEN | 06/11/2017 (DOU 05/12/2017) | 🟡 **vigente até a publicação do novo Código**; minuta aprovada em 19/03/2026, com vacatio de 120 dias após o DOU | Texto oficial — citação | <https://www.cofen.gov.br/wp-content/uploads/2017/12/Resolu%C3%A7%C3%A3o-564-17.pdf> |
 | F9 | II Conferência Nacional de Ética em Enfermagem — aprovação da minuta do novo Código | COFEN | 19/03/2026 | 🟡 **minuta aprovada**; publicação no DOU não localizada até 2026-11-23 | Notícia institucional — citação | <https://biblioteca.cofen.gov.br/conferencia-nacional-aprova-minuta-do-novo-codigo-de-etica-de-enfermagem> |
 | F10 | Resolução COFEN nº 736/2024 — Processo de Enfermagem | COFEN | 17/01/2024 | 🟢 vigente | Texto oficial — citação | <https://www.in.gov.br/web/dou/-/resolucao-cofen-n-736-de-17-de-janeiro-de-2024-539060363> |
-| F11 | Resolução COFEN nº 792/2025 — Comissões de Ética de Enfermagem | COFEN | 2025 | 🟢 vigente (não altera o CEPE) | Texto oficial — citação | ⚪ link oficial a confirmar antes da citação final |
+| F11 | Resolução COFEN nº 792/2025 — Comissões de Ética de Enfermagem | COFEN | 08/10/2025 (assinada eletronicamente em 14/10/2025; vigência 90 dias após a publicação) | 🟢 vigente (não altera o CEPE); **revoga a Res. COFEN 593/2018** (art. 2º) | Texto oficial — citação | <https://cofen.gov.br/resolucao-cofen-no-792-de-08-de-outubro-de-2025/> (aberto em 2026-12-11) |
 
 > **Regra de ouro desta matéria:** todo material cita **CEPE 564/2017** com a ressalva de que há
 > novo Código aprovado em minuta. Nenhum item pode afirmar que o novo texto já está em vigor sem
@@ -72,13 +72,13 @@ Links das fontes de responsabilidade e direitos:
 |:-:|-------|-------|-----|--------|-----|
 | F20 | Declaração Universal sobre Bioética e Direitos Humanos | UNESCO | 2005 | 🔵 referência internacional | U6 (princípios e dignidade) |
 | F21 | Relatório Belmont — princípios éticos e diretrizes | EUA / HHS | 1979 | 🔵 histórico | U6 (origem do principialismo) |
-| F22 | Código de Ética Médica — Resolução CFM nº 2.217/2018 | CFM | 2018 | 🔵 interface profissional | U5, U7 (limites e sigilo) |
+| F22 | Código de Ética Médica — Resolução CFM nº 2.217/2018, modificada pelas Res. CFM 2.222/2018 e 2.226/2019 | CFM | 27/09/2018 | 🔵 interface profissional | U5, U7 (limites e sigilo) |
 
 Links:
 
 - F20 — <https://unesdoc.unesco.org/ark:/48223/pf0000141804>
 - F21 — <https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html>
-- F22 — ⚪ link do CFM a confirmar antes da citação final
+- F22 — <https://portal.cfm.org.br/images/PDF/cem2019.pdf> (edição CFM 2019; folha de rosto conferida em 2026-12-11)
 
 > **Licença:** F20 e F21 são documentos públicos de referência; F22 é texto oficial, citado e
 > parafraseado. Nenhuma obra protegida é reproduzida.
@@ -101,7 +101,7 @@ Links:
 
 - [ ] Confirmar no DOU se o novo CEPE foi publicado até a revisão humana e, se sim, a data de
       início da vigência.
-- [ ] Confirmar o link oficial de F11 (Resolução 792/2025) e de F22 (Código de Ética Médica).
+- [x] Confirmar o link oficial de F11 (Resolução 792/2025) e de F22 (Código de Ética Médica). **Feito em 2026-12-11.** Falta só a data de publicação da 792 no DOU (PDF do DOU no portal COFEN não aberto).
 - [ ] Reabrir F1–F19 nos sítios oficiais e registrar a data de acesso na revisão humana.
 - [ ] Selecionar 2–3 textos de bioética de acesso aberto para U6, com DOI e licença.
 - [ ] Arquivar cópia datada da notícia de aprovação da minuta (F9), que pode sair do ar.

@@ -83,3 +83,4 @@ edição e data. Reaproveita Fundamentos e alimenta CME, UTI e todos os estágio
 | 2026-11-23 | Pesquisa | 6 entregáveis produzidos (fontes + 5 artefatos); 20 fontes registradas com status de vigência (consulta 2026-11-23); status 🟪 |
 | 2026-11-23 | Norm watch | Portaria 2.616/1998 em revisão (CP 1.371/2025); RDC 15/2012 em revisão (CP 1.420/2026 e 1.422/2026); NR-32 em ARR (2026) — nenhuma revogada até a data |
 | 2026-11-23 | Ilustração | Banco de imagens criado com 6 imagens (6 imagens; contexto internacional declarado); manifesto com inventário, uso pedagógico, restrições e lacunas (RM-04) |
+| 2026-12-11 | Fontes | F10 (RDC 63/2011, Saúde Legis), F11 (NR-1: cap. 1.5 em vigor desde 26/05/2026) e F20 (PCDT PEP, Portaria SECTICS/MS 14/2024, anexo de 20/03/2025) conferidas; texto consolidado da NR-1 ainda a reabrir (PDF de 2025 deu 404) |

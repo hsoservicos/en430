@@ -83,3 +83,4 @@ publicação. Todo o conteúdo precisa indicar versão e data.
 | 2026-11-23 | Pesquisa | 6 entregáveis produzidos (fontes + 5 artefatos); 22 fontes com status de vigência (consulta 2026-11-23); status 🟪 |
 | 2026-11-23 | Norm watch | CEPE 564/2017 vigente; minuta do novo Código aprovada em 19/03/2026, com vacatio de 120 dias após publicação no DOU — publicação não localizada até esta data |
 | 2026-11-23 | Ilustração | Banco de imagens criado com 4 imagens (3 de acervo licenciado + 1 figura própria); manifesto com inventário, uso pedagógico, restrições e lacunas (RM-04) |
+| 2026-12-11 | Fontes | F11 (Res. COFEN 792/2025, revoga a 593/2018) e F22 (CEM, Res. CFM 2.217/2018 mod. 2.222/2018 e 2.226/2019) conferidas; pacote de validação criado em `validacao/README.md` |

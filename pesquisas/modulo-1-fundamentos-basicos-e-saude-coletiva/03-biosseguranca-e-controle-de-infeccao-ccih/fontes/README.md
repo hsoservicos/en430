@@ -1,6 +1,6 @@
 # Fontes — 03 Biossegurança e Controle de Infecção (CCIH)
 
-**Consulta:** 2026-11-23 · **Responsável:** pesquisa assistida (revisão humana pendente)
+**Consulta:** 2026-11-23 (fontes ⚪ reabertas em 2026-12-11) · **Responsável:** pesquisa assistida (revisão humana pendente)
 **Regra:** autor/órgão, data, **status de vigência**, licença e link. Conteúdo de terceiros é
 **citado e parafraseado**, nunca copiado integralmente (RM-02 §2 e §5).
 
@@ -23,8 +23,8 @@
 | F7 | RDC ANVISA nº 36/2013 — ações para a segurança do paciente em serviços de saúde | ANVISA | 25/07/2013 | 🟢 vigente **com alterações** (RDC 53/2013, alterada pela RDC 292/2019; Portaria 5/2017) | Texto oficial | [AnvisaLegis — RDC 36/2013](https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&codTipo&cod_menu=9434&cod_modulo=310&desItem&desItemFim&numeroAto=00000036&orgao=RDC%2FDC%2FANVISA%2FMS&pesquisa=true&seqAto=000&tipo=RDC&valorAno=2013) |
 | F8 | Lei nº 6.437/1977 — infrações sanitárias e penalidades | Presidência da República | 20/08/1977 | 🟢 vigente | Texto legal — citação livre | <https://www.planalto.gov.br/ccivil_03/leis/l6437.htm> |
 | F9 | Lei nº 8.213/1991 — CAT (acidente de trabalho) | Presidência da República | 24/07/1991 | 🟢 vigente, com alterações | Texto legal — citação livre | <https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm> |
-| F10 | RDC ANVISA nº 63/2011 — boas práticas de funcionamento dos serviços de saúde | ANVISA | 25/11/2011 | 🟢 vigente | Texto oficial | ⚪ link AnvisaLegis a confirmar antes da citação final |
-| F11 | NR-1 — disposições gerais e gerenciamento de riscos ocupacionais (PGR) | MTE | Portaria SEPRT 6.730/2020 e atualizações | 🟢 vigente | Texto oficial | ⚪ link oficial a confirmar |
+| F10 | RDC ANVISA nº 63/2011 — boas práticas de funcionamento dos serviços de saúde | ANVISA | 25/11/2011 | 🟢 vigente | Texto oficial | <https://bvsms.saude.gov.br/bvs/saudelegis/anvisa/2011/rdc0063_25_11_2011.html> (Saúde Legis/MS; aberto em 2026-12-11, sem aviso de revogação) |
+| F11 | NR-1 — disposições gerais e gerenciamento de riscos ocupacionais (PGR) | MTE | Portaria SEPRT 6.730/2020 e atualizações; **nova redação do cap. 1.5 em vigor desde 26/05/2026** (inclui fatores de risco psicossociais) | 🟢 vigente | Texto oficial | <https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/manuais-e-publicacoes/2026/perguntas-e-respostas-gro-pgr-maio-2026> (Perguntas e respostas do MTE, 1ª rodada 30/04/2026, item 20). ⚪ Texto consolidado: o PDF "nr-01-atualizada-2025" devolveu 404 em 2026-12-11; reabrir na página de NRs vigentes |
 
 > **Nota de acesso (F1, F8, F9):** o domínio `planalto.gov.br` recusou conexão a partir do
 > ambiente de pesquisa em 2026-11-23. O texto foi confirmado por busca em fonte espelho
@@ -44,7 +44,7 @@
 | F17 | Gerenciamento de resíduos (página institucional) | ANVISA | atualizada | 🔵 apoio técnico | Contexto e definição de gerador |
 | F18 | Plano Integrado para a Gestão Sanitária da Segurança do Paciente 2026–2030 | ANVISA | 2026 | 🔵 apoio técnico | Contexto de segurança do paciente |
 | F19 | Resolução COFEN nº 736/2024 — Processo de Enfermagem | COFEN | 2024 | 🟢 vigente | Limite de escopo do técnico |
-| F20 | Protocolo de Profilaxia Pós-Exposição (PEP) a material biológico | MS | ed. vigente | ⚪ link a confirmar | U10 (conduta e notificação) |
+| F20 | PCDT de Profilaxia Pós-Exposição de Risco (PEP) à Infecção pelo HIV, IST e Hepatites Virais | MS/SECTICS | Portaria SECTICS/MS nº 14, de 08/04/2024; anexo alterado em 20/03/2025 | 🟢 vigente (conferido em 2026-12-11); trata da PEP ocupacional | U10 (conduta e notificação) |
 
 Links das fontes técnicas verificadas:
 
@@ -53,6 +53,7 @@ Links das fontes técnicas verificadas:
 - F14 — <https://bibliotecadigital.anvisa.gov.br/jspui/bitstream/anvisa/20954/8/ManualdeReferenciaTecnica.pdf>
 - F16 — <https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/gerenciamento-de-residuos>
 - F19 — <https://www.in.gov.br/web/dou/-/resolucao-cofen-n-736-de-17-de-janeiro-de-2024-539060363>
+- F20 — <https://www.gov.br/saude/pt-br/assuntos/pcdt/p/profilaxia-pos-exposicao-de-risco-pep-a-infeccao-pelo-hiv/view> (PDF: `…/@@download/file`; aberto em 2026-12-11)
 
 ---
 
@@ -83,7 +84,7 @@ estatístico só é citado com **ano, população e fonte**.
 ## 5. Pendências de verificação (antes da publicação do material)
 
 - [ ] Reabrir F1, F8 e F9 no Planalto e registrar a data no registro da matéria.
-- [ ] Confirmar links de F10, F11 e F20 e trocar ⚪ por 🟢.
+- [x] Confirmar links de F10, F11 e F20 e trocar ⚪ por 🟢. **Feito em 2026-12-11.** Resta reabrir o texto consolidado da NR-1 (o PDF de 2025 deu 404).
 - [ ] Confirmar se a CP 1.371/2025 gerou RDC publicada até a data da revisão humana.
 - [ ] Selecionar de 3 a 5 referências científicas (A1–A3) para as unidades 2, 4, 6 e 10.
-- [ ] Registrar em F20 a versão do PCDT/PEP usada e o ano.
+- [x] Registrar em F20 a versão do PCDT/PEP usada e o ano. **Feito em 2026-12-11:** Portaria SECTICS/MS 14/2024, anexo de 20/03/2025.
