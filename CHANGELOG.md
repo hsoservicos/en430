@@ -21,6 +21,17 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Segurança
 
+- **Segredo do admin sem valor padrão no código:** `config.php` deixa de ter fallback para
+  `ADMIN_SECRET` (`admin_enfermagem_2026`) e para `SECRET_KEY` (que não era usada e foi removida).
+  O segredo é lido do ambiente a cada uso; sem ele, ou com menos de 12 caracteres, o painel
+  `/admin` fica desabilitado, avisa no log e no `entrypoint.sh`, e o restante do site segue no ar.
+  Comparação em tempo constante (`hash_equals`).
+- **`POST /admin` deixou de autenticar:** a rota aceitava a senha sem CSRF e sem rate limiting;
+  agora redireciona para `/admin-login`, a única porta de entrada. PHPUnit: 186 testes,
+  485 asserções, 0 falhas (6 testes novos).
+- ⚠️ **Antes do deploy:** definir `ADMIN_SECRET` (>= 12 caracteres) no Coolify, senão o painel
+  admin fica indisponível em produção.
+
 - **HSTS e cookie `Secure`:** o `.htaccess` passa a enviar HSTS e `requisicaoSegura()` lê
   `CF-Visitor`/`X-Forwarded-Proto` para marcar o cookie de sessão como `Secure`. O redirect HTTP→HTTPS
   fica na Cloudflare (*Always Use HTTPS*), pois o Apache recebe HTTP do túnel e redirecionar na origem

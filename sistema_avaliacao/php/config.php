@@ -15,8 +15,11 @@ define('ASSETS_PATH', BASE_PATH . '/assets');
 define('QUESTOES_POR_AVALIACAO', 20);
 
 // ─── Segurança ──────────────────────────────────────────────
-define('SECRET_KEY', getenv('SECRET_KEY') ?: 'enfermagem_en430_secret_key_2026');
-define('ADMIN_SECRET', getenv('ADMIN_SECRET') ?: 'admin_enfermagem_2026');
+// Segredos vêm SOMENTE do ambiente: não há valor padrão no código.
+// ADMIN_SECRET é lido no momento do uso por segredoAdmin() (functions.php).
+// Sem valor válido (>= ADMIN_SECRET_MIN_LEN caracteres) o painel
+// administrativo fica desabilitado; o restante da aplicação segue no ar.
+define('ADMIN_SECRET_MIN_LEN', 12);
 
 // ─── Sessão ─────────────────────────────────────────────────
 define('SESSION_LIFETIME', 86400); // 24 horas

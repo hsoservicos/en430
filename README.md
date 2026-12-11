@@ -77,8 +77,7 @@ en430/
 docker build -t en430 .
 docker run --rm -p 8080:80 \
   -e APP_DB_PATH=/data/avaliacao.db \
-  -e SECRET_KEY=dev-secret \
-  -e ADMIN_SECRET=admin_dev \
+  -e ADMIN_SECRET=troque-por-um-segredo-longo \
   -v "$PWD/data:/data" \
   en430
 # http://localhost:8080

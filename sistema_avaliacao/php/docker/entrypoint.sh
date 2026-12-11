@@ -16,4 +16,10 @@ else
     echo "[entrypoint] Banco existente em $DB_FILE — migração ignorada."
 fi
 
+# O painel /admin não tem senha padrão: sem ADMIN_SECRET (>= 12 caracteres)
+# ele fica desabilitado. O restante da aplicação sobe normalmente.
+if [ "${#ADMIN_SECRET}" -lt 12 ]; then
+    echo "[entrypoint] AVISO: ADMIN_SECRET ausente ou com menos de 12 caracteres — painel /admin desabilitado."
+fi
+
 exec "$@"

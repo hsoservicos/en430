@@ -8,6 +8,9 @@
 // ─── Configurar ambiente de teste ───────────────────────────
 putenv('APP_ENV=testing');
 putenv('APP_DEBUG=1');
+if (getenv('ADMIN_SECRET') === false) {
+    putenv('ADMIN_SECRET=segredo_de_teste_admin_en430');
+}
 
 // ─── Carregar arquivos principais ───────────────────────────
 $baseDir = dirname(__DIR__);

@@ -523,7 +523,7 @@ Banco OK! Total: 2803 questões
    ```
    http://localhost/en430/sistema_avaliacao/php/admin-login
    ```
-2. Digite a senha de administração: **admin_enfermagem_2026**
+2. Digite a senha de administração definida em `ADMIN_SECRET` (seção 13.1)
    > ⚠️ **Importante:** Altere esta senha em produção! (Veja seção 13)
 3. ✅ **Esperado:** Painel administrativo com estatísticas do sistema
 
@@ -591,28 +591,21 @@ Se você quiser URLs mais curtas (ex: `http://localhost/avaliacao/`), siga este 
 
 ### 13.1. Alterar a senha de administração
 
-A senha padrão do admin é: `admin_enfermagem_2026`
+Não existe senha padrão: o painel só funciona com a variável de ambiente `ADMIN_SECRET`
+(mínimo 12 caracteres). Sem ela, o painel mostra "Painel administrativo indisponível".
 
 Para alterá-la:
 
-1. **Localize o arquivo de configuração:**
-   ```
-   C:\xampp\htdocs\en430\sistema_avaliacao\php\config.php
-   ```
+1. **Abra** `C:\xampp\apache\conf\httpd.conf` com o Bloco de Notas (como administrador).
 
-2. **Abra com o Bloco de Notas** (clique direito → Abrir com → Bloco de Notas)
-
-3. **Localize a linha:**
-   ```php
-   define('ADMIN_SECRET', getenv('ADMIN_SECRET') ?: 'admin_enfermagem_2026');
+2. **Adicione ao final** (troque pelo seu segredo, com pelo menos 12 caracteres):
+   ```apache
+   SetEnv ADMIN_SECRET "SEU_SEGREDO_LONGO_AQUI"
    ```
 
-4. **Altere a senha:**
-   ```php
-   define('ADMIN_SECRET', getenv('ADMIN_SECRET') ?: 'SUA_NOVA_SENHA_AQUI');
-   ```
+3. **Salve** e reinicie o Apache no XAMPP Control Panel.
 
-5. **Salve o arquivo** e feche
+> Não edite o `config.php`: ele não tem mais senha padrão e lê o segredo só do ambiente.
 
 ### 13.2. Funções do painel administrativo
 
@@ -1130,7 +1123,7 @@ http://192.168.X.X/en430/sistema_avaliacao/php/
 
 :: ─── 3. ACESSAR O ADMIN ───────────────────────────────
 http://localhost/en430/sistema_avaliacao/php/admin-login
-:: Senha padrão: admin_enfermagem_2026
+:: Senha do admin: definida em ADMIN_SECRET (httpd.conf, SetEnv)
 
 :: ─── 4. PARAR O APACHE ────────────────────────────────
 :: XAMPP Control Panel → "Stop"

@@ -415,10 +415,21 @@ class FrontControllerDatabaseTest extends PHPUnit\Framework\TestCase
     {
         $this->criarBancoTeste();
         $output = $this->captureRouteOutput('admin-login', 'POST', [
-            'csrf_token' => 'test_token', 'senha_admin' => ADMIN_SECRET,
+            'csrf_token' => 'test_token', 'senha_admin' => segredoAdmin(),
         ], ['csrf_token' => 'test_token']);
         $this->assertEmpty($output, 'Admin login deve redirecionar sem renderizar view');
         $this->assertTrue(!empty($_SESSION['admin_authenticated']));
+    }
+
+    public function testPostAdminNaoAutenticaMesmoComSenhaCorreta(): void
+    {
+        $this->criarBancoTeste();
+        $this->captureRouteOutput('admin', 'POST', [
+            'csrf_token' => 'test_token', 'senha_admin' => segredoAdmin(),
+        ], ['csrf_token' => 'test_token']);
+        $this->assertTrue(empty($_SESSION['admin_authenticated']),
+            'POST /admin não pode autenticar: só /admin-login, com CSRF e rate limiting');
+        $this->assertSame('admin-login', $_SESSION['_test_redirect'] ?? null);
     }
 
     public function testAvaliacaoNaoEncontrada(): void

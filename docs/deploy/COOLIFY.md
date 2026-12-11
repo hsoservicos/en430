@@ -58,8 +58,7 @@ e define `APP_DB_PATH=/data/avaliacao.db`.
 |----------|:-----------:|----------------------|
 | `APP_DB_PATH` | ✅ | `/data/avaliacao.db` — deve coincidir com o volume |
 | `APP_DEBUG` | — | `0` em produção |
-| `SECRET_KEY` | ✅ | string longa e aleatória (sessão) |
-| `ADMIN_SECRET` | ✅ | senha do painel `/admin` — troque o padrão |
+| `ADMIN_SECRET` | ✅ | senha do painel `/admin`, **mínimo 12 caracteres**, aleatória (ex.: `openssl rand -base64 24`). Não há valor padrão no código: sem ela o painel fica desabilitado e o log registra `Painel admin desabilitado` |
 
 Segredos ficam **somente** no Coolify (Environment Variables) e nunca no repositório.
 O `.env.example` do projeto lista os nomes sem valores.
@@ -223,8 +222,7 @@ data da última execução.
 | `unhealthy` e 500 | Volume `/data` ausente ou sem permissão | Verifique o mount e o `chown` do entrypoint |
 | Banco vazio após deploy | `APP_DB_PATH` diferente do volume | Padronize `/data/avaliacao.db` |
 | 404 em rotas | `mod_rewrite`/`.htaccess` inativo | Confirme `a2enmod rewrite` e `AllowOverride All` |
-| Login quebrado após deploy | `SECRET_KEY` alterada | Mantenha a mesma chave entre deploys |
-| `admin` inacessível | `ADMIN_SECRET` padrão | Defina a variável e redeploy |
+| `admin` mostra "Painel administrativo indisponível" | `ADMIN_SECRET` ausente ou com menos de 12 caracteres | Defina a variável no Coolify e redeploy |
 | Imagem não atualiza | Auto-deploy desligado | `coolify deploy uuid <uuid>` |
 
 ---

@@ -556,20 +556,13 @@ function handleAdmin(): void {
         return;
     }
     
-    // Processar login admin via POST
+    // A autenticação acontece só em POST /admin-login, que exige CSRF e
+    // aplica rate limiting. POST /admin não aceita senha.
     if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-        $senha = trim($_POST['senha_admin'] ?? '');
-        if ($senha === ADMIN_SECRET) {
-            $_SESSION['admin_authenticated'] = true;
-            regenerateSessionId();
-            renderAdminPainel();
-        } else {
-            flash('erro', '❌ Senha de administração incorreta.');
-            view('admin_login');
-        }
+        redirect('admin-login');
         return;
     }
-    
+
     view('admin_login');
 }
 
@@ -577,6 +570,15 @@ function handleAdmin(): void {
  * Login admin via POST separado
  */
 function handleAdminLogin(): void {
+    // Sem ADMIN_SECRET válido no ambiente, o painel fica fechado
+    if (!adminHabilitado()) {
+        error_log('[en430] Painel admin desabilitado: defina ADMIN_SECRET com pelo menos '
+            . ADMIN_SECRET_MIN_LEN . ' caracteres no ambiente.');
+        flash('erro', '🔒 Painel administrativo indisponível: configuração pendente no servidor.');
+        view('admin_login');
+        return;
+    }
+
     // Verificar rate limiting
     if (checkLoginAttempts()) {
         $tempo = getLoginBlockTime();
@@ -587,7 +589,7 @@ function handleAdminLogin(): void {
     }
     
     $senha = trim($_POST['senha_admin'] ?? '');
-    if ($senha === ADMIN_SECRET) {
+    if (verificarSenhaAdmin($senha)) {
         recordLoginAttempt(true); // Resetar tentativas
         $_SESSION['admin_authenticated'] = true;
         regenerateSessionId();
