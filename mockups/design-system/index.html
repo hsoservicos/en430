@@ -168,13 +168,16 @@
   .credito a{color:var(--verde-2)}
 
   /* formularios responsivos */
-  .form-grid{display:grid;grid-template-columns:1fr;gap:1rem}
+  .form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
   .form-grid .full{grid-column:1/-1}
   .form-grid .campo{max-width:none;margin:0}
   .campo textarea{font:inherit;font-size:1rem;padding:.7rem .75rem;border:1px solid #b9cbc6;
        border-radius:var(--raio-sm);background:#fff;min-height:96px;resize:vertical;color:var(--tinta)}
   .campo textarea:focus{outline:3px solid rgba(17,105,91,.35);outline-offset:1px;border-color:var(--verde)}
   .campo input,.campo select{font-size:1rem}
+  /* RM-03 M1: campos ocupam a coluna sem impor a largura intrínseca do controle */
+  .campo{grid-template-columns:minmax(0,1fr)}
+  .campo input,.campo select,.campo textarea{width:100%;min-width:0}
   .form-acoes{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
   .form-acoes .btn{flex:0 1 auto}
   .regra-lista{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--tinta-2)}
@@ -202,12 +205,14 @@
     .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}
   }
   @media (max-width:680px){
-    .g2,.g3{grid-template-columns:1fr}
+    .g2,.g3{grid-template-columns:minmax(0,1fr)}
     .thumbs,.proporcoes{grid-template-columns:1fr}
     section{padding:2rem 0}
     .nav ul{gap:.75rem;font-size:.85rem}
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  /* RM-03 M1: URLs e e-mails longos quebram a linha em vez de alargar a página (320/360 px) */
+  .mockbar,a,.url{overflow-wrap:anywhere}
 </style>
 </head>
 <body>
@@ -750,7 +755,7 @@ destino: <strong>https://enfermagem.appservice.tec.br/design-system/</strong> ·
     <div class="foot">
       <div>
         <strong>Enfermagem · design system (mock)</strong><br>
-        <span style="font-size:.86rem">https://enfermagem.appservice.tec.br/design-system/</span>
+        <span class="url" style="font-size:.86rem">https://enfermagem.appservice.tec.br/design-system/</span>
       </div>
       <nav aria-label="Links do rodapé">
         <a href="../">Apresentação</a>
