@@ -80,6 +80,7 @@ Enquanto a verificação não estiver registrada, o estado máximo da entrega é
 | Entrega | Situação |
 |---------|----------|
 | Mock `mockups/index.html` | Layout responsivo com breakpoints em 980 px e 640 px; **revisão nas 8 larguras pendente** |
+| Mocks `/`, `/design-system/` e `/politica-de-privacidade/` (2026-12-11) | M1 aprovado nas 8 larguras + 640/960 (zoom 200%) após correção; teclado e revisão humana pendentes — 🟪. Evidência: [EVIDENCIA_RM-03_MOCKUPS_2026-12-11](auditorias/EVIDENCIA_RM-03_MOCKUPS_2026-12-11.md) |
 | Sistema atual (EN_430) | Fora do escopo desta regra até a migração para o novo projeto |
 
 ## 7. Controle do documento

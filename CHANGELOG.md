@@ -70,6 +70,10 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Corrigido
 
+- **Rolagem horizontal dos mockups (RM-03 M1):** Design System a 320 px e Política a 320, 360 e
+  390 px. URLs e e-mails longos passam a quebrar; grades de uma coluna e campos do formulário usam
+  `minmax(0, 1fr)`, o que também evita o select "Módulo" invadir o campo vizinho a 1024+ px.
+  Evidência: 30/30 combinações sem transbordo (`docs/auditorias/EVIDENCIA_RM-03_MOCKUPS_2026-12-11.md`).
 - **Build da imagem Docker** voltou a funcionar: o `.dockerignore` excluía `docs/` e o `COPY` da
   política quebrava o build; adicionada exceção para o arquivo canônico.
 - **`/scripts/*.php` bloqueado por HTTP** no `.htaccess` (antes a rotina de inativas respondia 200
