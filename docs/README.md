@@ -61,6 +61,7 @@
 | [RELATORIO_EVOLUCAO.md](auditorias/RELATORIO_EVOLUCAO.md) | Evolução do projeto, métricas e cobertura |
 | [RELATORIO_SEGURANCA_STACK_2026-11-22.md](auditorias/RELATORIO_SEGURANCA_STACK_2026-11-22.md) | **Segurança do stack:** CVEs de PHP/Apache de nov/2026, hardening do runtime e riscos residuais |
 | [AUDITORIA_ARTEFATOS_PESQUISA_2026-11-23.md](auditorias/AUDITORIA_ARTEFATOS_PESQUISA_2026-11-23.md) | **Artefatos de pesquisa:** 21 fichas verificadas, 7 achados e 1 correção |
+| [AUDITORIA_GERAL_ANDAMENTO_2026-12-11.md](auditorias/AUDITORIA_GERAL_ANDAMENTO_2026-12-11.md) | **Auditoria geral de andamento:** produto, CI, pesquisa, planejamento e mockups; 19 achados (5 altos) |
 | [EVIDENCIA_RM-03_MOCKUPS_2026-12-11.md](auditorias/EVIDENCIA_RM-03_MOCKUPS_2026-12-11.md) | **RM-03 nos mockups:** rolagem horizontal corrigida; 30/30 combinações de largura sem transbordo |
 
 ## 🗂️ Referências e arquivo
