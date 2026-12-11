@@ -7,10 +7,25 @@
 #   docker build -t en430 .
 FROM php:8.6-apache
 
-# mbstring não vem compilado na imagem oficial 8.6 (exigido pelo composer/PHPUnit)
-RUN apt-get update \
+# mbstring não vem compilado na imagem oficial 8.6 (exigido pelo composer/PHPUnit).
+# Depois da compilação:
+#   - remove o toolchain que a imagem oficial mantém ($PHPIZE_DEPS: gcc, g++, make,
+#     autoconf...) e os cabeçalhos de C (libc6-dev vem marcado como manual na base, por isso
+#     é nomeado explicitamente) e o libonig-dev; isso elimina linux-libc-dev, que concentrava
+#     as CVEs HIGH/CRITICAL apontadas pelo Trivy e não tem uso em runtime;
+#   - mantém libonig5 (biblioteca de runtime do mbstring) marcada como manual;
+#   - aplica as atualizações de segurança da base Debian (OpenSSL, zstd etc.).
+RUN set -eux \
+    && apt-get update \
     && apt-get install -y --no-install-recommends libonig-dev \
     && docker-php-ext-install mbstring \
+    && apt-mark manual libonig5 \
+    && apt-get purge -y --auto-remove \
+        -o APT::AutoRemove::RecommendsImportant=false \
+        libonig-dev $PHPIZE_DEPS \
+        libc6-dev libcrypt-dev libc-dev-bin rpcsvc-proto linux-libc-dev \
+    && apt-get upgrade -y --no-install-recommends \
+    && php -m | grep -qx mbstring \
     && rm -rf /var/lib/apt/lists/*
 
 # Módulos do Apache necessários para o .htaccess do front controller
