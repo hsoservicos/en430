@@ -1,20 +1,32 @@
 <?php
 /**
- * recriar_questoes.php — Recria o banco com 2.803 questões
- * 
- * Remove a tabela 'questoes' e a recria com distribuição variada
- * usando prefixos textuais para gerar variações.
- * 
- * Uso: php scripts/recriar_questoes.php
+ * recriar_questoes.php — LEGADO: recria a tabela com 2.803 registros
+ *
+ * ⚠️ Não use em instalação nova. O banco canônico tem 495 questões
+ * (scripts/migrate.php, executado pelo entrypoint). Este script multiplica os
+ * mesmos 495 enunciados por 5 a 7 prefixos textuais (PREFIXOS_ENUNCIADO_LEGADO):
+ * não cria questões novas. Também apaga a tabela 'questoes' e muda os IDs, o que
+ * invalida o histórico de avaliações já gravado.
+ *
+ * Mantido só para reproduzir o banco de produção antigo.
+ * Uso: php scripts/recriar_questoes.php --confirmar-legado
  */
 
 $startTime = microtime(true);
 
 require_once __DIR__ . '/../config.php';
+
+if (!in_array('--confirmar-legado', $argv ?? [], true)) {
+    fwrite(STDERR, "recriar_questoes.php é LEGADO: gera 2.803 cópias com prefixo dos 495 enunciados,\n"
+        . "apaga a tabela 'questoes' e invalida o histórico de avaliações.\n"
+        . "O banco canônico (495) é criado por scripts/migrate.php.\n"
+        . "Para executar mesmo assim: php scripts/recriar_questoes.php --confirmar-legado\n");
+    exit(1);
+}
 require_once __DIR__ . '/../db.php';
 
 echo "========================================\n";
-echo "  🔄 RECRIAR QUESTÕES (2.803)\n";
+echo "  🔄 RECRIAR QUESTÕES — LEGADO (2.803 registros, 495 enunciados)\n";
 echo "========================================\n\n";
 
 $db = getDB();
@@ -38,14 +50,7 @@ $db->exec("
 ");
 echo "   ✅ Tabela recriada\n\n";
 
-$prefixos = [
-    "",
-    "Considerando seus conhecimentos, ",
-    "Assinale a alternativa correta: ",
-    "Sobre o tema, é correto afirmar que ",
-    "Em relação a este assunto, ",
-    "Analise a seguinte questão: ",
-];
+$prefixos = array_merge([""], PREFIXOS_ENUNCIADO_LEGADO);
 
 // Carregar dados das questões diretamente
 require_once __DIR__ . '/questions_data.php';

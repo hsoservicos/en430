@@ -9,7 +9,7 @@ mkdir -p "$DB_DIR"
 chown -R www-data:www-data "$DB_DIR"
 
 if [ ! -s "$DB_FILE" ]; then
-    echo "[entrypoint] Banco ausente em $DB_FILE — executando migração inicial..."
+    echo "[entrypoint] Banco ausente em $DB_FILE — executando migração inicial (banco canônico: 495 questões)."
     su -s /bin/sh www-data -c "php /var/www/html/scripts/migrate.php" \
         || echo "[entrypoint] AVISO: migração falhou; a aplicação subirá sem questões."
 else

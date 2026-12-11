@@ -614,12 +614,21 @@ function badgeNota(float $pct): string {
 }
 
 /**
- * Chave de comparação de enunciado: ignora espaços extras e caixa.
- * Registros importados mais de uma vez têm o mesmo texto com IDs diferentes.
+ * Chave de comparação de enunciado: ignora espaços extras, caixa e um prefixo
+ * legado no início (PREFIXOS_ENUNCIADO_LEGADO). Assim, as cópias geradas por
+ * scripts/recriar_questoes.php contam como o mesmo enunciado.
  */
 function chaveEnunciado(string $texto): string {
-    $texto = trim(preg_replace('/\s+/u', ' ', $texto) ?? $texto);
-    return function_exists('mb_strtolower') ? mb_strtolower($texto, 'UTF-8') : strtolower($texto);
+    $minusculas = fn(string $t): string =>
+        function_exists('mb_strtolower') ? mb_strtolower($t, 'UTF-8') : strtolower($t);
+    $chave = $minusculas(trim(preg_replace('/\s+/u', ' ', $texto) ?? $texto));
+    foreach (PREFIXOS_ENUNCIADO_LEGADO as $prefixo) {
+        $p = $minusculas(trim($prefixo)) . ' ';
+        if (str_starts_with($chave, $p)) {
+            return substr($chave, strlen($p));
+        }
+    }
+    return $chave;
 }
 
 /**

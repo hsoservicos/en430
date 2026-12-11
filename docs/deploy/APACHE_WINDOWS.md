@@ -338,7 +338,7 @@ C:\xampp\htdocs\en430\                   # DocumentRoot para o projeto
         ├── functions.php                 # Funções (auth, CSRF, helpers)
         ├── router.php                    # Roteador para PHP built-in server
         ├── .htaccess                     # Regras de rewrite para Apache
-        ├── avaliacao.db                  # Banco SQLite (2803 questões)
+        ├── avaliacao.db                  # Banco SQLite (495 questões)
         ├── README.md                     # Documentação do sistema
         ├── assets\
         │   ├── css\style.css             # Folha de estilos
@@ -537,12 +537,12 @@ O sistema já inclui um `.htaccess` em `sistema_avaliacao/php/.htaccess` com as 
 :: No diretório PHP do sistema:
 cd C:\Apache24\htdocs\en430\sistema_avaliacao\php
 
-:: Recriar o banco com todas as tabelas e questões
-php scripts\recriar_questoes.php
+:: Criar o banco com todas as tabelas e questões
+php scripts\migrate.php
 
 :: Verificar o banco de dados
 php -r "$db = new SQLite3('avaliacao.db'); echo $db->querySingle('SELECT COUNT(*) FROM questoes') . ' questões\n';"
-:: Deve retornar: 2803 questões
+:: Deve retornar: 495 questões
 ```
 
 ### 9.4. Testar o sistema de avaliação
