@@ -612,3 +612,45 @@ function badgeNota(float $pct): string {
     if ($pct >= 50) return '📚 Bom!';
     return '📖 Precisa estudar mais!';
 }
+
+/**
+ * Chave de comparação de enunciado: ignora espaços extras e caixa.
+ * Registros importados mais de uma vez têm o mesmo texto com IDs diferentes.
+ */
+function chaveEnunciado(string $texto): string {
+    $texto = trim(preg_replace('/\s+/u', ' ', $texto) ?? $texto);
+    return function_exists('mb_strtolower') ? mb_strtolower($texto, 'UTF-8') : strtolower($texto);
+}
+
+/**
+ * Sorteia questões para uma prova sem repetir enunciado.
+ *
+ * @param array<int,string> $disponiveis   id => texto das questões elegíveis
+ * @param int[]             $respondidasIds IDs já respondidos pelo estudante
+ * @return int[] IDs sorteados, no máximo um por enunciado
+ *
+ * Um enunciado já respondido (por qualquer ID) só volta quando todos os
+ * enunciados elegíveis já foram respondidos. Dentro da mesma prova, nunca repete.
+ */
+function selecionarQuestoesUnicas(array $disponiveis, array $respondidasIds, int $quantidade): array {
+    $grupos = [];
+    foreach ($disponiveis as $id => $texto) {
+        $grupos[chaveEnunciado((string) $texto)][] = (int) $id;
+    }
+    if (!$grupos || $quantidade <= 0) return [];
+
+    $respondidasChaves = [];
+    foreach ($respondidasIds as $id) {
+        if (isset($disponiveis[$id])) $respondidasChaves[chaveEnunciado((string) $disponiveis[$id])] = true;
+    }
+    $candidatas = array_diff_key($grupos, $respondidasChaves) ?: $grupos;
+
+    $chaves = array_keys($candidatas);
+    shuffle($chaves);
+    $selecionadas = [];
+    foreach (array_slice($chaves, 0, $quantidade) as $chave) {
+        $ids = $candidatas[$chave];
+        $selecionadas[] = $ids[array_rand($ids)];
+    }
+    return $selecionadas;
+}

@@ -402,6 +402,34 @@ class FrontControllerDatabaseTest extends PHPUnit\Framework\TestCase
         $pdoCheck = null;
     }
 
+    public function testNovaAvaliacaoNaoRepeteEnunciado(): void
+    {
+        $pdo = $this->criarBancoTeste();
+        $pdo->exec("INSERT INTO questoes (modulo, dificuldade, texto, opcao_a, opcao_b, opcao_c, opcao_d, resposta) VALUES
+            (3,'Fácil','Afebril significa?','Com febre','Sem febre','Febre alta','Febre baixa','B'),
+            (3,'Fácil','Afebril significa?','Com febre','Sem febre','Febre alta','Febre baixa','B'),
+            (3,'Fácil',' afebril  significa? ','Com febre','Sem febre','Febre alta','Febre baixa','B'),
+            (3,'Médio','Cianose significa?','Palidez','Azulada','Avermelhado','Amarelado','B')");
+        $estudante = $this->criarEstudanteTeste($pdo);
+        $pdo = null;
+        $this->captureRouteOutput('nova-avaliacao', 'POST', [
+            'csrf_token' => 'test_token', 'dificuldade' => 'todas',
+        ], [
+            'estudante_id' => (int)$estudante['id'],
+            'csrf_token' => 'test_token',
+        ]);
+        $pdoCheck = new PDO("sqlite:" . $this->dbPath());
+        $av = $pdoCheck->query("SELECT total_questoes, questoes_ids FROM avaliacoes")->fetch(PDO::FETCH_ASSOC);
+        $ids = json_decode($av['questoes_ids'], true);
+        $in = implode(',', array_map('intval', $ids));
+        $textos = $pdoCheck->query("SELECT texto FROM questoes WHERE id IN ($in)")->fetchAll(PDO::FETCH_COLUMN);
+        $chaves = array_map('chaveEnunciado', $textos);
+        $this->assertSame(10, (int)$av['total_questoes'], '10 enunciados únicos no banco de teste');
+        $this->assertCount(10, $ids);
+        $this->assertSame(count($chaves), count(array_unique($chaves)), 'Nenhum enunciado repetido na prova');
+        $pdoCheck = null;
+    }
+
     public function testAdminLoginSenhaErrada(): void
     {
         $this->criarBancoTeste();

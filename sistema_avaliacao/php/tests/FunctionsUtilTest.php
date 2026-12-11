@@ -728,4 +728,48 @@ class FunctionsUtilTest extends PHPUnit\Framework\TestCase
         $this->assertStringNotContainsString('admin_enfermagem_2026', $config);
         $this->assertStringNotContainsString('enfermagem_en430_secret_key_2026', $config);
     }
+
+    // --- P1: não repetir enunciado na mesma prova ---
+
+    public function testChaveEnunciadoNormalizaEspacosECaixa(): void
+    {
+        $this->assertSame(chaveEnunciado('  Afebril   significa?'), chaveEnunciado("afebril\tSIGNIFICA? "));
+        $this->assertNotSame(chaveEnunciado('Afebril significa?'), chaveEnunciado('Cianose significa?'));
+    }
+
+    public function testSelecaoNaoRepeteEnunciado(): void
+    {
+        $disponiveis = [1 => 'Texto A', 2 => 'Texto A', 3 => 'texto  a', 4 => 'Texto B', 5 => 'Texto C'];
+        for ($i = 0; $i < 50; $i++) {
+            $ids = selecionarQuestoesUnicas($disponiveis, [], 20);
+            $this->assertCount(3, $ids, 'Uma questão por enunciado');
+            $chaves = array_map(fn($id) => chaveEnunciado($disponiveis[$id]), $ids);
+            $this->assertSame(count($chaves), count(array_unique($chaves)));
+        }
+    }
+
+    public function testSelecaoExcluiEnunciadoJaRespondidoPorOutroId(): void
+    {
+        $disponiveis = [1 => 'Texto A', 2 => 'Texto A', 3 => 'Texto B', 4 => 'Texto C'];
+        for ($i = 0; $i < 50; $i++) {
+            $ids = selecionarQuestoesUnicas($disponiveis, [1], 20);
+            $this->assertNotContains(2, $ids, 'Cópia de enunciado já respondido não volta');
+            $this->assertEqualsCanonicalizing([3, 4], $ids);
+        }
+    }
+
+    public function testSelecaoRepeteQuandoTudoJaFoiRespondido(): void
+    {
+        $disponiveis = [1 => 'Texto A', 2 => 'Texto A', 3 => 'Texto B'];
+        $ids = selecionarQuestoesUnicas($disponiveis, [1, 3], 20);
+        $this->assertCount(2, $ids, 'Libera repetição entre provas, nunca dentro da prova');
+    }
+
+    public function testSelecaoRespeitaQuantidadeEVazio(): void
+    {
+        $disponiveis = [];
+        for ($i = 1; $i <= 30; $i++) $disponiveis[$i] = "Enunciado $i";
+        $this->assertCount(20, selecionarQuestoesUnicas($disponiveis, [], 20));
+        $this->assertSame([], selecionarQuestoesUnicas([], [], 20));
+    }
 }
