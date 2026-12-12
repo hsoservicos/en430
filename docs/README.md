@@ -20,6 +20,7 @@
 | Documento | Conteúdo |
 |-----------|----------|
 | [**ementa.md**](ementa.md) | **Ementa de referência do curso:** 1.200h + 600h de estágio, 4 módulos e 17 componentes |
+| [**PESQUISA_PERSISTENCIA_DE_DADOS.md**](planejamento/PESQUISA_PERSISTENCIA_DE_DADOS.md) | **Pesquisa de 2026-12-12:** banco, migrations, backup e retenção do projeto enfermagem; lacunas e decisões pendentes |
 | [**ADR-002**](planejamento/ADR-002_ESTACIONAR_EN430_E_FOCO_NO_ENFERMAGEM.md) | **Decisão de 2026-12-11:** EN_430 estacionado (só manutenção) e foco na elaboração do projeto enfermagem |
 | [**PROGRESSO_PLANEJAMENTO.md**](planejamento/PROGRESSO_PLANEJAMENTO.md) | **Fonte de verdade do planejamento:** gates, questões abertas, plano de ação e checklist do G0-C |
 | [**INFRAESTRUTURA_NOVO_PROJETO.md**](planejamento/INFRAESTRUTURA_NOVO_PROJETO.md) | **Infraestrutura isolada do novo projeto:** ADR-001, arquitetura-alvo, provisionamento, backup e critérios do G0-C |

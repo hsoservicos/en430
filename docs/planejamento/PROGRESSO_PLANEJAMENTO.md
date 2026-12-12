@@ -198,3 +198,4 @@ passa a ser verificada neste painel.
 | 2026-11-23 | E8 | Congelamento | Auto-deploy do EN_430 desativado no app `2iweyqxekxmminhiwgyv5bvk` (`is_auto_deploy_enabled=false`) e etiqueta `estacionado` aplicada; app `running:healthy` e `GET /` = 200; ação 2 concluída e checklist G0-C em 6 de 9 |
 | 2026-11-23 | — | Stack | Verificação da stack: PHP 8.6 + Apache + Composer/PHPUnit mantidos; `pdo_pgsql` e `redis` ainda não instalados na imagem |
 | 2026-12-11 | — | Decisão | ADR-002 registrada: EN_430 estacionado (só manutenção, com fronteira escrita) e foco na elaboração do projeto enfermagem; reafirma o ADR-001. Não decide Q1–Q8 nem onde o código do enfermagem viverá |
+| 2026-12-12 | — | Pesquisa | Pesquisa de persistência de dados publicada em `PESQUISA_PERSISTENCIA_DE_DADOS.md` (PostgreSQL 18 suportado até 2030-11-14, backup do Coolify só por dump, 6 lacunas P1–P6); 5 decisões D1–D5 pendentes; nenhum recurso criado |
