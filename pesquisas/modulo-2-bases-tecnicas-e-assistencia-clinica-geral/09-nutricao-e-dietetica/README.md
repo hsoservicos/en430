@@ -6,9 +6,9 @@
 | Carga horária de referência | 40h |
 | Itens-alvo | 150 |
 | Prioridade | Média |
-| Cobertura atual no projeto | 🔴 inexistente |
+| Cobertura atual no projeto | 🟡 pesquisa e especificação; nenhum item redigido |
 | Pré-requisitos | 01, 07, 08 |
-| Status | ⬜ Não iniciado |
+| Status | 🟦 Em pesquisa (artefatos prontos; faltam banco de imagens e pacote de validação) |
 
 ## 1. Escopo na ementa
 
@@ -51,26 +51,29 @@ enfermagem** (administração, cuidados, monitorização) e o que é da nutricio
 
 ## 5. Entregáveis
 
-- [ ] `fontes/README.md`
-- [ ] `artefatos/ficha_materia.md`
-- [ ] `artefatos/mapa_unidades.md`
-- [ ] `artefatos/matriz_competencias.md`
-- [ ] `artefatos/proposta_itens.md` — 150 itens.
-- [ ] `artefatos/proposta_materiais.md` — tabela de dietas e fluxo de TNE.
+- [x] `fontes/README.md`
+- [x] `artefatos/ficha_materia.md`
+- [x] `artefatos/mapa_unidades.md`
+- [x] `artefatos/matriz_competencias.md`
+- [x] `artefatos/proposta_itens.md` — 150 itens.
+- [x] `artefatos/proposta_materiais.md` — tabela de dietas e fluxo de TNE.
 
 ## 6. Critérios de conclusão
 
-- [ ] 9 unidades mapeadas e ampliadas.
-- [ ] Fronteira de competência com a Nutrição declarada.
-- [ ] Objetivos observáveis por unidade.
-- [ ] Competências e pré-requisitos declarados.
-- [ ] 150 itens-alvo especificados.
-- [ ] Materiais e recursos indicados.
-- [ ] Riscos de desatualização anotados.
-- [ ] Registro e `PROGRESSO.md` atualizados.
+- [x] 9 unidades mapeadas e ampliadas.
+- [x] Fronteira de competência com a Nutrição declarada.
+- [x] Objetivos observáveis por unidade.
+- [x] Competências e pré-requisitos declarados.
+- [x] 150 itens-alvo especificados.
+- [x] Materiais e recursos indicados (**sem banco de imagens**, pendência).
+- [x] Riscos de desatualização anotados.
+- [x] Registro e `PROGRESSO.md` atualizados.
+- [ ] Banco de imagens (RM-04) — **pendente; mantém a matéria em 🟦**.
+- [ ] Pacote de validação — **pendente**.
 
 ## 7. Registro de execução
 
 | Data | Etapa | Resultado |
 |------|-------|-----------|
 | 2026-11-21 | Ficha criada | Escopo proposto; aguardando confirmação para iniciar a pesquisa |
+| 2026-12-12 | Pesquisa | 14 fontes (textos da RDC 503/2021, da Norma do COFEN 453/2014, do Voto 075/2021 e da Nota Técnica 165/2026 do CFN lidos); ficha, mapa (9 unidades, 40 h), matriz com quadro "quem faz o quê", proposta de 150 itens (Aplicar + Analisar 41,3%) e de materiais. **Achados:** a RDC 503 atribui a administração da NE ao **enfermeiro** (o técnico atua por delegação), o que corrige a leitura solta "técnico administra"; a Portaria 272/1998 (TNP) tem situação incerta; a Norma do COFEN cita a RDC 63/2000 já revogada. Status ⬜ → 🟦 (não sobe a 🟪 sem imagens). Sem 🟢 |
