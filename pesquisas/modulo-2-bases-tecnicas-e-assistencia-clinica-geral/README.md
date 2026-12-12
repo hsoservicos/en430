@@ -16,7 +16,7 @@ volume de conteúdo já existente no projeto (Fundamentos).
 | 1 | 07 | [Fundamentos e Semiotécnica de Enfermagem](07-fundamentos-e-semiotecnica-de-enfermagem/) | 120h | 400 | Alta | ⬜ |
 | 2 | 08 | [Farmacologia e Cálculo de Medicamentos](08-farmacologia-e-calculo-de-medicamentos/) | 70h | 300 | Alta | ⬜ |
 | 3 | 10 | [Enfermagem em Clínica Médica](10-enfermagem-em-clinica-medica/) | 100h | 350 | Alta | ⬜ |
-| 4 | 09 | [Nutrição e Dietética](09-nutricao-e-dietetica/) | 40h | 150 | Média | ⬜ |
+| 4 | 09 | [Nutrição e Dietética](09-nutricao-e-dietetica/) | 40h | 150 | Média | 🟪 |
 
 > Fundamentos vem primeiro por ser pré-requisito de tudo. Farmacologia antes de Clínica Médica
 > porque os "certos" e o cálculo são aplicados na assistência às doenças crônicas.

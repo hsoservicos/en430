@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 500" role="img" aria-labelledby="t d" width="1040" height="500">
+  <title id="t">Reforçar uma orientação em linguagem simples</title>
+  <desc id="d">Cinco passos: ouvir, falar com palavras simples, pedir que a pessoa repita com as próprias palavras, reforçar o plano da equipe e comunicar as dúvidas.</desc>
+  <rect width="1040" height="500" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Reforçar uma orientação em linguagem simples</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 09, unidade 9</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Ouvir</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Pergunte o que a pessoa já sabe e o</text>
+    <text x="54" y="177" font-size="14" fill="#334155">que a preocupa.</text>
+    <rect x="370" y="100" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="398" cy="128" r="17" fill="#0d4f45"/><text x="398" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="424" y="130" font-size="16" font-weight="700" fill="#16211f">Falar simples</text>
+    <text x="384" y="158" font-size="14" fill="#334155">Palavras do dia a dia, uma ideia de</text>
+    <text x="384" y="177" font-size="14" fill="#334155">cada vez.</text>
+    <rect x="700" y="100" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="728" cy="128" r="17" fill="#0d4f45"/><text x="728" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="754" y="130" font-size="16" font-weight="700" fill="#16211f">Confirmar</text>
+    <text x="714" y="158" font-size="14" fill="#334155">Peça que repita com as próprias</text>
+    <text x="714" y="177" font-size="14" fill="#334155">palavras.</text>
+    <rect x="40" y="280" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="308" r="17" fill="#0d4f45"/><text x="68" y="314" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4</text>
+    <text x="94" y="310" font-size="16" font-weight="700" fill="#16211f">Reforçar o plano</text>
+    <text x="54" y="338" font-size="14" fill="#334155">Repita só o que o enfermeiro e o</text>
+    <text x="54" y="357" font-size="14" fill="#334155">nutricionista definiram.</text>
+    <rect x="370" y="280" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="398" cy="308" r="17" fill="#0d4f45"/><text x="398" y="314" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">5</text>
+    <text x="424" y="310" font-size="16" font-weight="700" fill="#16211f">Comunicar dúvidas</text>
+    <text x="384" y="338" font-size="14" fill="#334155">Dúvida nova vai ao enfermeiro;</text>
+    <text x="384" y="357" font-size="14" fill="#334155">registre.</text>
+    <rect x="710" y="280" width="290" height="160" rx="12" fill="#fef2f2" stroke="#b91c1c"/>
+    <text x="726" y="306" font-size="16" font-weight="700" fill="#b91c1c">Evite</text>
+    <text x="726" y="330" font-size="14" fill="#1f2937">• Dizer que pode comer de tudo.</text>
+    <text x="726" y="349" font-size="14" fill="#1f2937">• Inventar uma orientação nova.</text>
+    <text x="726" y="368" font-size="14" fill="#1f2937">• Usar termo técnico sem explicar.</text>
+    <text x="30" y="470" font-size="13" font-weight="600" fill="#b45309">Figura didática. Não traz orientação de dieta nem metas: o plano de alta é definido pela equipe.</text>
+  </g>
+</svg>

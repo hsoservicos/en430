@@ -18,15 +18,14 @@
 | Campos de estágio mapeados | 4 |
 | Fichas de pesquisa criadas | 21 |
 | Pesquisas concluídas (✅) | 0 |
-| Pesquisas em revisão (🟪) | 8 |
+| Pesquisas em revisão (🟪) | 9 |
 | Pesquisas em andamento (🟦) | 0 |
 | Pesquisas aguardando confirmação (🟨) | 0 |
 | **Avanço concluído** | **0 / 17 (0%)** |
-| **Avanço com artefatos produzidos** | **8 / 17 (47,0%)** |
-| Bancos de imagens criados (RM-04) | 8 (50 imagens) |
+| **Avanço com artefatos produzidos** | **9 / 17 (52,9%)** |
+| Bancos de imagens criados (RM-04) | 9 (60 imagens) |
 
-**Próxima matéria sugerida:** `09 — Nutrição e Dietética` (Módulo II, prioridade Média) — 01 a 08
-estão em revisão. Nenhuma pesquisa é iniciada sem confirmação explícita.
+**Próxima matéria sugerida:** `10` (Módulo II); a 09 está em 🟪 com pacote de validação não enviado. Nenhuma pesquisa é iniciada sem confirmação explícita.
 
 **Bloqueio:** a 08 depende de fontes institucionais (medicamentos de alta vigilância, protocolo de
 diluição, manual da bomba). Em 2026-12-11, U4 e U8 foram desbloqueadas; seguem bloqueadas U6, U7 e U10.
@@ -65,7 +64,7 @@ diluição, manual da bomba). Em 2026-12-11, U4 e U8 foram desbloqueadas; seguem
 |:-:|---------|:------:|:------:|:-------------:|:-------------:|:---------:|-----------|
 | 07 | [Fundamentos e Semiotécnica de Enfermagem](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/07-fundamentos-e-semiotecnica-de-enfermagem/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 6 | Validação humana (pacote criado, não enviado); F7 (anexos), F17 e F18 ⚪; deduplicação |
 | 08 | [Farmacologia e Cálculo de Medicamentos](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/08-farmacologia-e-calculo-de-medicamentos/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 7 | F8, F15 e F16 (institucionais, Q1) bloqueiam U6, U7 e U10; validação humana (pacote criado, não enviado) |
-| 09 | [Nutrição e Dietética](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/09-nutricao-e-dietetica/) | Média | ⬜ | — | — | 0 | — |
+| 09 | [Nutrição e Dietética](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/09-nutricao-e-dietetica/) | Média | 🟪 | 2026-12-12 | 2026-12-12 | 14 | Validação por enfermeiro de terapia nutricional, nutricionista e educador (pacote criado, **não enviado**); abrir a RDC que restabeleceu a Portaria 272/1998 e a diretriz BRASPEN; 6 perguntas ao revisor (ficha §8); pré-requisitos 01, 07 e 08 sem parecer |
 | 10 | [Enfermagem em Clínica Médica](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/10-enfermagem-em-clinica-medica/) | Alta | ⬜ | — | — | 0 | — |
 
 ---
@@ -158,3 +157,7 @@ artefatos — é medido à parte (nº de imagens, licenças e unidades cobertas)
 | 2026-12-12 | 02 | Imagens e validação | Banco `imagens/` criado (7 imagens: 5 licenciadas + 2 próprias; U3 a U8; logotipos do CDC/DPDx removidos do ciclo do Ascaris) e pacote `validacao/` preparado (7 arquivos, 587 linhas), **não enviado**. Status segue 🟪 |
 | 2026-12-12 | 06 | Imagens e validação | Banco `imagens/` criado (6 figuras próprias, sem fotografias por ser conteúdo sensível; U7 sem imagem, exceção declarada) e pacote `validacao/` preparado (7 arquivos, 586 linhas), **não enviado**; exige psicólogo(a). Status segue 🟪 |
 | 2026-12-12 | 03 | Correção de contagem | Manifesto e catálogo da 03 passam de 7 para 8 imagens (6 licenciadas + 2 próprias), conforme os arquivos; sem mudança de status |
+| 2026-12-12 | 09 | Pesquisa | Matéria 09 pesquisada: 14 fontes, ficha, mapa (9 unidades, 40 h), matriz, proposta de 150 itens (Aplicar + Analisar 41,3%) e de materiais; status ⬜ → 🟦 (sem banco de imagens, não sobe). RDC 503 põe a administração da NE com o enfermeiro; Portaria 272/1998 (TNP) de situação incerta; Norma do COFEN cita norma revogada |
+| 2026-12-12 | 09 | Imagens | Banco `imagens/` criado (10 figuras próprias, U1 a U9; duas fotos de bomba enteral descartadas por marca em destaque); texto conferido com a RDC 503 e um erro corrigido (art. 268). Status segue 🟦 até o pacote de validação |
+| 2026-12-12 | 09 | Pacote de validação | `validacao/README.md` criado (artefatos, imagens e fontes; perguntas para os três revisores); **não enviado**; prazo de 15 dias corridos a contar do envio real. Status 🟦 → 🟪; sem parecer humano |
+| 2026-12-12 | — | Ponto de retomada | [`RETOMADA.md`](RETOMADA.md) criado com o estado atual, PRs abertos (#18, #19), próximos passos e armadilhas; sem mudança de status |

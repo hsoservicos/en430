@@ -21,7 +21,8 @@
 | 06 | Psicologia Aplicada à Saúde e Humanização | 6 | 0 | 6 | U2, U3, U4, U6, U8, U9 | [imagens/README.md](modulo-1-fundamentos-basicos-e-saude-coletiva/06-psicologia-aplicada-a-saude-e-humanizacao/imagens/README.md) |
 | 07 | Fundamentos e Semiotécnica de Enfermagem | 7 | 7 | 0 | U2, U6, U7, U9 | [imagens/README.md](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/07-fundamentos-e-semiotecnica-de-enfermagem/imagens/README.md) |
 | 08 | Farmacologia e Cálculo de Medicamentos | 4 | 4 | 0 | U3, U7, U11 | [imagens/README.md](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/08-farmacologia-e-calculo-de-medicamentos/imagens/README.md) |
-| — | **Total** | **50** | **38** | **12** | 40 pares matéria-unidade | — |
+| 09 | Nutrição e Dietética | 10 | 0 | 10 | U1, U2, U3, U4, U5, U6, U7, U8, U9 | [imagens/README.md](modulo-2-bases-tecnicas-e-assistencia-clinica-geral/09-nutricao-e-dietetica/imagens/README.md) |
+| — | **Total** | **60** | **38** | **22** | 49 pares matéria-unidade | — |
 
 **Nenhuma imagem é embutida por link externo:** todos os arquivos estão versionados em
 `<matéria>/imagens/`. O link da fonte serve para crédito e conferência, não para carregar a imagem.
@@ -54,6 +55,7 @@
 | 04 | 5 de 10 unidades | Linha do tempo da Reforma Sanitária (U1/U2) e fluxo do financiamento da APS (U9) |
 | 05 | 3 de 10 unidades | Fluxo do processo ético-disciplinar (U9) e quadro das esferas de responsabilidade (U8) |
 | 06 | 6 de 9 unidades | **U7 (morte e luto) sem imagem**, por decisão de conteúdo sensível, até o parecer do(a) psicólogo(a) |
+| 09 | 9 de 9 unidades | **Foto de sonda, equipo e frasco sem marca** (as duas fotos licenciadas achadas têm marca em destaque); tabela de dietas depende do manual do serviço |
 | 07 | 4 de 12 unidades | Banho no leito, transferência e curativo (fotos de técnica) e esquema das faixas de SSVV |
 
 **Regra prática para as próximas matérias:** abrir o banco de imagens **junto** com a pesquisa,
@@ -76,3 +78,4 @@ no estágio de APS). Nesse caso:
 | 2026-11-23 | Figuras próprias | 3 figuras em português: cinco momentos e desparamentação (03), princípios do SUS (04); total de 26 imagens (22 licenciadas + 4 próprias) |
 | 2026-11-23 | Matéria 07 | Banco criado com 7 imagens de semiotécnica (U2, U6, U7, U9); acervo total em 33 imagens |
 | 2026-12-12 | Matérias 02 e 06 | Bancos criados: 02 com 7 imagens (5 licenciadas + 2 próprias) e 06 com 6 figuras próprias, sem fotografias (conteúdo sensível); logotipos do CDC/DPDx removidos do ciclo do Ascaris. **Correção:** a linha da 03 passou de 7 para 8 imagens (6 licenciadas + 2 próprias), como o manifesto lista; acervo total em 50 imagens (38 licenciadas + 12 próprias). 02 e 06 estavam em 🟪 sem banco, contra a regra deste catálogo |
+| 2026-12-12 | Matéria 09 | Banco criado com 10 figuras próprias, sem fotografias (U1 a U9; a U5 tem duas); duas fotos licenciadas de bomba enteral avaliadas e descartadas por marca em destaque; total do acervo 60 imagens (38 licenciadas + 22 próprias) |

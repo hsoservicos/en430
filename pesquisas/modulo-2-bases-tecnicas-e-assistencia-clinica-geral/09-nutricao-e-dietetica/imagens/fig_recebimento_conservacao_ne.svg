@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 470" role="img" aria-labelledby="t d" width="1040" height="470">
+  <title id="t">Receber e conservar a nutrição enteral</title>
+  <desc id="d">Conferir a embalagem e o rótulo, o que fazer diante de anormalidade e a conservação na unidade, entre 2 e 8 graus Celsius, em geladeira exclusiva para medicamentos.</desc>
+  <rect width="1040" height="470" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Receber e conservar a nutrição enteral</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 09, unidade 8, base: RDC 503/2021 arts. 266 a 270</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="215" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Conferir</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Embalagem íntegra, sem elemento</text>
+    <text x="54" y="177" font-size="14" fill="#334155">estranho.</text>
+    <text x="54" y="200" font-size="14" fill="#334155">Rótulo legível e igual à prescrição.</text>
+    <text x="54" y="223" font-size="14" fill="#334155">Higiene das mãos antes de manipular.</text>
+    <rect x="365" y="100" width="310" height="215" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="393" cy="128" r="17" fill="#b45309"/><text x="393" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="419" y="130" font-size="16" font-weight="700" fill="#16211f">Se houver anormalidade</text>
+    <text x="379" y="158" font-size="14" fill="#334155">Não administrar.</text>
+    <text x="379" y="181" font-size="14" fill="#334155">Contatar o nutricionista responsável</text>
+    <text x="379" y="200" font-size="14" fill="#334155">e devolver a NE.</text>
+    <text x="379" y="223" font-size="14" fill="#334155">O enfermeiro registra em livro</text>
+    <text x="379" y="242" font-size="14" fill="#334155">próprio, com nome legível e número de</text>
+    <text x="379" y="261" font-size="14" fill="#334155">registro.</text>
+    <rect x="690" y="100" width="310" height="215" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="718" cy="128" r="17" fill="#0d4f45"/><text x="718" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="744" y="130" font-size="16" font-weight="700" fill="#16211f">Guardar</text>
+    <text x="704" y="158" font-size="14" fill="#334155">Geladeira exclusiva para</text>
+    <text x="704" y="177" font-size="14" fill="#334155">medicamentos.</text>
+    <text x="704" y="200" font-size="14" fill="#334155">Temperatura de 2 a 8 °C.</text>
+    <text x="704" y="223" font-size="14" fill="#334155">Geladeira limpa conforme a CCIH.</text>
+    <rect x="40" y="335" width="960" height="70" rx="12" fill="#ecfdf5" stroke="#0d4f45"/>
+    <text x="56" y="361" font-size="16" font-weight="700" fill="#0d4f45">Quem recebe</text>
+    <text x="56" y="385" font-size="14" fill="#1f2937">• O recebimento é do enfermeiro; o técnico precisa saber o que conferir antes de administrar.</text>
+    <text x="30" y="430" font-size="13" font-weight="600" fill="#b45309">Figura didática. O tempo máximo de infusão não foi localizado nas fontes lidas e não consta aqui.</text>
+  </g>
+</svg>

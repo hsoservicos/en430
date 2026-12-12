@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 660" role="img" aria-labelledby="t d" width="1040" height="660">
+  <title id="t">Administrar a nutrição enteral na ordem certa</title>
+  <desc id="d">Oito passos conforme a RDC 503/2021, da higiene das mãos ao registro, executados por delegação do enfermeiro.</desc>
+  <rect width="1040" height="660" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Administrar a nutrição enteral na ordem certa</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 09, unidade 5, base: RDC 503/2021 arts. 271 a 279</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="228" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Higiene das</text>
+    <text x="94" y="150" font-size="16" font-weight="700" fill="#16211f">mãos</text>
+    <text x="54" y="176" font-size="13" fill="#334155">Sem joias e sem relógio.</text>
+    <rect x="285" y="100" width="228" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="313" cy="128" r="17" fill="#0d4f45"/><text x="313" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="339" y="130" font-size="16" font-weight="700" fill="#16211f">Embalagem e</text>
+    <text x="339" y="150" font-size="16" font-weight="700" fill="#16211f">rótulo</text>
+    <text x="299" y="176" font-size="13" fill="#334155">Íntegra, sem elemento</text>
+    <text x="299" y="194" font-size="13" fill="#334155">estranho; rótulo ×</text>
+    <text x="299" y="212" font-size="13" fill="#334155">prescrição.</text>
+    <rect x="530" y="100" width="228" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="558" cy="128" r="17" fill="#0d4f45"/><text x="558" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="584" y="130" font-size="16" font-weight="700" fill="#16211f">Conferir a</text>
+    <text x="584" y="150" font-size="16" font-weight="700" fill="#16211f">pessoa</text>
+    <text x="544" y="176" font-size="13" fill="#334155">Prontuário, nome, via,</text>
+    <text x="544" y="194" font-size="13" fill="#334155">volume e horário.</text>
+    <rect x="775" y="100" width="228" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="803" cy="128" r="17" fill="#0d4f45"/><text x="803" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4</text>
+    <text x="829" y="130" font-size="16" font-weight="700" fill="#16211f">Sonda</text>
+    <text x="789" y="158" font-size="13" fill="#334155">Confirmar localização e</text>
+    <text x="789" y="176" font-size="13" fill="#334155">permeabilidade antes de</text>
+    <text x="789" y="194" font-size="13" fill="#334155">iniciar. Na dúvida, não</text>
+    <text x="789" y="212" font-size="13" fill="#334155">iniciar e comunicar.</text>
+    <rect x="40" y="300" width="228" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="328" r="17" fill="#0d4f45"/><text x="68" y="334" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">5</text>
+    <text x="94" y="330" font-size="16" font-weight="700" fill="#16211f">Equipo</text>
+    <text x="54" y="358" font-size="13" fill="#334155">Adequado ao recipiente;</text>
+    <text x="54" y="376" font-size="13" fill="#334155">bomba só por quem foi</text>
+    <text x="54" y="394" font-size="13" fill="#334155">treinado.</text>
+    <rect x="285" y="300" width="228" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="313" cy="328" r="17" fill="#0d4f45"/><text x="313" y="334" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">6</text>
+    <text x="339" y="330" font-size="16" font-weight="700" fill="#16211f">Infusão</text>
+    <text x="299" y="358" font-size="13" fill="#334155">No prazo definido. Não</text>
+    <text x="299" y="376" font-size="13" fill="#334155">alterar a velocidade sem</text>
+    <text x="299" y="394" font-size="13" fill="#334155">autorização.</text>
+    <rect x="530" y="300" width="228" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="558" cy="328" r="17" fill="#0d4f45"/><text x="558" y="334" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">7</text>
+    <text x="584" y="330" font-size="16" font-weight="700" fill="#16211f">Monitorar</text>
+    <text x="544" y="358" font-size="13" fill="#334155">Conforto e sinais de</text>
+    <text x="544" y="376" font-size="13" fill="#334155">intercorrência; demais</text>
+    <text x="544" y="394" font-size="13" fill="#334155">medidas conforme a</text>
+    <text x="544" y="412" font-size="13" fill="#334155">prescrição.</text>
+    <rect x="775" y="300" width="228" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="803" cy="328" r="17" fill="#0d4f45"/><text x="803" y="334" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">8</text>
+    <text x="829" y="330" font-size="16" font-weight="700" fill="#16211f">Registrar e</text>
+    <text x="829" y="350" font-size="16" font-weight="700" fill="#16211f">comunicar</text>
+    <text x="789" y="376" font-size="13" fill="#334155">Anotar e avisar o enfermeiro</text>
+    <text x="789" y="394" font-size="13" fill="#334155">sobre qualquer</text>
+    <text x="789" y="412" font-size="13" fill="#334155">intercorrência.</text>
+    <rect x="40" y="510" width="960" height="92" rx="12" fill="#ecfdf5" stroke="#0d4f45"/>
+    <text x="56" y="536" font-size="16" font-weight="700" fill="#0d4f45">Quem responde</text>
+    <text x="56" y="560" font-size="14" fill="#1f2937">• A administração é responsabilidade do enfermeiro (art. 238); o técnico executa por delegação, com protocolo escrito do</text>
+    <text x="56" y="579" font-size="14" fill="#1f2937">  serviço e sob supervisão.</text>
+    <text x="30" y="628" font-size="13" font-weight="600" fill="#b45309">Figura didática. O protocolo do serviço prevalece; a ordem e a delegação precisam de conferência por enfermeiro de</text>
+    <text x="30" y="646" font-size="13" font-weight="600" fill="#b45309">terapia nutricional.</text>
+  </g>
+</svg>
