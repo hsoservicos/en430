@@ -29,8 +29,9 @@ begin
 end $$;
 
 -- ---------- estrutura ----------
-select pg_temp.espera('31 tabelas no esquema público',
-  (select count(*) from information_schema.tables where table_schema='public' and table_type='BASE TABLE') = 31);
+select pg_temp.espera('31 tabelas no esquema (fora a de controle schema_migrations)',
+  (select count(*) from information_schema.tables where table_schema='public' and table_type='BASE TABLE'
+      and table_name <> 'schema_migrations') = 31);
 select pg_temp.espera('7 papéis semeados', (select count(*) from papeis) = 7);
 
 -- ---------- massa mínima ----------

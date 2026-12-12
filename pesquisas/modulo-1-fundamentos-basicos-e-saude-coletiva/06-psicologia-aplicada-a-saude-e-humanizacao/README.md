@@ -8,7 +8,7 @@
 | Prioridade | Média |
 | Cobertura atual no projeto | 🔴 inexistente |
 | Pré-requisitos | Nenhum |
-| Status | ⬜ Não iniciado |
+| Status | 🟪 Em revisão (artefatos produzidos; validação humana pendente) |
 
 ## 1. Escopo na ementa
 
@@ -50,26 +50,27 @@ estudante. Exige linguagem cuidadosa, avisos e itens sem julgamento de valor.
 
 ## 5. Entregáveis
 
-- [ ] `fontes/README.md`
-- [ ] `artefatos/ficha_materia.md`
-- [ ] `artefatos/mapa_unidades.md`
-- [ ] `artefatos/matriz_competencias.md`
-- [ ] `artefatos/proposta_itens.md` — 200 itens, com casos de comunicação.
-- [ ] `artefatos/proposta_materiais.md` — roteiros de entrevista e escuta.
+- [x] `fontes/README.md`
+- [x] `artefatos/ficha_materia.md`
+- [x] `artefatos/mapa_unidades.md`
+- [x] `artefatos/matriz_competencias.md`
+- [x] `artefatos/proposta_itens.md` — 200 itens, com casos de comunicação.
+- [x] `artefatos/proposta_materiais.md` — roteiros de entrevista e escuta.
 
 ## 6. Critérios de conclusão
 
-- [ ] 9 unidades mapeadas e ampliadas.
-- [ ] Fontes primárias identificadas e datadas.
-- [ ] Objetivos observáveis por unidade.
-- [ ] Competências e pré-requisitos declarados.
-- [ ] 200 itens-alvo especificados.
-- [ ] Materiais e recursos indicados.
-- [ ] Riscos de conteúdo sensível e de desatualização anotados.
-- [ ] Registro e `PROGRESSO.md` atualizados.
+- [x] 9 unidades mapeadas e ampliadas.
+- [x] Fontes primárias identificadas e datadas.
+- [x] Objetivos observáveis por unidade.
+- [x] Competências e pré-requisitos declarados.
+- [x] 200 itens-alvo especificados.
+- [x] Materiais e recursos indicados.
+- [x] Riscos de conteúdo sensível e de desatualização anotados.
+- [x] Registro e `PROGRESSO.md` atualizados.
 
 ## 7. Registro de execução
 
 | Data | Etapa | Resultado |
 |------|-------|-----------|
 | 2026-11-21 | Ficha criada | Escopo proposto; aguardando confirmação para iniciar a pesquisa |
+| 2026-12-12 | Pesquisa e artefatos | Fontes (5 normativas e 4 de referência; nenhuma com selo 🟢), ficha, mapa de 9 unidades (50 h), matriz, proposta de 200 itens (Aplicar + Analisar 39%) e de materiais. **Alertas:** texto vigente da PNH não confirmado; RAPS em revisão em 2026; sem fonte oficial do MS para dor. Matéria de conteúdo sensível: exige revisão de psicólogo(a). Status 🟪; validação humana, pacote e banco de imagens (RM-04) pendentes |
