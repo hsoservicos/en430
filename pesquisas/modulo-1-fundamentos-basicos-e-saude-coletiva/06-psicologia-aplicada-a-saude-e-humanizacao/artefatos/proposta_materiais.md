@@ -68,8 +68,25 @@ deixar a pessoa sozinha**, conforme o protocolo. *(Conduta a escrever e validar 
 
 ## 6. Pendências
 
-1. **Banco de imagens (RM-04):** criar `imagens/` com licença verificada.
+1. ~~Banco de imagens (RM-04)~~ **criado em 2026-12-12** (6 figuras próprias; ver §7). Falta: revisão pelo enfermeiro e pelo psicólogo(a), fonte oficial da dor (F6) e decisão sobre figura simbólica para a U7.
 2. Escrever e validar a **conduta de risco** (M4) com enfermeiro e psicólogo(a).
 3. Fixar o serviço de apoio ao estudante e confirmar o contato.
 4. Revisão técnica, de psicólogo(a) e pedagógica.
 5. Teste de acessibilidade com leitor de tela.
+
+## 7. Imagens previstas (RM-04)
+
+Banco em [`../imagens/README.md`](../imagens/README.md): 6 figuras próprias, sem fotografias (decisão de conteúdo
+sensível). Uso previsto por material:
+
+| Material | Unidade | Imagem |
+|----------|:-------:|--------|
+| Leitura sobre fases da vida | U2 | `fig_fases_da_vida.svg` |
+| Roteiro M1 (acolhimento) | U3 | `fig_diretrizes_pnh.svg` |
+| Roteiro M2 (escuta, rubrica de 3 níveis) | U4 | `fig_escuta_ativa.svg` |
+| Roteiro M3 (avaliação da dor) | U6 | `fig_avaliacao_da_dor.svg` |
+| Roteiro M4 (o que comunicar ao enfermeiro) | U8 | `fig_sinais_de_sofrimento.svg` |
+| Leitura sobre cuidado com o cuidador | U9 | `fig_cuidado_de_si.svg` |
+
+A **U7 (morte e luto)** fica sem imagem por decisão registrada no manifesto (exceção a V2), até o parecer do(a)
+psicólogo(a). A `fig_sinais_de_sofrimento.svg` só é usada depois do aviso de conteúdo sensível.

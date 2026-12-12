@@ -5,7 +5,7 @@
 **Apoio:** [RM-02](../../../../docs/RM-02_PRECISAO_DIDATICA_E_VERACIDADE.md) (licença e veracidade) ·
 [RM-03](../../../../docs/RM-03_RESPONSIVIDADE.md) (imagem responsiva e `alt`)
 
-> **7 imagens** · 6 de acervo licenciado + 2 figuras próprias · nenhuma imagem de paciente.
+> **8 imagens** · 6 de acervo licenciado + 2 figuras próprias · nenhuma imagem de paciente.
 > As duas lacunas mais críticas (cinco momentos e desparamentação) foram resolvidas com figura
 > própria em português.
 > Esta é a matéria em que a imagem mais ensina **ação** (o gesto), e não anatomia: por isso o

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 566" role="img" aria-labelledby="t d" width="1040" height="566">
+  <title id="t">Como surge a resistência aos antimicrobianos</title>
+  <desc id="d">Quatro etapas: o antimicrobiano elimina as bactérias sensíveis, as resistentes sobrevivem, se multiplicam e se espalham. Abaixo, o que o técnico faz.</desc>
+  <rect width="1040" height="566" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Como surge a resistência aos antimicrobianos</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · base: F8 (PAN-BR em consulta) e F4 da matéria 02</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="225" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Uso do</text>
+    <text x="94" y="150" font-size="16" font-weight="700" fill="#16211f">antimicrobiano</text>
+    <text x="54" y="176" font-size="13" fill="#334155">Elimina as bactérias</text>
+    <text x="54" y="194" font-size="13" fill="#334155">sensíveis. Usar sem</text>
+    <text x="54" y="212" font-size="13" fill="#334155">indicação, em dose ou</text>
+    <text x="54" y="230" font-size="13" fill="#334155">duração diferentes da</text>
+    <text x="54" y="248" font-size="13" fill="#334155">prescrita, favorece o passo</text>
+    <text x="54" y="266" font-size="13" fill="#334155">seguinte.</text>
+    <path d="M267 200 L283 200" stroke="#0d4f45" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="285" y="100" width="225" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="313" cy="128" r="17" fill="#0d4f45"/><text x="313" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="339" y="130" font-size="16" font-weight="700" fill="#16211f">Sobrevivem as</text>
+    <text x="339" y="150" font-size="16" font-weight="700" fill="#16211f">resistentes</text>
+    <text x="299" y="176" font-size="13" fill="#334155">Algumas bactérias já</text>
+    <text x="299" y="194" font-size="13" fill="#334155">resistem ao medicamento, por</text>
+    <text x="299" y="212" font-size="13" fill="#334155">características próprias ou</text>
+    <text x="299" y="230" font-size="13" fill="#334155">adquiridas, e não são</text>
+    <text x="299" y="248" font-size="13" fill="#334155">eliminadas.</text>
+    <path d="M512 200 L528 200" stroke="#0d4f45" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="530" y="100" width="225" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="558" cy="128" r="17" fill="#0d4f45"/><text x="558" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="584" y="130" font-size="16" font-weight="700" fill="#16211f">Multiplicam-se</text>
+    <text x="544" y="158" font-size="13" fill="#334155">Sem a concorrência das</text>
+    <text x="544" y="176" font-size="13" fill="#334155">sensíveis, as resistentes</text>
+    <text x="544" y="194" font-size="13" fill="#334155">ocupam o espaço e passam a</text>
+    <text x="544" y="212" font-size="13" fill="#334155">predominar naquele paciente.</text>
+    <path d="M757 200 L773 200" stroke="#0d4f45" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="775" y="100" width="225" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="803" cy="128" r="17" fill="#0d4f45"/><text x="803" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4</text>
+    <text x="829" y="130" font-size="16" font-weight="700" fill="#16211f">Disseminam-se</text>
+    <text x="789" y="158" font-size="13" fill="#334155">Passam de pessoa a pessoa,</text>
+    <text x="789" y="176" font-size="13" fill="#334155">principalmente pelas mãos e</text>
+    <text x="789" y="194" font-size="13" fill="#334155">por superfícies, e causam</text>
+    <text x="789" y="212" font-size="13" fill="#334155">infecção mais difícil de</text>
+    <text x="789" y="230" font-size="13" fill="#334155">tratar.</text>
+    <rect x="40" y="330" width="960" height="160" rx="12" fill="#ecfdf5" stroke="#0d4f45"/>
+    <text x="56" y="356" font-size="16" font-weight="700" fill="#0d4f45">O que o técnico de enfermagem faz</text>
+    <text x="56" y="380" font-size="14" fill="#1f2937">• Administra no horário, na dose e na via prescritos, e confere a prescrição antes de cada administração.</text>
+    <text x="56" y="399" font-size="14" fill="#1f2937">• Não interrompe, não troca nem compartilha o medicamento por conta própria; dúvida vai ao enfermeiro.</text>
+    <text x="56" y="418" font-size="14" fill="#1f2937">• Higieniza as mãos e aplica as precauções definidas pelo serviço: é o que mais reduz a disseminação.</text>
+    <text x="56" y="437" font-size="14" fill="#1f2937">• Observa e comunica ao enfermeiro reação adversa, piora ou falta de resposta ao tratamento.</text>
+    <text x="56" y="456" font-size="14" fill="#1f2937">• NÃO escolhe antimicrobiano, não interpreta antibiograma para tratar e não define isolamento.</text>
+    <text x="30" y="516" font-size="13" font-weight="600" fill="#b45309">Figura didática. O plano nacional de resistência (PAN-BR 2026–2030) estava em consulta pública: conferir a fonte</text>
+    <text x="30" y="534" font-size="13" font-weight="600" fill="#b45309">vigente antes do uso com estudantes.</text>
+  </g>
+</svg>

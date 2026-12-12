@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 545" role="img" aria-labelledby="t d" width="1040" height="545">
+  <title id="t">Sinais de esgotamento no trabalho e cuidado de si</title>
+  <desc id="d">Três dimensões do burnout segundo a CID-11, exaustão, distanciamento mental e redução da eficácia, e estratégias de cuidado de si para o profissional.</desc>
+  <rect width="1040" height="545" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Sinais de esgotamento no trabalho e cuidado de si</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 06, unidade 9 · base: F4 e F5</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Exaustão</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Sensação de esgotamento de energia,</text>
+    <text x="54" y="177" font-size="14" fill="#334155">que o descanso comum não resolve.</text>
+    <rect x="365" y="100" width="310" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="393" cy="128" r="17" fill="#0d4f45"/><text x="393" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="419" y="130" font-size="16" font-weight="700" fill="#16211f">Distanciamento mental</text>
+    <text x="379" y="158" font-size="14" fill="#334155">Cinismo, indiferença ou sentimentos</text>
+    <text x="379" y="177" font-size="14" fill="#334155">negativos em relação ao trabalho e às</text>
+    <text x="379" y="196" font-size="14" fill="#334155">pessoas cuidadas.</text>
+    <rect x="690" y="100" width="310" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="718" cy="128" r="17" fill="#0d4f45"/><text x="718" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="744" y="130" font-size="16" font-weight="700" fill="#16211f">Menor eficácia</text>
+    <text x="704" y="158" font-size="14" fill="#334155">Sensação de ineficácia e de falta de</text>
+    <text x="704" y="177" font-size="14" fill="#334155">realização profissional.</text>
+    <rect x="40" y="250" width="960" height="125" rx="12" fill="#ecfdf5" stroke="#0d4f45"/>
+    <text x="56" y="276" font-size="16" font-weight="700" fill="#0d4f45">Cuidado de si</text>
+    <text x="56" y="300" font-size="14" fill="#1f2937">• Pausas e refeições, sono, limites claros entre trabalho e descanso.</text>
+    <text x="56" y="319" font-size="14" fill="#1f2937">• Conversar com colegas e chefia; pedir apoio quando a carga for excessiva.</text>
+    <text x="56" y="338" font-size="14" fill="#1f2937">• Procurar serviço de saúde ou de apoio psicológico ao perceber que não está bem.</text>
+    <rect x="40" y="395" width="960" height="80" rx="12" fill="#fffbeb" stroke="#b45309"/>
+    <text x="56" y="421" font-size="16" font-weight="700" fill="#b45309">É um fenômeno ocupacional, não um diagnóstico</text>
+    <text x="56" y="445" font-size="14" fill="#1f2937">• Estes sinais pedem atenção e apoio. Só o profissional de saúde habilitado avalia e diagnostica.</text>
+    <text x="30" y="498" font-size="13" font-weight="600" fill="#b45309">Figura didática. A CID-11 trata o burnout (QD85) como fenômeno ocupacional; a NR-1 inclui riscos psicossociais desde</text>
+    <text x="30" y="516" font-size="13" font-weight="600" fill="#b45309">26/05/2026 (a conferir na fonte).</text>
+  </g>
+</svg>

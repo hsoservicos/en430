@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 445" role="img" aria-labelledby="t d" width="1040" height="445">
+  <title id="t">As diretrizes da Política Nacional de Humanização</title>
+  <desc id="d">Seis diretrizes da humanização no SUS, cada uma com o que significa na prática do técnico de enfermagem.</desc>
+  <rect width="1040" height="445" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">As diretrizes da Política Nacional de Humanização</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 06, unidade 3 · texto vigente a confirmar (F1, a confirmar)</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="125" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="54" y="130" font-size="16" font-weight="700" fill="#16211f">Acolhimento</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Receber, escutar e reconhecer a</text>
+    <text x="54" y="177" font-size="14" fill="#334155">necessidade de quem chega, com</text>
+    <text x="54" y="196" font-size="14" fill="#334155">respeito e sem pressa.</text>
+    <rect x="370" y="100" width="310" height="125" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="384" y="130" font-size="16" font-weight="700" fill="#16211f">Ambiência</text>
+    <text x="384" y="158" font-size="14" fill="#334155">Cuidar do ambiente: privacidade,</text>
+    <text x="384" y="177" font-size="14" fill="#334155">silêncio, luz, limpeza e conforto.</text>
+    <rect x="700" y="100" width="310" height="125" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="714" y="130" font-size="16" font-weight="700" fill="#16211f">Clínica ampliada e</text>
+    <text x="714" y="150" font-size="16" font-weight="700" fill="#16211f">compartilhada</text>
+    <text x="714" y="176" font-size="14" fill="#334155">Olhar a pessoa inteira, e não só a</text>
+    <text x="714" y="195" font-size="14" fill="#334155">doença; discutir o caso com a equipe.</text>
+    <rect x="40" y="245" width="310" height="125" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="54" y="275" font-size="16" font-weight="700" fill="#16211f">Gestão participativa e</text>
+    <text x="54" y="295" font-size="16" font-weight="700" fill="#16211f">cogestão</text>
+    <text x="54" y="321" font-size="14" fill="#334155">Usuários e trabalhadores participam</text>
+    <text x="54" y="340" font-size="14" fill="#334155">das decisões do serviço.</text>
+    <rect x="370" y="245" width="310" height="125" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="384" y="275" font-size="16" font-weight="700" fill="#16211f">Valorização do trabalhador</text>
+    <text x="384" y="303" font-size="14" fill="#334155">Boas condições de trabalho, escuta e</text>
+    <text x="384" y="322" font-size="14" fill="#334155">apoio a quem cuida.</text>
+    <rect x="700" y="245" width="310" height="125" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="714" y="275" font-size="16" font-weight="700" fill="#16211f">Defesa dos direitos dos</text>
+    <text x="714" y="295" font-size="16" font-weight="700" fill="#16211f">usuários</text>
+    <text x="714" y="321" font-size="14" fill="#334155">Informação, privacidade, acompanhante</text>
+    <text x="714" y="340" font-size="14" fill="#334155">e escolha, conforme a lei.</text>
+    <text x="30" y="400" font-size="13" font-weight="600" fill="#b45309">Figura didática. O documento vigente da PNH ainda precisa ser reaberto e conferido (selo amarelo); a revisão humana</text>
+    <text x="30" y="418" font-size="13" font-weight="600" fill="#b45309">confirma as diretrizes antes do uso com estudantes.</text>
+  </g>
+</svg>

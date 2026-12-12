@@ -56,6 +56,8 @@ estudante. Exige linguagem cuidadosa, avisos e itens sem julgamento de valor.
 - [x] `artefatos/matriz_competencias.md`
 - [x] `artefatos/proposta_itens.md` — 200 itens, com casos de comunicação.
 - [x] `artefatos/proposta_materiais.md` — roteiros de entrevista e escuta.
+- [x] `imagens/README.md` — banco de imagens (RM-04): 6 figuras próprias, sem fotografias; U2, U3, U4, U6, U8, U9.
+- [x] `validacao/README.md` — pacote de revisão (**não enviado**, aguardando designação dos revisores).
 
 ## 6. Critérios de conclusão
 
@@ -74,3 +76,4 @@ estudante. Exige linguagem cuidadosa, avisos e itens sem julgamento de valor.
 |------|-------|-----------|
 | 2026-11-21 | Ficha criada | Escopo proposto; aguardando confirmação para iniciar a pesquisa |
 | 2026-12-12 | Pesquisa e artefatos | Fontes (5 normativas e 4 de referência; nenhuma com selo 🟢), ficha, mapa de 9 unidades (50 h), matriz, proposta de 200 itens (Aplicar + Analisar 39%) e de materiais. **Alertas:** texto vigente da PNH não confirmado; RAPS em revisão em 2026; sem fonte oficial do MS para dor. Matéria de conteúdo sensível: exige revisão de psicólogo(a). Status 🟪; validação humana, pacote e banco de imagens (RM-04) pendentes |
+| 2026-12-12 | Banco de imagens e pacote de validação | `imagens/` criado (6 figuras próprias, sem fotografias; U2, U3, U4, U6, U8, U9) e `validacao/README.md` preparado, **não enviado**. Status segue 🟪: nenhuma validação humana ocorreu |
