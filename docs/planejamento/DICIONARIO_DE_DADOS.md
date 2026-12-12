@@ -171,7 +171,7 @@ consultadas em 2026-12-12; texto integral não reaberto.
 | ID | Decisão | Recomendação |
 |----|---------|--------------|
 | D1 | Retenção de backup (30 dias ou 7+4+12; mesma D1 da pesquisa) | 7 diários + 4 semanais + 12 mensais, **desde que** o prazo de exclusão da LGPD seja tratado (backup de conta excluída expira no ciclo) |
-| D2 | Ferramenta de migrations | resultado do teste da pesquisa, passo 3 |
+| D2 | Ferramenta de migrations | **executor próprio** (`banco/migrar.php`); teste em 2026-12-12 na pesquisa, §7 |
 | D3 | Bucket de backup | decidir provedor e custo |
 | D4 | DPO e base legal para menores | direção; ligar à Q1 e à Q2 |
 | D5 | Onde mora o código do projeto enfermagem (herdada da pesquisa de persistência) | decisão do mantenedor; ver ADR-002, §5 |
@@ -181,6 +181,6 @@ consultadas em 2026-12-12; texto integral não reaberto.
 | D9 | Nota das respostas curtas (rubrica) | decidir junto à coordenação |
 | D10 | `uuidv7()` como chave padrão | recomendado; alternativa é `bigint identity` |
 
-**Próximos passos:** (1) validar este dicionário com o desenvolvimento e o DPO; (2) escrever o esquema SQL
-com as migrations numeradas; (3) criar o banco de teste descartável e rodar a pesquisa, passo 3; (4) só
-então abrir o serviço no Coolify (precisa da sua aprovação).
+**Próximos passos:** (1) validar este dicionário com o desenvolvimento e o DPO; (2) ~~escrever o esquema SQL~~
+**feito em `banco/migrations/`** (31 tabelas, 24 testes verdes em PostgreSQL 18.7); (3) ~~testar as ferramentas~~
+**feito** (pesquisa, §7); (4) só então abrir o serviço no Coolify (precisa da sua aprovação).

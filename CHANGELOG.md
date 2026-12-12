@@ -14,6 +14,7 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Adicionado
 
+- **Esquema do banco do projeto enfermagem e teste das ferramentas de migrations (2026-12-12):** 6 migrations em SQL puro (31 tabelas, PostgreSQL 18), executor `banco/migrar.php` (51 linhas) e 24 verificações do esquema, validados em banco descartável com subida, descida e nova subida. Phinx 0.16.12 e Doctrine Migrations 3.10.0 também testados: o Doctrine não executa o SQL multi-instrução. Procedimento do `pdo_pgsql` provado, com a armadilha do `libpq5` (`banco/`). Nenhum banco real foi criado.
 - **Dicionário de dados do projeto enfermagem (2026-12-12):** proposta de 31 tabelas do MVP em PostgreSQL 18, com retenção por tabela, regras de pseudonimização e decisões D1 a D10 (`docs/planejamento/DICIONARIO_DE_DADOS.md`). Nenhum banco foi criado.
 - **ADR-002 — EN_430 estacionado e foco no projeto enfermagem (2026-12-11):** o EN_430 permanece no
   ar, sem evolução funcional, e recebe só manutenção (vulnerabilidades, segurança, disponibilidade,
