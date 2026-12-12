@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 540" role="img" aria-labelledby="t d" width="1040" height="540">
+  <title id="t">Complicação na dieta enteral: observar, registrar, comunicar</title>
+  <desc id="d">O que o técnico observa, o que registra e como comunica ao enfermeiro, sem tratar por conta própria.</desc>
+  <rect width="1040" height="540" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Complicação na dieta enteral: observar, registrar, comunicar</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 09, unidade 7, base: RDC 503/2021 art. 279</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="230" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Observar</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Diarreia, distensão abdominal, náusea</text>
+    <text x="54" y="177" font-size="14" fill="#334155">ou vômito.</text>
+    <text x="54" y="200" font-size="14" fill="#334155">Tosse ou falta de ar durante a dieta.</text>
+    <text x="54" y="223" font-size="14" fill="#334155">Sonda saída ou entupida; pele</text>
+    <text x="54" y="242" font-size="14" fill="#334155">irritada ao redor.</text>
+    <text x="54" y="265" font-size="14" fill="#334155">Qualquer queixa nova.</text>
+    <rect x="365" y="100" width="310" height="230" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="393" cy="128" r="17" fill="#0d4f45"/><text x="393" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="419" y="130" font-size="16" font-weight="700" fill="#16211f">Registrar</text>
+    <text x="379" y="158" font-size="14" fill="#334155">O que viu e a que horas começou.</text>
+    <text x="379" y="181" font-size="14" fill="#334155">O que a pessoa refere.</text>
+    <text x="379" y="204" font-size="14" fill="#334155">Sinais vitais e glicemia, se medidos.</text>
+    <text x="379" y="227" font-size="14" fill="#334155">Volume já infundido.</text>
+    <rect x="690" y="100" width="310" height="230" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="718" cy="128" r="17" fill="#b45309"/><text x="718" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="744" y="130" font-size="16" font-weight="700" fill="#16211f">Comunicar</text>
+    <text x="704" y="158" font-size="14" fill="#334155">Ao enfermeiro, de imediato, com os</text>
+    <text x="704" y="177" font-size="14" fill="#334155">fatos.</text>
+    <text x="704" y="200" font-size="14" fill="#334155">Seguir o protocolo do serviço.</text>
+    <text x="704" y="223" font-size="14" fill="#334155">Registrar a quem comunicou e a hora.</text>
+    <rect x="40" y="355" width="960" height="100" rx="12" fill="#fef2f2" stroke="#b91c1c"/>
+    <text x="56" y="381" font-size="16" font-weight="700" fill="#b91c1c">Não trate por conta própria</text>
+    <text x="56" y="405" font-size="14" fill="#1f2937">• Não lave a sonda com o que houver à mão, não mude a velocidade e não suspenda ou retome a dieta sem orientação.</text>
+    <text x="30" y="480" font-size="13" font-weight="600" fill="#b45309">Figura didática. A lista de complicações e quando a dieta deve ser interrompida dependem do protocolo do serviço e</text>
+    <text x="30" y="498" font-size="13" font-weight="600" fill="#b45309">precisam de validação por enfermeiro.</text>
+  </g>
+</svg>

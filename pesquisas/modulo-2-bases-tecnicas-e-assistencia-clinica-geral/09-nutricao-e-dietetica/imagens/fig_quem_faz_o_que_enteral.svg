@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 590" role="img" aria-labelledby="t d" width="1040" height="590">
+  <title id="t">Terapia enteral: quem faz o quê</title>
+  <desc id="d">O enfermeiro responde pela administração e pelo acesso; o técnico participa por delegação; o que o técnico comunica e o que não faz.</desc>
+  <rect width="1040" height="590" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Terapia enteral: quem faz o quê</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 09, unidade 5, base: RDC 503/2021 e Res. COFEN 453/2014</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="470" height="190" rx="12" fill="#ecfdf5" stroke="#0d4f45"/>
+    <text x="56" y="126" font-size="16" font-weight="700" fill="#0d4f45">Enfermeiro</text>
+    <text x="56" y="150" font-size="14" fill="#1f2937">• Responde pela administração e prescreve os cuidados de</text>
+    <text x="56" y="169" font-size="14" fill="#1f2937">  enfermagem.</text>
+    <text x="56" y="188" font-size="14" fill="#1f2937">• Estabelece o acesso (passa a sonda) e pede a radiografia</text>
+    <text x="56" y="207" font-size="14" fill="#1f2937">  de confirmação.</text>
+    <text x="56" y="226" font-size="14" fill="#1f2937">• Recebe e confere a nutrição enteral.</text>
+    <text x="56" y="245" font-size="14" fill="#1f2937">• Avalia a deglutição com a equipe.</text>
+    <rect x="530" y="100" width="470" height="190" rx="12" fill="#eff6ff" stroke="#1d4ed8"/>
+    <text x="546" y="126" font-size="16" font-weight="700" fill="#1d4ed8">Técnico de enfermagem (por delegação)</text>
+    <text x="546" y="150" font-size="14" fill="#1f2937">• Executa os passos de administração conforme o protocolo</text>
+    <text x="546" y="169" font-size="14" fill="#1f2937">  do serviço.</text>
+    <text x="546" y="188" font-size="14" fill="#1f2937">• Cuida de higiene e conforto, observa e registra.</text>
+    <text x="546" y="207" font-size="14" fill="#1f2937">• Comunica ao enfermeiro qualquer intercorrência.</text>
+    <rect x="40" y="315" width="960" height="150" rx="12" fill="#fef2f2" stroke="#b91c1c"/>
+    <text x="56" y="341" font-size="16" font-weight="700" fill="#b91c1c">O que o técnico NÃO faz</text>
+    <text x="56" y="365" font-size="14" fill="#1f2937">• Não passa a sonda e não altera a velocidade da infusão sem autorização.</text>
+    <text x="56" y="384" font-size="14" fill="#1f2937">• Não escolhe a fórmula, a via nem a dieta; isso é da equipe de terapia nutricional.</text>
+    <text x="56" y="403" font-size="14" fill="#1f2937">• Na dúvida sobre a sonda, não inicia a dieta e comunica.</text>
+    <text x="30" y="500" font-size="13" font-weight="600" fill="#b45309">As duas normas divergem em redação (a RDC diz que o enfermeiro responde pela administração; a Norma do COFEN fala em</text>
+    <text x="30" y="518" font-size="13" font-weight="600" fill="#b45309">participação por delegação).</text>
+    <text x="30" y="548" font-size="13" font-weight="600" fill="#b45309">O que o técnico executa depende do protocolo do serviço: precisa de conferência por enfermeiro.</text>
+  </g>
+</svg>

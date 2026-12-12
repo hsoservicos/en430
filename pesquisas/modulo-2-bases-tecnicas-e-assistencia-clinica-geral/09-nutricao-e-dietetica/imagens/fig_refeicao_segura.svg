@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 610" role="img" aria-labelledby="t d" width="1040" height="610">
+  <title id="t">Refeição segura em quem pode engasgar</title>
+  <desc id="d">Antes, durante e depois da refeição, os sinais de dificuldade para engolir que se comunicam, e o que o técnico não faz com a consistência.</desc>
+  <rect width="1040" height="610" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Refeição segura em quem pode engasgar</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 09, unidade 4</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Antes</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Pessoa sentada e desperta.</text>
+    <text x="54" y="181" font-size="14" fill="#334155">Ambiente calmo, sem pressa.</text>
+    <text x="54" y="204" font-size="14" fill="#334155">Conferir a dieta e a consistência</text>
+    <text x="54" y="223" font-size="14" fill="#334155">prescritas.</text>
+    <rect x="365" y="100" width="310" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="393" cy="128" r="17" fill="#0d4f45"/><text x="393" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="419" y="130" font-size="16" font-weight="700" fill="#16211f">Durante</text>
+    <text x="379" y="158" font-size="14" fill="#334155">Ritmo e porções pequenas, sem pressa.</text>
+    <text x="379" y="181" font-size="14" fill="#334155">Observar a pessoa o tempo todo.</text>
+    <text x="379" y="204" font-size="14" fill="#334155">Parar e comunicar se houver sinal de</text>
+    <text x="379" y="223" font-size="14" fill="#334155">dificuldade.</text>
+    <rect x="690" y="100" width="310" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="718" cy="128" r="17" fill="#0d4f45"/><text x="718" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="744" y="130" font-size="16" font-weight="700" fill="#16211f">Depois</text>
+    <text x="704" y="158" font-size="14" fill="#334155">Higiene oral.</text>
+    <text x="704" y="181" font-size="14" fill="#334155">Registrar quanto aceitou.</text>
+    <text x="704" y="204" font-size="14" fill="#334155">Comunicar o que chamou a atenção.</text>
+    <rect x="40" y="325" width="480" height="150" rx="12" fill="#fff7ed" stroke="#b45309"/>
+    <text x="56" y="351" font-size="16" font-weight="700" fill="#b45309">Sinais para comunicar ao enfermeiro</text>
+    <text x="56" y="375" font-size="14" fill="#1f2937">• Tosse ou engasgo ao comer ou beber.</text>
+    <text x="56" y="394" font-size="14" fill="#1f2937">• Voz molhada ou demora para engolir.</text>
+    <text x="56" y="413" font-size="14" fill="#1f2937">• Recusa da refeição ou cansaço ao comer.</text>
+    <rect x="540" y="325" width="460" height="150" rx="12" fill="#fef2f2" stroke="#b91c1c"/>
+    <text x="556" y="351" font-size="16" font-weight="700" fill="#b91c1c">O que o técnico NÃO faz</text>
+    <text x="556" y="375" font-size="14" fill="#1f2937">• Não altera a consistência nem espessa o líquido por</text>
+    <text x="556" y="394" font-size="14" fill="#1f2937">  conta própria.</text>
+    <text x="556" y="413" font-size="14" fill="#1f2937">• Não oferece alimento fora da prescrição.</text>
+    <text x="556" y="432" font-size="14" fill="#1f2937">• Não faz a pessoa comer deitada ou sem atenção.</text>
+    <text x="30" y="515" font-size="13" font-weight="600" fill="#b45309">Figura didática, sem avaliação de deglutição. Quem define a consistência é o nutricionista, com a fonoaudiologia;</text>
+    <text x="30" y="533" font-size="13" font-weight="600" fill="#b45309">quem avalia a deglutição é a equipe, com o enfermeiro.</text>
+    <text x="30" y="555" font-size="13" font-weight="600" fill="#b45309">A posição e o ritmo exatos seguem o protocolo do serviço e precisam de conferência por enfermeiro.</text>
+  </g>
+</svg>

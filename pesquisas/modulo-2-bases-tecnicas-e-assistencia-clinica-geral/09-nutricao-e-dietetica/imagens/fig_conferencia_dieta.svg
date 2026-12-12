@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 580" role="img" aria-labelledby="t d" width="1040" height="580">
+  <title id="t">Conferir a dieta antes de oferecer</title>
+  <desc id="d">Seis conferências na bandeja e no leito: nome, tipo de dieta no manual do serviço, restrições e alergias, horário e jejum, identificação da bandeja e o que fazer diante de divergência.</desc>
+  <rect width="1040" height="580" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Conferir a dieta antes de oferecer</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 09, unidade 3</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Nome do paciente</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Confira com a pulseira ou o</text>
+    <text x="54" y="177" font-size="14" fill="#334155">procedimento do serviço.</text>
+    <rect x="370" y="100" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="398" cy="128" r="17" fill="#0d4f45"/><text x="398" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="424" y="130" font-size="16" font-weight="700" fill="#16211f">Tipo de dieta</text>
+    <text x="384" y="158" font-size="14" fill="#334155">Compare com a prescrição e com o nome</text>
+    <text x="384" y="177" font-size="14" fill="#334155">do manual de dietas do serviço.</text>
+    <rect x="700" y="100" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="728" cy="128" r="17" fill="#0d4f45"/><text x="728" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="754" y="130" font-size="16" font-weight="700" fill="#16211f">Restrições e alergias</text>
+    <text x="714" y="158" font-size="14" fill="#334155">Alimento restrito ou que causa</text>
+    <text x="714" y="177" font-size="14" fill="#334155">alergia não é oferecido.</text>
+    <rect x="40" y="280" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="308" r="17" fill="#0d4f45"/><text x="68" y="314" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4</text>
+    <text x="94" y="310" font-size="16" font-weight="700" fill="#16211f">Horário e jejum</text>
+    <text x="54" y="338" font-size="14" fill="#334155">Há jejum ou exame? Confirme antes de</text>
+    <text x="54" y="357" font-size="14" fill="#334155">oferecer.</text>
+    <rect x="370" y="280" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="398" cy="308" r="17" fill="#0d4f45"/><text x="398" y="314" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">5</text>
+    <text x="424" y="310" font-size="16" font-weight="700" fill="#16211f">Identificação</text>
+    <text x="384" y="338" font-size="14" fill="#334155">Bandeja e leito devem trazer a mesma</text>
+    <text x="384" y="357" font-size="14" fill="#334155">identificação.</text>
+    <rect x="700" y="280" width="310" height="160" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="728" cy="308" r="17" fill="#b45309"/><text x="728" y="314" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">6</text>
+    <text x="754" y="310" font-size="16" font-weight="700" fill="#16211f">Divergência</text>
+    <text x="714" y="338" font-size="14" fill="#334155">Não ofereça e comunique ao</text>
+    <text x="714" y="357" font-size="14" fill="#334155">enfermeiro; o nutricionista resolve.</text>
+    <rect x="40" y="470" width="960" height="70" rx="12" fill="#ecfdf5" stroke="#0d4f45"/>
+    <text x="56" y="496" font-size="16" font-weight="700" fill="#0d4f45">Quem prescreve e quem oferece</text>
+    <text x="56" y="520" font-size="14" fill="#1f2937">• O nutricionista e o médico prescrevem; o técnico oferece o que foi prescrito e não troca a dieta a pedido do paciente.</text>
+  </g>
+</svg>

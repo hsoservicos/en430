@@ -3,8 +3,8 @@
 **Módulo:** II — Bases Técnicas e Assistência Clínica Geral · **CH:** 40h · **Itens-alvo:** 150
 **Status:** 🟦 Em pesquisa · **Data:** 2026-12-12 · **Fontes:** [`../fontes/README.md`](../fontes/README.md)
 
-> **Por que 🟦 e não 🟪:** os artefatos estão produzidos, mas **faltam o banco de imagens (RM-04) e o pacote de
-> validação**. Pela regra do catálogo visual, matéria sem banco de imagens não passa de 🟦.
+> **Por que 🟦 e não 🟪:** os artefatos e o banco de imagens (RM-04) estão prontos, mas **falta o pacote de
+> validação**. Só passa a 🟪 com o pacote preparado.
 
 ---
 
@@ -125,6 +125,6 @@ e do médico**, com base em F1, F2 e F5. O quadro está na [`matriz_competencias
 - [x] Objetivos observáveis.
 - [x] 150 itens-alvo especificados.
 - [x] Riscos de desatualização anotados.
-- [ ] Banco de imagens (RM-04). **Pendente.**
+- [x] Banco de imagens (RM-04): 10 figuras próprias.
 - [ ] Pacote de validação. **Pendente.**
 - [ ] Parecer humano. **Pendente.**

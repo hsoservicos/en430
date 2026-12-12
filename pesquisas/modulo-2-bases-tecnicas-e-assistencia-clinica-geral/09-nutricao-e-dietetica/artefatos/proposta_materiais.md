@@ -2,7 +2,7 @@
 
 **Status:** 🟦 · **Data:** 2026-12-12
 **Regra:** todo material cita a fonte e a data de consulta; nenhuma figura de terceiros é reproduzida (RM-02 §5).
-Ilustração obrigatória pela RM-04: **banco de imagens ainda não criado** (pendência 1).
+Ilustração (RM-04): banco em [`../imagens/README.md`](../imagens/README.md), 10 figuras próprias (§8).
 
 ---
 
@@ -91,9 +91,29 @@ carência hídrica no idoso (1); aceitação baixa de dieta (1).
 
 ## 7. Pendências
 
-1. **Banco de imagens (RM-04):** ainda não criado; **mantém a matéria em 🟦**.
+1. ~~**Banco de imagens (RM-04):**~~ criado em 2026-12-12 (10 figuras próprias, sem revisão humana).
 2. **Pacote de validação:** a preparar, com **nutricionista e enfermeiro de terapia nutricional**.
 3. Responder as **seis perguntas** da ficha §8.
 4. Abrir a **RDC de restabelecimento da Portaria 272/1998** e a **diretriz BRASPEN**; conferir alterações da **RDC 503**.
 5. Definir o **modelo de relato** (SBAR simples) com o revisor.
 6. Teste de acessibilidade com leitor de tela.
+
+## 8. Imagens previstas (RM-04)
+
+Banco em [`../imagens/README.md`](../imagens/README.md): 10 figuras próprias, sem fotografias. Uso por material:
+
+| Material | Unidade | Imagem |
+|----------|:-------:|--------|
+| Leitura da U1 | U1 | `fig_nutrientes_e_funcoes.svg` |
+| Prática de pesagem da U2 | U2 | `fig_medir_registrar_risco.svg` |
+| Checklist M3 da U3 | U3 | `fig_conferencia_dieta.svg` |
+| Checklist M4 da U4 | U4 | `fig_refeicao_segura.svg` |
+| Checklist M2 da U5 | U5 | `fig_passos_administracao_ne.svg` |
+| Leitura da U5 | U5 | `fig_quem_faz_o_que_enteral.svg` |
+| Leitura da U6 | U6 | `fig_nutricao_parenteral_papeis.svg` |
+| Checklist M5 da U7 | U7 | `fig_complicacoes_comunicar.svg` |
+| Checklist M1 da U8 | U8 | `fig_recebimento_conservacao_ne.svg` |
+| Roteiro de orientação da U9 | U9 | `fig_orientacao_linguagem_simples.svg` |
+
+Nenhuma figura substitui o protocolo do serviço; as de U4, U5, U7 e U8 só vão ao estudante depois da conferência por
+enfermeiro de terapia nutricional.
