@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Design System — mock de observação e validação | Enfermagem</title>
+<meta name="description" content="Mock de observação e validação do Design System do projeto Enfermagem: tokens, componentes, layout, acessibilidade e registro de decisões.">
+<style>
+  :root{
+    /* cor */
+    --verde:#0d4f45; --verde-2:#11695b; --menta:#d9efe6; --areia:#f7f4ee;
+    --tinta:#16211f; --tinta-2:#3f524e; --linha:#d8e2de; --branco:#fff;
+    --amarelo:#f2c14e; --alerta:#b45309; --erro:#9f1239; --ok:#166534;
+    /* forma */
+    --raio:16px; --raio-sm:12px; --raio-pill:999px;
+    --sombra:0 12px 32px rgba(13,79,69,.10); --sombra-sm:0 2px 8px rgba(13,79,69,.08);
+    /* espaço (base 4) */
+    --e1:.25rem; --e2:.5rem; --e3:.75rem; --e4:1rem; --e5:1.5rem; --e6:2rem; --e7:3rem;
+    /* medida */
+    --max:1120px; --leitura:66ch;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+       color:var(--tinta);background:var(--areia);line-height:1.6}
+  img,svg{max-width:100%}
+  a{color:var(--verde-2)}
+  :focus-visible{outline:3px solid var(--alerta);outline-offset:3px;border-radius:4px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--verde);color:#fff;padding:.7rem 1rem;z-index:99}
+  .skip:focus{left:8px;top:8px}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+  .mockbar{background:#1b1b1b;color:#ffe9a8;font-size:.82rem;text-align:center;padding:.55rem 1rem}
+  .mockbar strong{color:#fff}
+  header.site{position:sticky;top:0;z-index:20;background:rgba(247,244,238,.94);
+       backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+  .nav{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:-.2px;color:var(--verde);text-decoration:none}
+  .brand span.dot{width:34px;height:34px;border-radius:10px;background:var(--verde);
+       color:#fff;display:grid;place-items:center;font-size:1rem}
+  .nav ul{display:flex;gap:1.1rem;list-style:none;margin:0;padding:0;font-size:.9rem;flex-wrap:wrap}
+  .nav ul a{color:var(--tinta-2);text-decoration:none;font-weight:600}
+  .nav ul a:hover{color:var(--verde)}
+  section{padding:2.6rem 0;border-top:1px solid var(--linha)}
+  section:first-of-type{border-top:0}
+  h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:0 0 .7rem;letter-spacing:-.8px}
+  h1 em{font-style:normal;color:var(--verde-2)}
+  h2{font-size:clamp(1.35rem,2.5vw,1.8rem);margin:0 0 .35rem;letter-spacing:-.4px}
+  h3{font-size:1rem;margin:0 0 .4rem}
+  p{margin:0 0 .8rem}
+  .lead{font-size:1.05rem;color:var(--tinta-2);max-width:var(--leitura)}
+  .eyebrow{display:inline-block;background:var(--menta);color:var(--verde);font-weight:700;
+       font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;padding:.32rem .7rem;
+       border-radius:var(--raio-pill);margin-bottom:.9rem}
+  .note{background:#fff;border-left:4px solid var(--verde);padding:.9rem 1rem;border-radius:0 var(--raio-sm) var(--raio-sm) 0;
+        box-shadow:var(--sombra-sm);font-size:.94rem;color:var(--tinta-2)}
+  .note b{color:var(--tinta)}
+  .grid{display:grid;gap:1rem}
+  .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .card{background:var(--branco);border:1px solid var(--linha);border-radius:var(--raio);
+        box-shadow:var(--sombra);padding:1.1rem}
+  .card h3{display:flex;align-items:center;gap:.5rem;justify-content:space-between}
+  code,.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.85em}
+  .tag{background:var(--areia);border:1px solid var(--linha);border-radius:var(--raio-pill);
+       padding:.1rem .5rem;font-size:.75rem;color:var(--tinta-2);font-weight:700;white-space:nowrap}
+
+  /* tabelas */
+  .tabela{width:100%;border-collapse:collapse;font-size:.9rem;background:#fff}
+  .tabela caption{text-align:left;font-weight:700;padding:.2rem 0 .6rem}
+  .tabela th,.tabela td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--linha);vertical-align:top}
+  .tabela th{background:var(--menta);color:var(--verde);font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+  .tabela td.n{text-align:right;font-variant-numeric:tabular-nums}
+  .tabela-scroll{overflow-x:auto;border:1px solid var(--linha);border-radius:var(--raio-sm)}
+
+  /* swatches */
+  .sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.8rem}
+  .swatch{border:1px solid var(--linha);border-radius:var(--raio-sm);overflow:hidden;background:#fff}
+  .swatch .chip{height:64px}
+  .swatch .meta{padding:.55rem .65rem;font-size:.8rem;line-height:1.45}
+  .swatch .meta b{display:block;font-size:.85rem}
+
+  /* tipografia */
+  .tipo{display:grid;gap:.55rem}
+  .tipo div{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap;border-bottom:1px dashed var(--linha);padding-bottom:.5rem}
+  .tipo .p{min-width:5.6rem;font-size:.75rem;color:var(--tinta-2);font-variant-numeric:tabular-nums}
+
+  /* botoes */
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+       min-height:44px;padding:.7rem 1.05rem;border-radius:var(--raio-sm);font-weight:700;
+       font-size:.95rem;border:1px solid transparent;cursor:pointer;text-decoration:none;
+       font-family:inherit;transition:background .15s,color .15s,border-color .15s}
+  .btn.primary{background:var(--verde);color:#fff}
+  .btn.primary:hover{background:var(--verde-2)}
+  .btn.secondary{background:#fff;border-color:#b9cbc6;color:var(--verde)}
+  .btn.secondary:hover{border-color:var(--verde);background:#f1f7f4}
+  .btn.ghost{background:transparent;color:var(--verde);border-color:transparent}
+  .btn.ghost:hover{background:var(--menta)}
+  .btn.danger{background:#fff;border-color:#e6b3c2;color:var(--erro)}
+  .btn.danger:hover{background:#fdf2f5}
+  .btn[disabled],.btn[aria-disabled="true"]{opacity:.5;cursor:not-allowed}
+  .btn.small{min-height:36px;padding:.45rem .8rem;font-size:.85rem;border-radius:10px}
+  .linha-btn{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:.6rem}
+
+  /* formularios */
+  .campo{display:grid;gap:.35rem;margin-bottom:.9rem;max-width:420px}
+  .campo label{font-weight:700;font-size:.9rem}
+  .campo .ajuda{font-size:.82rem;color:var(--tinta-2)}
+  .campo .erro{font-size:.82rem;color:var(--erro);font-weight:600}
+  .campo input,.campo select{font:inherit;padding:.7rem .75rem;border:1px solid #b9cbc6;
+       border-radius:var(--raio-sm);background:#fff;min-height:44px;color:var(--tinta)}
+  .campo input:focus,.campo select:focus{outline:3px solid rgba(17,105,91,.35);outline-offset:1px;border-color:var(--verde)}
+  .campo.invalido input{border-color:var(--erro);border-width:2px}
+  .check{display:flex;gap:.6rem;align-items:flex-start;font-size:.9rem;max-width:460px}
+  .check input{min-width:22px;min-height:22px;margin-top:.15rem;accent-color:var(--verde)}
+
+  /* componentes de conteudo */
+  .pill{background:var(--menta);color:var(--verde);border-radius:var(--raio-pill);padding:.15rem .55rem;font-weight:700;font-size:.78rem}
+  .pill.aviso{background:#fdf1d6;color:#7c4a03}
+  .pill.erro{background:#fbe3e8;color:#8c1130}
+  .progresso{height:8px;background:#e6ece9;border-radius:99px;overflow:hidden;margin-top:.5rem}
+  .progresso i{display:block;height:100%;width:62%;background:linear-gradient(90deg,var(--verde),#2f9a86)}
+  .alerta{display:flex;gap:.7rem;padding:.85rem 1rem;border-radius:var(--raio-sm);font-size:.9rem;
+          border:1px solid var(--linha);background:#fff;max-width:640px}
+  .alerta.info{background:#eef6f3;border-color:#bcd9cf}
+  .alerta.atencao{background:#fdf6e7;border-color:#efd9a2}
+  .alerta.risco{background:#fdf0f3;border-color:#ecc3ce}
+  .alerta .ico{font-size:1.1rem;line-height:1.2}
+  .curso{border-top:4px solid var(--verde)}
+  .curso .meta{display:flex;gap:.4rem;flex-wrap:wrap;margin:.5rem 0 .7rem}
+  .curso ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--tinta-2)}
+  .avatar{width:34px;height:34px;border-radius:50%;background:var(--verde);color:#fff;display:grid;
+          place-items:center;font-weight:800;font-size:.85rem}
+
+  /* escala de espaco */
+  .espaco{display:grid;gap:.45rem}
+  .espaco div{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--tinta-2)}
+  .espaco span.bar{height:14px;background:var(--verde);border-radius:3px;display:inline-block}
+  .espaco .p{min-width:2.2rem;color:var(--tinta-2);font-size:.78rem}
+
+  /* layout demo */
+  .demo{border:1px dashed #b9cbc6;border-radius:var(--raio-sm);padding:.5rem;background:#fff}
+  .demo .row{display:grid;grid-template-columns:repeat(12,1fr);gap:.4rem;margin-bottom:.4rem}
+  .demo .col{background:var(--menta);border:1px solid #bcd9cf;border-radius:6px;height:26px;
+             font-size:.68rem;display:grid;place-items:center;color:var(--verde);font-weight:700}
+  .bp{font-size:.85rem}
+  .bp li{margin-bottom:.3rem}
+
+  /* imagens em contexto */
+  .split{display:grid;grid-template-columns:1.05fr .95fr;gap:1.4rem;align-items:center}
+  .hero-img{margin:0;border-radius:var(--raio);overflow:hidden;border:1px solid var(--linha);box-shadow:var(--sombra);background:#fff}
+  .hero-img img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover}
+  .thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+  .thumb{background:#fff;border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra-sm);display:flex;flex-direction:column}
+  .thumb img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--areia)}
+  .thumb .body{padding:.8rem .9rem 1rem}
+  .thumb .body h3{font-size:.98rem;margin:0 0 .25rem}
+  .thumb .body p{font-size:.84rem;color:var(--tinta-2);margin:0}
+  .figure{margin:0;max-width:720px}
+  .figure img{display:block;width:100%;border:1px solid var(--linha);border-radius:var(--raio-sm);background:#fff}
+  .figure figcaption{font-size:.82rem;color:var(--tinta-2);padding-top:.5rem}
+  .proporcoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+  .proporcoes figure{margin:0}
+  .proporcoes img{display:block;width:100%;object-fit:cover;border:1px solid var(--linha);border-radius:var(--raio-sm);background:var(--areia)}
+  .r169 img{aspect-ratio:16/9} .r43 img{aspect-ratio:4/3} .r11 img{aspect-ratio:1/1}
+  .proporcoes figcaption{font-size:.78rem;color:var(--tinta-2);padding-top:.35rem}
+  .credito{font-size:.78rem;color:var(--tinta-2);margin:.55rem 0 0}
+  .credito a{color:var(--verde-2)}
+
+  /* formularios responsivos */
+  .form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+  .form-grid .full{grid-column:1/-1}
+  .form-grid .campo{max-width:none;margin:0}
+  .campo textarea{font:inherit;font-size:1rem;padding:.7rem .75rem;border:1px solid #b9cbc6;
+       border-radius:var(--raio-sm);background:#fff;min-height:96px;resize:vertical;color:var(--tinta)}
+  .campo textarea:focus{outline:3px solid rgba(17,105,91,.35);outline-offset:1px;border-color:var(--verde)}
+  .campo input,.campo select{font-size:1rem}
+  /* RM-03 M1: campos ocupam a coluna sem impor a largura intrínseca do controle */
+  .campo{grid-template-columns:minmax(0,1fr)}
+  .campo input,.campo select,.campo textarea{width:100%;min-width:0}
+  .form-acoes{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+  .form-acoes .btn{flex:0 1 auto}
+  .regra-lista{margin:0;padding-left:1.1rem;font-size:.9rem;color:var(--tinta-2)}
+  .regra-lista li{margin-bottom:.35rem}
+  @media (min-width:900px){.form-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:520px){.form-acoes .btn{width:100%}}
+
+  /* registro */
+  .registro td{height:44px}
+  .registro td:empty{background:repeating-linear-gradient(135deg,#fff,#fff 6px,#f4f7f5 6px,#f4f7f5 12px)}
+  footer{background:var(--verde);color:#e9f2ef;padding:2rem 0;margin-top:1rem}
+  footer a{color:#fff}
+  footer .foot{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1rem}
+  footer nav{display:flex;gap:1rem;flex-wrap:wrap;font-size:.9rem}
+  .fine{font-size:.8rem;opacity:.85;margin:0;max-width:80ch}
+
+  /* responsivo (RM-03) */
+  @media (max-width:900px){
+    .g3{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .demo .col{display:none}
+    .demo .col:nth-child(-n+4){display:grid}
+  }
+  @media (max-width:900px){
+    .split{grid-template-columns:1fr}
+    .thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media (max-width:680px){
+    .g2,.g3{grid-template-columns:minmax(0,1fr)}
+    .thumbs,.proporcoes{grid-template-columns:1fr}
+    section{padding:2rem 0}
+    .nav ul{gap:.75rem;font-size:.85rem}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  /* RM-03 M1: URLs e e-mails longos quebram a linha em vez de alargar a página (320/360 px) */
+  .mockbar,a,.url{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<div class="mockbar"><strong>MOCK DE OBSERVAÇÃO E VALIDAÇÃO</strong> · Design System e layout ·
+destino: <strong>https://enfermagem.appservice.tec.br/design-system/</strong> · não indexar</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#inicio"><span class="dot" aria-hidden="true">◈</span> Enfermagem · design system</a>
+    <nav aria-label="Seções do Design System">
+      <ul>
+        <li><a href="#principios">Princípios</a></li>
+        <li><a href="#tokens">Tokens</a></li>
+        <li><a href="#componentes">Componentes</a></li>
+        <li><a href="#layout">Layout</a></li>
+        <li><a href="#imagens">Imagens</a></li>
+        <li><a href="#formularios">Formulários</a></li>
+        <li><a href="#acessibilidade">Acessibilidade</a></li>
+        <li><a href="#registro">Registro</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <section id="inicio">
+    <div class="wrap">
+      <span class="eyebrow">versão 0.1 · 2026-11-23</span>
+      <h1>Design System para um curso técnico que se lê <em>no celular</em>, entre um plantão e outro.</h1>
+      <p class="lead">Esta página é o <strong>mock de observação</strong>: cada token e cada
+        componente está aqui para ser visto, testado e aprovado antes de virar interface do produto.
+        Não é vitrine — é bancada de decisão.</p>
+      <div class="note"><b>Como usar:</b> abra no celular e no desktop; teste com teclado (Tab);
+        aumente o zoom para 200%; reduza a janela até 320 px. Toda objeção deve virar linha na
+        tabela de <a href="#registro">registro</a>, com componente e decisão.</div>
+    </div>
+  </section>
+
+  <section id="principios">
+    <div class="wrap">
+      <h2>1. Princípios de decisão</h2>
+      <p class="lead">Cinco regras que resolvem a maioria das dúvidas de layout sem discussão de gosto.</p>
+      <div class="grid g3" style="margin-top:1rem">
+        <div class="card"><h3>Legibilidade primeiro <span class="tag">P1</span></h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Corpo ≥ 16 px, entrelinha 1.6, medida de
+          66 caracteres. Texto de estudo não compete com enfeite.</p></div>
+        <div class="card"><h3>Uma ação por tela <span class="tag">P2</span></h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Um botão primário por bloco. O resto é
+          secundário ou texto — hierarquia se vê antes de se ler.</p></div>
+        <div class="card"><h3>Densidade controlada <span class="tag">P3</span></h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Uma ideia por seção, até 7 itens por
+          lista. Espaço em branco é recurso didático, não desperdício.</p></div>
+        <div class="card"><h3>Estado sempre visível <span class="tag">P4</span></h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Foco, hover, erro, carregando, vazio e
+          desabilitado são desenhados junto com o componente.</p></div>
+        <div class="card"><h3>Sem promessa implícita <span class="tag">P5</span></h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Nenhum selo, número ou gráfico sugere
+          certificação, aprovação ou resultado clínico (RM-02).</p></div>
+        <div class="card"><h3>Acessível por padrão <span class="tag">P6</span></h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Contraste AA, alvo de 44 px, foco
+          visível e alternativa textual em toda informação visual.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tokens">
+    <div class="wrap">
+      <h2>2. Tokens</h2>
+      <p class="lead">A base do sistema. Mudar aqui muda tudo — e é por isso que se aprova aqui.</p>
+
+      <h3 style="margin-top:1.6rem">2.1 Cor</h3>
+      <div class="sw">
+        <div class="swatch"><div class="chip" style="background:#0d4f45"></div>
+          <div class="meta"><b>Verde profundo</b><code>#0d4f45</code><br>ação primária, títulos ·
+          contraste 9,45:1 sobre branco</div></div>
+        <div class="swatch"><div class="chip" style="background:#11695b"></div>
+          <div class="meta"><b>Verde de apoio</b><code>#11695b</code><br>links e hover ·
+          6,57:1 sobre branco</div></div>
+        <div class="swatch"><div class="chip" style="background:#d9efe6"></div>
+          <div class="meta"><b>Menta</b><code>#d9efe6</code><br>fundo de destaque, cabeçalho de
+          tabela · texto escuro 13,72:1</div></div>
+        <div class="swatch"><div class="chip" style="background:#f7f4ee"></div>
+          <div class="meta"><b>Areia</b><code>#f7f4ee</code><br>fundo da página · texto
+          15,05:1</div></div>
+        <div class="swatch"><div class="chip" style="background:#16211f"></div>
+          <div class="meta"><b>Tinta</b><code>#16211f</code><br>texto principal</div></div>
+        <div class="swatch"><div class="chip" style="background:#f2c14e"></div>
+          <div class="meta"><b>Amarelo de atenção</b><code>#f2c14e</code><br>só como fundo, nunca
+          como texto sobre branco</div></div>
+      </div>
+
+      <h3 style="margin-top:1.8rem">2.2 Tipografia</h3>
+      <div class="card">
+        <div class="tipo">
+          <div><span class="p">48 / 1.1</span><span style="font-size:2.4rem;font-weight:800;letter-spacing:-1px">Título de campanha</span></div>
+          <div><span class="p">34 / 1.15</span><span style="font-size:1.7rem;font-weight:800;letter-spacing:-.6px">Título de seção</span></div>
+          <div><span class="p">26 / 1.2</span><span style="font-size:1.3rem;font-weight:700">Título de bloco</span></div>
+          <div><span class="p">20 / 1.3</span><span style="font-size:1.05rem;font-weight:700">Subtítulo e rótulo forte</span></div>
+          <div><span class="p">16 / 1.6</span><span>Corpo de leitura — o padrão de todo texto de estudo.</span></div>
+          <div><span class="p">14 / 1.5</span><span style="font-size:.875rem;color:var(--tinta-2)">Apoio, legenda de figura e metadado.</span></div>
+          <div><span class="p">12 / 1.4</span><span style="font-size:.75rem;color:var(--tinta-2)">Microtexto: nunca para conteúdo avaliado.</span></div>
+        </div>
+        <p style="font-size:.85rem;color:var(--tinta-2);margin:.8rem 0 0">Família: pilha do sistema
+          (<code>system-ui</code>). Sem fonte externa: zero requisição, zero CLS, carrega offline.</p>
+      </div>
+
+      <div class="grid g2" style="margin-top:1rem">
+        <div class="card">
+          <h3>2.3 Espaçamento <span class="tag">base 4</span></h3>
+          <div class="espaco">
+            <div><span class="p mono">4</span><span class="bar" style="width:4px"></span></div>
+            <div><span class="p mono">8</span><span class="bar" style="width:8px"></span></div>
+            <div><span class="p mono">12</span><span class="bar" style="width:12px"></span></div>
+            <div><span class="p mono">16</span><span class="bar" style="width:16px"></span></div>
+            <div><span class="p mono">24</span><span class="bar" style="width:24px"></span></div>
+            <div><span class="p mono">32</span><span class="bar" style="width:32px"></span></div>
+            <div><span class="p mono">48</span><span class="bar" style="width:48px"></span></div>
+          </div>
+          <p style="font-size:.85rem;color:var(--tinta-2);margin:.8rem 0 0">Escala 4/8/12/16/24/32/48.
+            Nada de <code>margin: 13px</code>.</p>
+        </div>
+        <div class="card">
+          <h3>2.4 Forma e elevação</h3>
+          <div class="linha-btn">
+            <span style="width:64px;height:40px;background:#fff;border:1px solid #b9cbc6;border-radius:var(--raio-sm);display:inline-block"></span>
+            <span style="width:64px;height:40px;background:#fff;border:1px solid #b9cbc6;border-radius:var(--raio);display:inline-block"></span>
+            <span style="width:64px;height:40px;background:#fff;border:1px solid #b9cbc6;border-radius:999px;display:inline-block"></span>
+          </div>
+          <p style="font-size:.85rem;color:var(--tinta-2);margin:0 0 .5rem">Raios: 12 px (controle),
+            16 px (cartão), pílula (etiqueta).</p>
+          <div class="grid g2" style="gap:.6rem">
+            <div style="background:#fff;border-radius:var(--raio-sm);box-shadow:var(--sombra-sm);padding:.6rem;font-size:.8rem">sombra leve</div>
+            <div style="background:#fff;border-radius:var(--raio-sm);box-shadow:var(--sombra);padding:.6rem;font-size:.8rem">sombra de cartão</div>
+          </div>
+          <p style="font-size:.85rem;color:var(--tinta-2);margin:.6rem 0 0">Sombra indica
+            flutuação. Conteúdo estático usa borda, não sombra.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="componentes">
+    <div class="wrap">
+      <h2>3. Componentes</h2>
+      <p class="lead">Cada bloco mostra o componente, seus estados e a regra de uso. Aprovar
+        componente é aprovar comportamento.</p>
+
+      <div class="grid g2" style="margin-top:1.2rem">
+        <div class="card">
+          <h3>3.1 Botão <span class="tag">44 px</span></h3>
+          <div class="linha-btn">
+            <button class="btn primary" type="button">Começar estudo</button>
+            <button class="btn secondary" type="button">Ver programa</button>
+            <button class="btn ghost" type="button">Saiba mais</button>
+          </div>
+          <div class="linha-btn">
+            <button class="btn danger" type="button">Encerrar sessão</button>
+            <button class="btn secondary small" type="button">Ação pequena</button>
+            <button class="btn primary" type="button" disabled>Indisponível</button>
+          </div>
+          <p style="font-size:.85rem;color:var(--tinta-2);margin:.6rem 0 0">Um primário por bloco.
+            <code>.small</code> só em barra de ferramentas, nunca na ação principal.</p>
+        </div>
+
+        <div class="card">
+          <h3>3.2 Campo de formulário</h3>
+          <div class="campo">
+            <label for="ds-nome">Nome completo</label>
+            <input id="ds-nome" type="text" placeholder="Como no documento" autocomplete="name">
+            <span class="ajuda">Usado no certificado de participação interna.</span>
+          </div>
+          <div class="campo invalido">
+            <label for="ds-email">E-mail</label>
+            <input id="ds-email" type="email" value="aluno@" aria-invalid="true" aria-describedby="ds-email-erro">
+            <span class="erro" id="ds-email-erro">Informe um e-mail completo, com domínio.</span>
+          </div>
+          <p style="font-size:.85rem;color:var(--tinta-2);margin:0">Erro sempre junto do campo, com
+            texto que diz <b>o que fazer</b>, não só "inválido".</p>
+        </div>
+
+        <div class="card">
+          <h3>3.3 Cartão de componente curricular</h3>
+          <div class="card curso" style="box-shadow:none;padding:.9rem">
+            <div class="meta"><span class="pill">Módulo I</span><span class="pill aviso">45 h</span></div>
+            <h3 style="margin:0 0 .2rem">Biossegurança e CCIH</h3>
+            <p style="font-size:.88rem;color:var(--tinta-2);margin:0 0 .5rem">Precauções, EPI,
+              resíduos e processamento de artigos.</p>
+            <ul>
+              <li>10 unidades · 200 itens</li>
+              <li>Pré-requisito: Microbiologia (em paralelo)</li>
+            </ul>
+            <div class="progresso" role="img" aria-label="Progresso de estudo: 62 por cento"><i></i></div>
+            <p style="font-size:.78rem;color:var(--tinta-2);margin:.4rem 0 0">62% concluído · 18 h restantes</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>3.4 Etiquetas e estado</h3>
+          <div class="linha-btn">
+            <span class="pill">Publicado</span>
+            <span class="pill aviso">Em revisão</span>
+            <span class="pill erro">Desatualizado</span>
+            <span class="tag">Rascunho</span>
+          </div>
+          <p style="font-size:.85rem;color:var(--tinta-2);margin:.2rem 0 1rem">Status nunca depende
+            só de cor: o texto carrega o significado.</p>
+          <h3>3.5 Alerta</h3>
+          <div class="grid" style="gap:.6rem">
+            <div class="alerta info"><span class="ico" aria-hidden="true">ℹ️</span><div><b>Informação.</b>
+              Conteúdo complementar; pode ser ignorado sem prejuízo.</div></div>
+            <div class="alerta atencao"><span class="ico" aria-hidden="true">⚠️</span><div><b>Atenção.</b>
+              Requer leitura antes de seguir.</div></div>
+            <div class="alerta risco"><span class="ico" aria-hidden="true">⛔</span><div><b>Risco.</b>
+              Ação com consequência clínica ou de segurança.</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1rem">
+        <h3>3.6 Tabela de dados <span class="tag">rolagem contida</span></h3>
+        <div class="tabela-scroll">
+          <table class="tabela">
+            <caption>Exemplo: desempenho por unidade (dados fictícios)</caption>
+            <thead><tr><th scope="col">Unidade</th><th scope="col">Itens</th><th scope="col" class="n">Acertos</th><th scope="col">Situação</th></tr></thead>
+            <tbody>
+              <tr><td>U1 — Biossegurança e risco</td><td>20</td><td class="n">17</td><td><span class="pill">Consolidado</span></td></tr>
+              <tr><td>U2 — Higiene das mãos</td><td>22</td><td class="n">13</td><td><span class="pill aviso">Revisar</span></td></tr>
+              <tr><td>U5 — EPI e EPC</td><td>24</td><td class="n">9</td><td><span class="pill erro">Crítico</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:.85rem;color:var(--tinta-2);margin:.7rem 0 0">Cabeçalho com
+          <code>scope</code>, números alinhados à direita, rolagem dentro do contêiner — a página
+          nunca rola na horizontal (RM-03).</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="layout">
+    <div class="wrap">
+      <h2>4. Layout e grade</h2>
+      <p class="lead">Contêiner de 1120 px, grade de 12 colunas, respiro de 20 px nas laterais.</p>
+      <div class="grid g2" style="margin-top:1rem">
+        <div class="card">
+          <h3>4.1 Grade</h3>
+          <div class="demo" aria-hidden="true">
+            <div class="row"><span class="col">1</span><span class="col">2</span><span class="col">3</span><span class="col">4</span><span class="col">5</span><span class="col">6</span><span class="col">7</span><span class="col">8</span><span class="col">9</span><span class="col">10</span><span class="col">11</span><span class="col">12</span></div>
+            <div class="row"><span class="col" style="grid-column:span 6">6</span><span class="col" style="grid-column:span 6">6</span></div>
+            <div class="row"><span class="col" style="grid-column:span 4">4</span><span class="col" style="grid-column:span 4">4</span><span class="col" style="grid-column:span 4">4</span></div>
+          </div>
+          <p style="font-size:.85rem;color:var(--tinta-2);margin:.7rem 0 0">Desktop: 12 colunas ·
+            tablet: 8 · celular: 4 (empilhado).</p>
+        </div>
+        <div class="card">
+          <h3>4.2 Pontos de quebra</h3>
+          <ul class="bp" style="padding-left:1.1rem;color:var(--tinta-2);margin:0">
+            <li><b>320–679</b> — 1 coluna, navegação em linha rolável, botão de largura total.</li>
+            <li><b>680–899</b> — 2 colunas para cartões, tabela com rolagem contida.</li>
+            <li><b>900–1119</b> — 3 colunas, menu completo visível.</li>
+            <li><b>≥ 1120</b> — largura máxima fixa, margem automática.</li>
+          </ul>
+          <p style="font-size:.85rem;color:var(--tinta-2);margin:.7rem 0 0">Testar em 320, 360, 390,
+            414, 768, 1024, 1280 e 1920 px (RM-03, M2).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="acessibilidade">
+    <div class="wrap">
+      <h2>5. Acessibilidade</h2>
+      <p class="lead">O que já está implementado nesta página e pode ser verificado agora.</p>
+      <div class="grid g2" style="margin-top:1rem">
+        <div class="card"><h3>Contraste</h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Texto principal 15,05:1; ação primária
+          9,45:1; link 6,57:1 — todos acima de AA. O amarelo é usado só como fundo.</p></div>
+        <div class="card"><h3>Teclado</h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Tab percorre na ordem visual, com foco
+          de 3 px visível em qualquer fundo. Há atalho "pular para o conteúdo".</p></div>
+        <div class="card"><h3>Alvo de toque</h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Todo controle tem no mínimo 44×44 px,
+          inclusive no celular e em botão pequeno.</p></div>
+        <div class="card"><h3>Sem dependência externa</h3>
+          <p style="font-size:.92rem;color:var(--tinta-2)">Nenhuma fonte, ícone ou script de
+          terceiro: carrega offline, sem CLS e sem rastreamento.</p></div>
+      </div>
+      <div class="note" style="margin-top:1rem"><b>Teste obrigatório:</b> zoom de 200% sem perda de
+        conteúdo, leitor de tela anunciando cabeçalhos e rótulos, e nenhuma informação transmitida
+        apenas por cor (RM-02 D7 · RM-03 M5/M10).</div>
+    </div>
+  </section>
+
+  <section id="imagens">
+    <div class="wrap">
+      <h2>6. Imagens em contexto</h2>
+      <p class="lead">A imagem é conteúdo do curso, não decoração. Aqui ela é observada nas
+        disposições em que vai aparecer de verdade: abertura, cartão, figura no texto e recorte por
+        proporção. Todas as imagens desta seção têm licença registrada e crédito visível.</p>
+
+      <h3 style="margin-top:1.6rem">6.1 Abertura com imagem de apoio</h3>
+      <div class="card split">
+        <div>
+          <span class="pill">Disposição A</span>
+          <h3 style="font-size:1.35rem;margin:.6rem 0 .4rem">Território e vínculo: o cuidado que começa em casa</h3>
+          <p style="font-size:.94rem;color:var(--tinta-2);margin:0 0 .8rem">Texto à esquerda e imagem
+            à direita, em 16:10. No celular a imagem desce e o texto vem primeiro: quem lê no
+            telefone começa pela informação, não pela foto.</p>
+          <div class="linha-btn" style="margin-bottom:0">
+            <button class="btn primary" type="button">Abrir a unidade</button>
+            <button class="btn ghost" type="button">Ver o mapa</button>
+          </div>
+        </div>
+        <figure class="hero-img">
+          <img src="img/acs_visita_domiciliar.jpg"
+               srcset="img/acs_visita_domiciliar-480.jpg 480w, img/acs_visita_domiciliar-800.jpg 800w, img/acs_visita_domiciliar-1200.jpg 1200w"
+               sizes="(max-width: 900px) 100vw, 46vw"
+               width="1200" height="800" loading="lazy" decoding="async"
+               alt="Agente Comunitário de Saúde de costas, com colete de identificação, em visita domiciliar a um paciente acamado.">
+        </figure>
+      </div>
+      <p class="credito">Foto: Paulo H. Carvalho / Agência Brasília — CC BY 2.0, via Wikimedia Commons.</p>
+
+      <h3 style="margin-top:2rem">6.2 Cartão com miniatura</h3>
+      <p style="font-size:.92rem;color:var(--tinta-2)">Miniatura sempre em 4:3, recortada por
+        <code>object-fit: cover</code>. O texto nunca é cortado porque a imagem tem altura fixa e a
+        legenda fica fora dela.</p>
+      <div class="thumbs" style="margin-top:.9rem">
+        <article class="thumb">
+          <img src="img/ubs.jpg"
+               srcset="img/ubs-480.jpg 480w, img/ubs-800.jpg 800w, img/ubs-1200.jpg 1200w"
+               sizes="(max-width: 680px) 100vw, (max-width: 900px) 50vw, 33vw"
+               width="1200" height="900" loading="lazy" decoding="async"
+               alt="Fachada de uma Unidade Básica de Saúde de um pavimento, com pátio pavimentado.">
+          <div class="body"><h3>Unidade Básica de Saúde</h3>
+            <p>Porta de entrada preferencial · foto de contexto brasileiro</p></div>
+        </article>
+        <article class="thumb">
+          <img src="img/sistema_esqueletico.png"
+               srcset="img/sistema_esqueletico-480.png 480w, img/sistema_esqueletico.png 1280w"
+               sizes="(max-width: 680px) 100vw, (max-width: 900px) 50vw, 33vw"
+               width="480" height="928" loading="lazy" decoding="async"
+               alt="Desenho de esqueleto humano visto de frente, com os ossos nomeados.">
+          <div class="body"><h3>Sistema esquelético</h3>
+            <p>Diagrama com rótulos · domínio público</p></div>
+        </article>
+        <article class="thumb">
+          <img src="img/fig_principios_sus.svg" width="1040" height="660" loading="lazy"
+               alt="Diagrama com princípios doutrinários e organizativos do SUS em seis cartões.">
+          <div class="body"><h3>Princípios do SUS</h3>
+            <p>Figura própria do projeto · vetorial</p></div>
+        </article>
+      </div>
+      <p class="credito">Fotos e diagramas: Túllio F (CC BY-SA 4.0) · Mariana Ruiz (domínio público) ·
+        figura própria EN_430.</p>
+
+      <h3 style="margin-top:2rem">6.3 Figura no corpo do texto</h3>
+      <p style="font-size:.92rem;color:var(--tinta-2)">Largura máxima de 720 px, legenda abaixo e
+        crédito na mesma linha. Quando a imagem tem texto próprio, a legenda <b>traduz e explica</b> —
+        a figura não substitui a informação escrita.</p>
+      <figure class="figure" style="margin-top:.9rem">
+        <img src="img/higienizacao_das_maos.png"
+             srcset="img/higienizacao_das_maos-480.png 480w, img/higienizacao_das_maos-800.png 800w, img/higienizacao_das_maos-1200.png 1200w"
+             sizes="(max-width: 760px) 100vw, 720px"
+             width="1200" height="848" loading="lazy" decoding="async"
+             alt="Cartaz com seis etapas de fricção antisséptica das mãos, ampulheta de 30 segundos e dois alertas sobre anéis e relógio.">
+        <figcaption><b>Figura 1.</b> Fricção antisséptica em seis etapas, ≥ 30 s, sem anéis ou
+          relógio. Cartaz original em inglês; a legenda traduz as etapas. Imagem: Guido4/Hegasy,
+          CC BY-SA 4.0.</figcaption>
+      </figure>
+
+      <h3 style="margin-top:2rem">6.4 Proporção e recorte</h3>
+      <p style="font-size:.92rem;color:var(--tinta-2)">A mesma foto em três proporções. O recorte
+        muda o enquadramento, não a proporção da tela — e nunca distorce a imagem.</p>
+      <div class="proporcoes" style="margin-top:.9rem">
+        <figure class="r169">
+          <img src="img/ubs.jpg"
+               srcset="img/ubs-480.jpg 480w, img/ubs-800.jpg 800w, img/ubs-1200.jpg 1200w"
+               sizes="(max-width: 680px) 100vw, 33vw"
+               width="1200" height="675" loading="lazy" decoding="async"
+               alt="Fachada de UBS recortada em proporção 16:9.">
+          <figcaption>16:9 — abertura e banner</figcaption>
+        </figure>
+        <figure class="r43">
+          <img src="img/ubs.jpg"
+               srcset="img/ubs-480.jpg 480w, img/ubs-800.jpg 800w, img/ubs-1200.jpg 1200w"
+               sizes="(max-width: 680px) 100vw, 33vw"
+               width="1200" height="900" loading="lazy" decoding="async"
+               alt="Fachada de UBS recortada em proporção 4:3.">
+          <figcaption>4:3 — cartão e miniatura</figcaption>
+        </figure>
+        <figure class="r11">
+          <img src="img/ubs.jpg"
+               srcset="img/ubs-480.jpg 480w, img/ubs-800.jpg 800w, img/ubs-1200.jpg 1200w"
+               sizes="(max-width: 680px) 100vw, 33vw"
+               width="900" height="900" loading="lazy" decoding="async"
+               alt="Fachada de UBS recortada em proporção quadrada.">
+          <figcaption>1:1 — avatar e lista</figcaption>
+        </figure>
+      </div>
+
+      <div class="note" style="margin-top:1.6rem"><b>Regras da imagem (RM-03 M6 · RM-04):</b>
+        toda imagem tem <code>alt</code> descritivo e crédito; texto essencial nunca fica só dentro da
+        imagem; <code>width</code>/<code>height</code> declarados para não haver salto de layout;
+        <code>loading="lazy"</code> fora da primeira dobra; nenhuma imagem sem licença registrada.</div>
+    </div>
+  </section>
+
+  <section id="formularios">
+    <div class="wrap">
+      <h2>7. Formulários e telas de acesso</h2>
+      <p class="lead">O formulário é o ponto onde o layout mais quebra: rótulo que some, campo
+        estreito, teclado que cobre o botão, zoom automático no celular. Aqui ele é testado nas
+        larguras reais de uso.</p>
+
+      <h3 style="margin-top:1.6rem">7.1 Formulário de exemplo</h3>
+      <div class="grid g2">
+        <form class="card" onsubmit="return false" aria-labelledby="form-titulo">
+          <h3 id="form-titulo">Identificação do estudante</h3>
+          <div class="form-grid">
+            <div class="campo full">
+              <label for="f-nome">Nome completo</label>
+              <input id="f-nome" name="nome" type="text" autocomplete="name" placeholder="Como no documento">
+            </div>
+            <div class="campo">
+              <label for="f-email">E-mail</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="nome@dominio">
+              <span class="ajuda">Usado para o acesso ao material.</span>
+            </div>
+            <div class="campo">
+              <label for="f-tel">Telefone</label>
+              <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(00) 00000-0000">
+            </div>
+            <div class="campo">
+              <label for="f-modulo">Módulo</label>
+              <select id="f-modulo" name="modulo">
+                <option>Módulo I — Fundamentos</option>
+                <option>Módulo II — Bases técnicas</option>
+                <option>Módulo III — Ciclos de vida</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="f-turma">Turma</label>
+              <input id="f-turma" name="turma" type="text" placeholder="Ex.: 2027-A">
+            </div>
+            <div class="campo full">
+              <label for="f-obs">Observação</label>
+              <textarea id="f-obs" name="obs" rows="3" placeholder="Opcional"></textarea>
+            </div>
+            <label class="check full" for="f-aceite">
+              <input id="f-aceite" type="checkbox">
+              <span>Li a <a href="../politica-de-privacidade/">política de privacidade</a> e
+                concordo com o uso dos dados para acesso ao material.</span>
+            </label>
+            <div class="form-acoes full">
+              <button class="btn primary" type="submit">Salvar cadastro</button>
+              <button class="btn secondary" type="reset">Limpar</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="card">
+          <h3>7.2 Regras do formulário</h3>
+          <ul class="regra-lista">
+            <li><b>Uma coluna</b> no celular; <b>duas</b> a partir de 900 px. Nunca três campos lado a lado em tela pequena.</li>
+            <li><b>Fonte de 16 px</b> no campo: abaixo disso o iOS dá zoom sozinho ao focar.</li>
+            <li><b>Rótulo sempre visível</b> acima do campo; <i>placeholder</i> nunca substitui rótulo.</li>
+            <li><b>Alvo de 44 px</b> e espaço de 12 px entre campos, inclusive no celular.</li>
+            <li><b>Teclado correto:</b> <code>type="email"</code>, <code>type="tel"</code>,
+              <code>inputmode="numeric"</code> para número, e <code>autocomplete</code> nos campos de identidade.</li>
+            <li><b>Erro junto do campo</b>, com <code>aria-invalid</code> e <code>aria-describedby</code> — e texto que diga o que fazer.</li>
+            <li><b>Ação principal visível</b>: no celular, botão ocupa a largura toda e não fica sob o teclado.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 style="margin-top:2rem">7.3 Matriz de telas</h3>
+      <p style="font-size:.92rem;color:var(--tinta-2)">O que muda em cada faixa de largura, do
+        celular pequeno ao monitor 4K. Testar em todas antes de aprovar.</p>
+      <div class="tabela-scroll" style="margin-top:.9rem">
+        <table class="tabela">
+          <caption>Comportamento por faixa de tela</caption>
+          <thead><tr><th scope="col">Faixa</th><th scope="col">Aparelho típico</th><th scope="col">Grade</th><th scope="col">Imagem</th><th scope="col">Formulário</th></tr></thead>
+          <tbody>
+            <tr><td>320–479 px</td><td>Celular pequeno</td><td>1 coluna</td><td>100% com recorte 4:3</td><td>1 coluna; botão full</td></tr>
+            <tr><td>480–767 px</td><td>Celular grande, paisagem</td><td>1 coluna</td><td>100%; variante 480 px</td><td>1 coluna; alvo 44 px</td></tr>
+            <tr><td>768–1023 px</td><td>Tablet retrato</td><td>2 colunas</td><td>50% no cartão</td><td>1 coluna larga</td></tr>
+            <tr><td>1024–1439 px</td><td>Notebook</td><td>3 colunas</td><td>variante 800 px</td><td>2 colunas</td></tr>
+            <tr><td>1440–1919 px</td><td>Desktop</td><td>3 colunas + contêiner</td><td>variante 1200 px</td><td>2 colunas</td></tr>
+            <tr><td>1920–2559 px</td><td>Full HD</td><td>contêiner 1120 central</td><td>máx. 1200 px</td><td>2 colunas, largura fixa</td></tr>
+            <tr><td>≥ 2560 px</td><td>QHD / 4K / ultrawide</td><td>contêiner 1120 central, sem esticar</td><td>máx. 1200 px</td><td>largura fixa; nunca full-bleed</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note" style="margin-top:1rem"><b>Além da largura:</b> testar em paisagem,
+        com teclado aberto, a 200% de zoom, com fonte do sistema aumentada e com toque (sem hover).
+        Em telas de toque, nenhuma ação depende de <code>:hover</code>.</div>
+    </div>
+  </section>
+
+  <section id="registro">
+    <div class="wrap">
+      <h2>8. Registro de observação</h2>
+      <p class="lead">A página só cumpre o papel quando a observação vira decisão escrita. Cada
+        linha é uma decisão sobre um componente.</p>
+      <div class="tabela-scroll" style="margin-top:1rem">
+        <table class="tabela registro">
+          <caption>Preencher na sessão de validação (uma linha por componente)</caption>
+          <thead><tr>
+            <th scope="col">Componente / token</th><th scope="col">O que se observou</th>
+            <th scope="col">Decisão</th><th scope="col">Responsável · data</th>
+          </tr></thead>
+          <tbody>
+            <tr><td>Cor primária</td><td></td><td></td><td></td></tr>
+            <tr><td>Botão primário</td><td></td><td></td><td></td></tr>
+            <tr><td>Campo com erro</td><td></td><td></td><td></td></tr>
+            <tr><td>Cartão de componente</td><td></td><td></td><td></td></tr>
+            <tr><td>Tabela de desempenho</td><td></td><td></td><td></td></tr>
+            <tr><td>Navegação no celular</td><td></td><td></td><td></td></tr>
+            <tr><td>Abertura com imagem (6.1)</td><td></td><td></td><td></td></tr>
+            <tr><td>Cartão com miniatura (6.2)</td><td></td><td></td><td></td></tr>
+            <tr><td>Figura com legenda e crédito (6.3)</td><td></td><td></td><td></td></tr>
+            <tr><td>Recorte por proporção (6.4)</td><td></td><td></td><td></td></tr>
+            <tr><td>Formulário — celular (7.1)</td><td></td><td></td><td></td></tr>
+            <tr><td>Formulário — tablet/desktop (7.1)</td><td></td><td></td><td></td></tr>
+            <tr><td>Matriz de telas (7.3)</td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:.85rem;color:var(--tinta-2);margin-top:.8rem">Decisões aprovadas passam a
+        valer para o produto; objeções viram pendência com prazo. O registro alimenta o Design
+        System do projeto, não um arquivo morto.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <strong>Enfermagem · design system (mock)</strong><br>
+        <span class="url" style="font-size:.86rem">https://enfermagem.appservice.tec.br/design-system/</span>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <a href="../">Apresentação</a>
+        <a href="../politica-de-privacidade/">Política de Privacidade</a>
+        <a href="#inicio">Voltar ao topo</a>
+      </nav>
+    </div>
+    <p class="fine">Mock de observação e validação — não é a versão publicada. Página estática,
+      sem coleta de dados, sem cookies e sem dependências externas. Não indexar.</p>
+  </div>
+</footer>
+</body>
+</html>
