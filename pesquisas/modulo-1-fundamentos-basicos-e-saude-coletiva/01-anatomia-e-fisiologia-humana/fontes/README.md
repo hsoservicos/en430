@@ -1,6 +1,6 @@
 # Fontes — 01 Anatomia e Fisiologia Humana
 
-**Consulta:** 2026-11-21 · **Responsável:** pesquisa assistida (revisão humana pendente)
+**Consulta:** 2026-11-21 (fontes normativas reconferidas em 2026-12-12, ver §6) · **Responsável:** pesquisa assistida (revisão humana pendente)
 **Regra:** registrar autor/órgão, data, link e licença. Conteúdo de terceiros é **citado e
 parafraseado**, nunca copiado integralmente.
 
@@ -63,10 +63,35 @@ de profundidade da Anatomia/Fisiologia: o técnico **avalia e reconhece**, não 
 
 ## 5. Pendências de verificação
 
-- [ ] Confirmar link vigente do Parecer Normativo COFEN nº 001/2019 (F3).
+- [x] Confirmar link vigente do Parecer Normativo COFEN nº 001/2019 (F3). *(2026-12-12: página localizada, ver §6; texto integral ainda a abrir.)*
 - [ ] Definir edições exatas de F8–F12 usadas na síntese.
 - [ ] Decidir se o produto será comercial; isso define o uso de F7.
 - [ ] Verificar se há tradução oficial em português da OpenStax A&P.
-- [ ] Obter o link oficial da Resolução CNE/CP nº 2/2024 (F17) e confirmar se altera o perfil do
-      Técnico em Enfermagem ou apenas a organização dos eixos.
+- [x] Obter o link oficial da Resolução CNE/CP nº 2/2024 (F17) e confirmar se altera o perfil do
+      Técnico em Enfermagem ou apenas a organização dos eixos. *(2026-12-12: trata da incorporação de
+      áreas aos catálogos; não altera o perfil profissional. Ver §6.)*
 - [ ] Registrar F18 (COFEN 381/2011) também na matéria 12, onde o tema é tratado em profundidade.
+
+## 6. Reconferência de 2026-12-12 (RM-02)
+
+**Método:** busca na web com leitura das páginas e resumos retornados; o **texto integral não foi
+reaberto**. Por isso nenhuma fonte recebe 🟢. Legenda: 🟡 sem revogação encontrada, vigência a
+confirmar na leitura do texto · ⚪ não reconferida nesta rodada.
+
+| # | Resultado | Status | Pendência |
+|:-:|-----------|:------:|-----------|
+| F1, F2 | Resolução COFEN 736/2024 substituiu a 358/2009. Nenhuma revogação ou alteração encontrada; o Parecer Normativo COFEN nº 1/2026 a trata como vigente. [cofen.gov.br](https://www.cofen.gov.br/resolucao-cofen-no-736-de-17-de-janeiro-de-2024) | 🟡 | Abrir o texto e checar alterações pontuais |
+| F3 | Parecer Normativo COFEN nº 001/2019, de 02/07/2019: **recomenda** 400 h mínimas de estágio, somadas às 1.200 h do curso técnico. É recomendação do COFEN, **não norma do MEC**; o PPC fixa a carga. O Parecer COFEN nº 22/2026 (simulação de alta fidelidade) o cita e diz não haver limite percentual rígido. [cofen.gov.br](https://www.cofen.gov.br/parecer-normativo-no-001-2019/) | 🟡 | Abrir o texto; conselhos estaduais podem divergir |
+| F5 | CNCT 4ª edição (Res. CNE/CEB nº 2/2020) segue como referência, com alteração de conteúdo de 29/11/2024. **Atualização em curso:** comissão da Setec (Portaria nº 29/2025) e **consulta pública** do MEC sobre nova versão, noticiada pelo COFEN em 05/08/2026. Sem data de vigência da nova edição | 🟡 | Acompanhar; nova edição pode mudar a carga e o perfil |
+| F17 | Resolução CNE/CP nº 2, de 04/04/2024 (DOU 08/04/2024, vigência 02/05/2024): **incorpora áreas aos catálogos CNCT e CST**; não altera o perfil do Técnico em Enfermagem. Há divergência de órgão entre os índices (CP ou CEB). [PDF](https://goias.gov.br/educacao/wp-content/uploads/sites/40/2024/08/rcp002_24.pdf) | 🟡 | Confirmar o órgão no DOU |
+| F18 | Resolução COFEN 381/2011: nenhuma revogação encontrada. A Res. 385/2011 alterou o início da vigência (12 meses após a publicação). A última confirmação de vigência explícita é de 2015 | 🟡 | Abrir o texto e confirmar vigência atual |
+| F4, F6 | Lei 7.498/1986, Decreto 94.406/1987 e DCN da EPT (CNE/CP 1/2021) | ⚪ | Não reconferidas nesta rodada |
+| F7–F12 | Livros e terminologia: edições exatas não definidas | ⚪ | Fixar as edições na síntese |
+| F13–F16 | Fontes institucionais sem link | ⚪ | Localizar link e vigência |
+
+**Fontes novas (a abrir antes de citar):**
+
+| # | Fonte | Por que importa | Status |
+|:-:|-------|-----------------|:------:|
+| F19 | Resolução CNS nº 812, de 07/05/2026 — diretrizes para a formação de técnicos da área da saúde ([gov.br](https://www.gov.br/conselho-nacional-de-saude/pt-br/atos-normativos/resolucoes/2026/resolucao-no-812-de-07-de-maio-de-2026)) | Pode afetar o perfil e a carga do curso; ligada à Q1 | ⚪ |
+| F20 | Consulta pública do MEC sobre a nova versão do CNCT (2026) | Define se a matriz e as cargas mudam | ⚪ |
