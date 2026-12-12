@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 590" role="img" aria-labelledby="t d" width="1040" height="590">
+  <title id="t">Fases da vida e necessidades emocionais no cuidado</title>
+  <desc id="d">Quatro fases, criança, adolescente, adulto e idoso, com as necessidades emocionais mais frequentes diante do adoecimento e da hospitalização.</desc>
+  <rect width="1040" height="590" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Fases da vida e necessidades emocionais no cuidado</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 06, unidade 2</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="470" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="54" y="130" font-size="16" font-weight="700" fill="#16211f">Criança</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Medo da separação dos pais, da dor e do que não conhece.</text>
+    <text x="54" y="181" font-size="14" fill="#334155">Ajuda: explicar com palavras simples o que vai acontecer,</text>
+    <text x="54" y="200" font-size="14" fill="#334155">deixar brincar e manter a presença do acompanhante.</text>
+    <rect x="530" y="100" width="470" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="544" y="130" font-size="16" font-weight="700" fill="#16211f">Adolescente</text>
+    <text x="544" y="158" font-size="14" fill="#334155">Preocupação com privacidade, autonomia e imagem do corpo.</text>
+    <text x="544" y="181" font-size="14" fill="#334155">Ajuda: ouvir sem julgar, respeitar o pudor e não tratá-lo</text>
+    <text x="544" y="200" font-size="14" fill="#334155">como criança.</text>
+    <rect x="40" y="315" width="470" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="54" y="345" font-size="16" font-weight="700" fill="#16211f">Adulto</text>
+    <text x="54" y="373" font-size="14" fill="#334155">Preocupação com trabalho, renda, família e perda de</text>
+    <text x="54" y="392" font-size="14" fill="#334155">controle.</text>
+    <text x="54" y="415" font-size="14" fill="#334155">Ajuda: informação clara, participação nas decisões e</text>
+    <text x="54" y="434" font-size="14" fill="#334155">respeito ao tempo da pessoa.</text>
+    <rect x="530" y="315" width="470" height="200" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="544" y="345" font-size="16" font-weight="700" fill="#16211f">Idoso</text>
+    <text x="544" y="373" font-size="14" fill="#334155">Medo de perder a independência, luto por perdas e solidão.</text>
+    <text x="544" y="396" font-size="14" fill="#334155">Ajuda: ritmo sem pressa, atenção à audição e à visão, e</text>
+    <text x="544" y="415" font-size="14" fill="#334155">dirigir-se à pessoa, não só ao acompanhante.</text>
+    <text x="30" y="535" font-size="13" font-weight="600" fill="#b45309">São tendências, não regras: cada pessoa reage de um jeito. O técnico observa e comunica ao enfermeiro; não faz</text>
+    <text x="30" y="553" font-size="13" font-weight="600" fill="#b45309">avaliação psicológica.</text>
+  </g>
+</svg>

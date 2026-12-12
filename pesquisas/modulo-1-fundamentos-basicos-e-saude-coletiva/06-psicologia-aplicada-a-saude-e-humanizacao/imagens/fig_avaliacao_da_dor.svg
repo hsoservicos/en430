@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 580" role="img" aria-labelledby="t d" width="1040" height="580">
+  <title id="t">Avaliar a dor: escalas e conduta</title>
+  <desc id="d">Escala numérica de zero a dez, escala para quem não consegue relatar, e a conduta do técnico: perguntar, registrar com horário e comunicar ao enfermeiro.</desc>
+  <rect width="1040" height="580" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Avaliar a dor: escalas e conduta</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 06, unidade 6 · escala é a adotada pelo serviço</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <text x="40" y="112" font-size="16" font-weight="700" fill="#16211f">Escala numérica: "de 0 a 10, quanto é a sua dor agora?"</text>
+    <rect x="40" y="125" width="85" height="52" rx="6" fill="#16a34a"/><text x="82" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">0</text>
+    <rect x="127" y="125" width="85" height="52" rx="6" fill="#4ade80"/><text x="169" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">1</text>
+    <rect x="214" y="125" width="85" height="52" rx="6" fill="#a3e635"/><text x="256" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">2</text>
+    <rect x="301" y="125" width="85" height="52" rx="6" fill="#facc15"/><text x="343" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">3</text>
+    <rect x="388" y="125" width="85" height="52" rx="6" fill="#fbbf24"/><text x="430" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">4</text>
+    <rect x="475" y="125" width="85" height="52" rx="6" fill="#fb923c"/><text x="517" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">5</text>
+    <rect x="562" y="125" width="85" height="52" rx="6" fill="#f97316"/><text x="604" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">6</text>
+    <rect x="649" y="125" width="85" height="52" rx="6" fill="#ef4444"/><text x="691" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">7</text>
+    <rect x="736" y="125" width="85" height="52" rx="6" fill="#dc2626"/><text x="778" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">8</text>
+    <rect x="823" y="125" width="85" height="52" rx="6" fill="#b91c1c"/><text x="865" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">9</text>
+    <rect x="910" y="125" width="85" height="52" rx="6" fill="#7f1d1d"/><text x="952" y="159" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">10</text>
+    <text x="40" y="200" font-size="14" fill="#334155">0 = sem dor</text><text x="1000" y="200" text-anchor="end" font-size="14" fill="#334155">10 = a pior dor possível</text>
+    <rect x="40" y="225" width="470" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="54" y="255" font-size="16" font-weight="700" fill="#16211f">Quando o paciente não consegue relatar</text>
+    <text x="54" y="283" font-size="14" fill="#334155">Escala de observação, como a PAINAD (demência avançada):</text>
+    <text x="54" y="302" font-size="14" fill="#334155">olhe respiração, voz, expressão do rosto, corpo e se a</text>
+    <text x="54" y="321" font-size="14" fill="#334155">pessoa se acalma com conforto.</text>
+    <rect x="530" y="225" width="470" height="130" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="544" y="255" font-size="16" font-weight="700" fill="#16211f">Qual escala usar?</text>
+    <text x="544" y="283" font-size="14" fill="#334155">A que o serviço adota, aplicada sempre do mesmo jeito. A</text>
+    <text x="544" y="302" font-size="14" fill="#334155">dor é o que a pessoa diz que sente; o técnico não minimiza</text>
+    <text x="544" y="321" font-size="14" fill="#334155">nem duvida.</text>
+    <rect x="40" y="375" width="960" height="120" rx="12" fill="#ecfdf5" stroke="#0d4f45"/>
+    <text x="56" y="401" font-size="16" font-weight="700" fill="#0d4f45">Conduta do técnico</text>
+    <text x="56" y="425" font-size="14" fill="#1f2937">• Perguntar, registrar o valor e o horário, e comunicar ao enfermeiro; reavaliar depois da medida de conforto ou da</text>
+    <text x="56" y="444" font-size="14" fill="#1f2937">  medicação.</text>
+    <text x="56" y="463" font-size="14" fill="#1f2937">• Escolha e dose do analgésico são da prescrição: o técnico não decide e não ajusta (liga com a matéria 08).</text>
+    <text x="30" y="522" font-size="13" font-weight="600" fill="#b45309">Figura própria, sem reproduzir escalas de terceiros protegidas por direito autoral (as de rostos com marca registrada</text>
+    <text x="30" y="540" font-size="13" font-weight="600" fill="#b45309">ficam fora). Fonte oficial da dor ainda a fixar (F6, a confirmar).</text>
+  </g>
+</svg>

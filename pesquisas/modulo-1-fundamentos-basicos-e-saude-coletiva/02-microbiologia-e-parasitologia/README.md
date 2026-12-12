@@ -59,6 +59,8 @@ segundo plano.
 - [x] `artefatos/matriz_competencias.md`
 - [x] `artefatos/proposta_itens.md` — 200 itens por unidade, tipo, Bloom e dificuldade.
 - [x] `artefatos/proposta_materiais.md`
+- [x] `imagens/README.md` — banco de imagens (RM-04): 7 imagens: 5 licenciadas + 2 próprias; U3 a U8.
+- [x] `validacao/README.md` — pacote de revisão (**não enviado**, aguardando designação dos revisores).
 
 ## 6. Critérios de conclusão
 
@@ -77,3 +79,4 @@ segundo plano.
 |------|-------|-----------|
 | 2026-11-21 | Ficha criada | Escopo proposto; aguardando confirmação para iniciar a pesquisa |
 | 2026-12-12 | Pesquisa e artefatos | Fontes (8 normativas e 5 de referência; nenhuma com selo 🟢, textos não reabertos), ficha, mapa de 9 unidades, matriz, proposta de 200 itens e de materiais. **Alerta:** a lista de notificação compulsória teve três alterações em 2026. Status 🟪; validação humana, banco de imagens (RM-04) e pacote de validação pendentes |
+| 2026-12-12 | Banco de imagens e pacote de validação | `imagens/` criado (7 imagens: 5 licenciadas + 2 próprias; U3 a U8) e `validacao/README.md` preparado, **não enviado**. Status segue 🟪: nenhuma validação humana ocorreu |

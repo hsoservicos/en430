@@ -58,7 +58,24 @@ antimicrobiano · acidente com material biológico · falha de EPI ou de higiene
 
 ## 5. Pendências
 
-1. **Banco de imagens (RM-04):** criar `imagens/` com licença verificada na página de origem.
+1. ~~Banco de imagens (RM-04)~~ **criado em 2026-12-12** (7 imagens; ver §6). Falta: revisão das figuras próprias pelo enfermeiro, ciclo do parasito em português e foto própria da caderneta de vacinação.
 2. Definir a lista de agentes de U4 e U5 com o enfermeiro revisor.
 3. Revisão técnica e pedagógica de todos os materiais.
 4. Teste de acessibilidade com leitor de tela.
+
+## 6. Imagens previstas (RM-04)
+
+Banco em [`../imagens/README.md`](../imagens/README.md): 7 imagens (5 licenciadas, 2 próprias) e licenças conferidas
+em 2026-12-12. Uso previsto por material:
+
+| Material | Unidade | Imagem |
+|----------|:-------:|--------|
+| Leitura e checklist M1 (cadeia de transmissão) | U3 | `fig_cadeia_transmissao.svg` |
+| Leitura de bactérias de interesse clínico | U4 | `gram_positivos_cocos.jpg` |
+| Leitura de vírus de interesse clínico | U5 | `virus_influenza_microscopia.jpg` |
+| Leitura de fungos | U6 | `fungo_candida_gram.jpg` |
+| Leitura e caso de parasitologia | U7 | `vetor_aedes_aegypti.jpg`, `ciclo_ascaris.png` |
+| Leitura de resistência antimicrobiana | U8 | `fig_resistencia_antimicrobiana.svg` |
+| Checklist M2 e prática de higiene (U9) | U9 | reaproveita o banco da matéria 03 (higiene das mãos e cinco momentos) |
+
+Toda imagem tem `alt` e legenda no manifesto; nenhuma informação essencial fica só na imagem (RM-03).

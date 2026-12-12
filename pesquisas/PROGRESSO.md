@@ -23,7 +23,7 @@
 | Pesquisas aguardando confirmação (🟨) | 0 |
 | **Avanço concluído** | **0 / 17 (0%)** |
 | **Avanço com artefatos produzidos** | **8 / 17 (47,0%)** |
-| Bancos de imagens criados (RM-04) | 6 (37 imagens) |
+| Bancos de imagens criados (RM-04) | 8 (50 imagens) |
 
 **Próxima matéria sugerida:** `09 — Nutrição e Dietética` (Módulo II, prioridade Média) — 01 a 08
 estão em revisão. Nenhuma pesquisa é iniciada sem confirmação explícita.
@@ -51,11 +51,11 @@ diluição, manual da bomba). Em 2026-12-11, U4 e U8 foram desbloqueadas; seguem
 | # | Matéria | Prior. | Status | Confirmada em | Atualizado em | Artefatos | Pendência |
 |:-:|---------|:------:|:------:|:-------------:|:-------------:|:---------:|-----------|
 | 01 | [Anatomia e Fisiologia Humana](modulo-1-fundamentos-basicos-e-saude-coletiva/01-anatomia-e-fisiologia-humana/) | Alta | 🟪 | 2026-11-21 | 2026-11-21 | 7 | Validação por enfermeiro e educador |
-| 02 | [Microbiologia e Parasitologia](modulo-1-fundamentos-basicos-e-saude-coletiva/02-microbiologia-e-parasitologia/) | Média | 🟪 | 2026-12-12 | 2026-12-12 | 13 | Validação por enfermeiro e educador (pacote não criado); abrir os textos das fontes F1 a F7; banco de imagens (RM-04) |
+| 02 | [Microbiologia e Parasitologia](modulo-1-fundamentos-basicos-e-saude-coletiva/02-microbiologia-e-parasitologia/) | Média | 🟪 | 2026-12-12 | 2026-12-12 | 13 | Validação por enfermeiro, revisor de microbiologia e educador (pacote criado, **não enviado**); abrir os textos das fontes F1 a F7; revisão das figuras próprias |
 | 03 | [Biossegurança e Controle de Infecção (CCIH)](modulo-1-fundamentos-basicos-e-saude-coletiva/03-biosseguranca-e-controle-de-infeccao-ccih/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 6 | Validação por enfermeiro e educador (pacote não enviado); texto consolidado da NR-1 |
 | 04 | [Políticas Públicas de Saúde e SUS](modulo-1-fundamentos-basicos-e-saude-coletiva/04-politicas-publicas-de-saude-e-sus/) | Alta | 🟪 | 2026-11-23 | 2026-11-23 | 6 | Validação por enfermeiro e educador |
 | 05 | [Ética, Bioética e Legislação em Enfermagem](modulo-1-fundamentos-basicos-e-saude-coletiva/05-etica-bioetica-e-legislacao-em-enfermagem/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 6 | Validação por enfermeiro e educador (pacote criado, não enviado) |
-| 06 | [Psicologia Aplicada à Saúde e Humanização](modulo-1-fundamentos-basicos-e-saude-coletiva/06-psicologia-aplicada-a-saude-e-humanizacao/) | Média | 🟪 | 2026-12-12 | 2026-12-12 | 9 | Validação por enfermeiro, educador e psicólogo(a) (pacote não criado); texto vigente da PNH; conduta de risco; banco de imagens (RM-04) |
+| 06 | [Psicologia Aplicada à Saúde e Humanização](modulo-1-fundamentos-basicos-e-saude-coletiva/06-psicologia-aplicada-a-saude-e-humanizacao/) | Média | 🟪 | 2026-12-12 | 2026-12-12 | 9 | Validação por enfermeiro, educador e psicólogo(a) (pacote criado, **não enviado**); texto vigente da PNH; conduta de risco; U7 sem imagem |
 
 ---
 
@@ -155,3 +155,6 @@ artefatos — é medido à parte (nº de imagens, licenças e unidades cobertas)
 | 2026-12-12 | 01 | Fontes | Fontes normativas reconferidas (F1, F2, F3, F5, F17, F18): nenhuma revogada; F17 confirmada como incorporação de áreas ao CNCT; F3 é recomendação (400 h de estágio), não norma do MEC; F5 em atualização (consulta pública do MEC, 2026). Fontes novas F19 (Res. CNS 812/2026) e F20 ⚪. Status da proposta de itens corrigido para 🟪. Matéria segue 🟪 |
 | 2026-12-12 | 02 | Pesquisa | Matéria 02 pesquisada: 13 fontes, ficha, mapa (9 unidades, 45 h), matriz, proposta de 200 itens (Aplicar + Analisar 37%) e de materiais; status ⬜ → 🟪. Lista de notificação compulsória alterada três vezes em 2026 (risco de desatualização). Pendentes: validação humana, pacote, banco de imagens |
 | 2026-12-12 | 06 | Pesquisa | Matéria 06 pesquisada: 9 fontes, ficha, mapa (9 unidades, 50 h), matriz, proposta de 200 itens (Aplicar + Analisar 39%) e de materiais; status ⬜ → 🟪. Texto vigente da PNH não confirmado; RAPS em revisão; matéria sensível, exige psicólogo(a) na validação. **Módulo I: 6 de 6 matérias com artefatos (🟪), 0 de 6 concluídas (✅)** |
+| 2026-12-12 | 02 | Imagens e validação | Banco `imagens/` criado (7 imagens: 5 licenciadas + 2 próprias; U3 a U8; logotipos do CDC/DPDx removidos do ciclo do Ascaris) e pacote `validacao/` preparado (7 arquivos, 587 linhas), **não enviado**. Status segue 🟪 |
+| 2026-12-12 | 06 | Imagens e validação | Banco `imagens/` criado (6 figuras próprias, sem fotografias por ser conteúdo sensível; U7 sem imagem, exceção declarada) e pacote `validacao/` preparado (7 arquivos, 586 linhas), **não enviado**; exige psicólogo(a). Status segue 🟪 |
+| 2026-12-12 | 03 | Correção de contagem | Manifesto e catálogo da 03 passam de 7 para 8 imagens (6 licenciadas + 2 próprias), conforme os arquivos; sem mudança de status |

@@ -37,3 +37,29 @@ II a IV: sem esses conceitos, procedimentos e condutas ficam sem fundamento.
 - [x] 1.350 itens-alvo especificados por unidade e Bloom (300 + 200 + 250 + 200 + 200 + 200; conferido em 2026-12-12).
 - [x] Nenhuma unidade da ementa sem cobertura declarada (6 matérias, 60 unidades mapeadas).
 - [ ] Fontes primárias registradas e datadas em cada matéria. *(Registradas e datadas nas 6; falta abrir o texto de várias para o selo 🟢.)*
+
+## 5. Quadro de fechamento do módulo (2026-12-12)
+
+O que a pesquisa assistida consegue entregar está **entregue nas 6 matérias**; o que resta depende de pessoas.
+
+| Matéria | Artefatos | Fontes | Imagens (RM-04) | Pacote de validação | Parecer humano |
+|---------|:---------:|:------:|:---------------:|:-------------------:|:--------------:|
+| 01 Anatomia e Fisiologia | ✅ | ✅ | 8 | preparado, **não enviado** | ⬜ |
+| 02 Microbiologia e Parasitologia | ✅ | ✅ | 7 | preparado, **não enviado** | ⬜ |
+| 03 Biossegurança (CCIH) | ✅ | ✅ | 8 | preparado, **não enviado** | ⬜ |
+| 04 Políticas Públicas e SUS | ✅ | ✅ | 6 | preparado, **não enviado** | ⬜ |
+| 05 Ética, Bioética e Legislação | ✅ | ✅ | 4 | preparado, **não enviado** | ⬜ |
+| 06 Psicologia e Humanização | ✅ | ✅ | 6 (U7 sem imagem) | preparado, **não enviado** | ⬜ |
+
+**O módulo NÃO está concluído** pelos critérios da seção 4, e nenhuma matéria pode ir a ✅ sem o parecer registrado
+(RM-01). Pendências que **só humanos resolvem**:
+
+1. **Designar revisores:** enfermeiro(a) e educador(a) para as 6 matérias; professor(a) de anatomia para a 01;
+   revisor de microbiologia para a 02; **psicólogo(a)** para a 06 (obrigatório).
+2. **Enviar os 6 pacotes** (o prazo de 15 dias conta do envio real).
+3. **Abrir os textos das fontes** e conferir a vigência para dar selo 🟢 (nenhuma fonte de 02 e 06 tem).
+4. **Redigir os 1.350 itens e os materiais** depois do parecer, com nova rodada de validação.
+5. Revisão das figuras próprias, feitas com assistência de IA, e fotos próprias nas lacunas dos bancos de imagens.
+
+O que **pode** andar em paralelo, sem esperar o parecer: a pesquisa das matérias do Módulo II, que é só
+especificação (nunca fica acima de 🟪 sem validação).

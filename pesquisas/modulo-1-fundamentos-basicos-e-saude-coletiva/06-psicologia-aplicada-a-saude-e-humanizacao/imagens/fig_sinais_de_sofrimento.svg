@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 575" role="img" aria-labelledby="t d" width="1040" height="575">
+  <title id="t">Sinais de sofrimento psíquico: observar, acolher, comunicar</title>
+  <desc id="d">Passos para o técnico diante de sinais de sofrimento psíquico: observar sem rotular, acolher, comunicar ao enfermeiro e, se houver fala de desesperança ou de se machucar, não deixar a pessoa sozinha.</desc>
+  <rect width="1040" height="575" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Sinais de sofrimento psíquico: observar, acolher, comunicar</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 06, unidade 8 · CONTEÚDO SENSÍVEL: validar com psicólogo(a)</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Observar sem rotular</text>
+    <text x="54" y="158" font-size="13" fill="#334155">Mudança de comportamento: isolamento,</text>
+    <text x="54" y="176" font-size="13" fill="#334155">choro frequente, agitação, recusa de</text>
+    <text x="54" y="194" font-size="13" fill="#334155">cuidado, fala confusa, sono ou apetite</text>
+    <text x="54" y="212" font-size="13" fill="#334155">muito alterados.</text>
+    <text x="54" y="234" font-size="13" fill="#334155">Descreva o que viu e ouviu; não use</text>
+    <text x="54" y="252" font-size="13" fill="#334155">rótulos.</text>
+    <rect x="365" y="100" width="310" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="393" cy="128" r="17" fill="#0d4f45"/><text x="393" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="419" y="130" font-size="16" font-weight="700" fill="#16211f">Acolher</text>
+    <text x="379" y="158" font-size="13" fill="#334155">Escute com calma, sem julgar e sem</text>
+    <text x="379" y="176" font-size="13" fill="#334155">minimizar. Não prometa guardar segredo:</text>
+    <text x="379" y="194" font-size="13" fill="#334155">o que afeta o cuidado precisa chegar ao</text>
+    <text x="379" y="212" font-size="13" fill="#334155">enfermeiro.</text>
+    <rect x="690" y="100" width="310" height="185" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="718" cy="128" r="17" fill="#0d4f45"/><text x="718" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="744" y="130" font-size="16" font-weight="700" fill="#16211f">Comunicar</text>
+    <text x="704" y="158" font-size="13" fill="#334155">Informe o enfermeiro com os fatos</text>
+    <text x="704" y="176" font-size="13" fill="#334155">observados, o horário e as palavras da</text>
+    <text x="704" y="194" font-size="13" fill="#334155">pessoa. O enfermeiro avalia e aciona a</text>
+    <text x="704" y="212" font-size="13" fill="#334155">equipe e a rede.</text>
+    <rect x="40" y="305" width="960" height="95" rx="12" fill="#fef2f2" stroke="#b91c1c"/>
+    <text x="56" y="331" font-size="16" font-weight="700" fill="#b91c1c">Sinal de alerta imediato</text>
+    <text x="56" y="355" font-size="14" fill="#1f2937">• Fala de desesperança, de querer morrer ou de se machucar: comunique ao enfermeiro NA HORA e não deixe a pessoa sozinha,</text>
+    <text x="56" y="374" font-size="14" fill="#1f2937">  seguindo o protocolo do serviço.</text>
+    <rect x="40" y="415" width="960" height="90" rx="12" fill="#f1f5f9" stroke="#475569"/>
+    <text x="56" y="441" font-size="16" font-weight="700" fill="#475569">O que o técnico não faz</text>
+    <text x="56" y="465" font-size="14" fill="#1f2937">• Não diagnostica, não rotula ("o doente mental"), não faz aconselhamento terapêutico nem expõe o caso a quem não participa</text>
+    <text x="56" y="484" font-size="14" fill="#1f2937">  do cuidado.</text>
+    <text x="30" y="530" font-size="13" font-weight="600" fill="#b45309">Figura didática de conteúdo sensível, sem imagem de pessoas. Serviços de apoio ao estudante e à rede (RAPS, em</text>
+    <text x="30" y="548" font-size="13" font-weight="600" fill="#b45309">revisão em 2026) a confirmar com psicólogo(a) e instituição.</text>
+  </g>
+</svg>

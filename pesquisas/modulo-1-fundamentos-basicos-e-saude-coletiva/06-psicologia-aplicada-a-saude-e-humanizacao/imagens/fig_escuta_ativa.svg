@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 490" role="img" aria-labelledby="t d" width="1040" height="490">
+  <title id="t">Escuta ativa em cinco passos</title>
+  <desc id="d">Cinco passos da escuta: preparar, perguntar de forma aberta, respeitar o silêncio, validar o que ouviu e comunicar. Ao lado, barreiras que atrapalham a escuta.</desc>
+  <rect width="1040" height="490" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Escuta ativa em cinco passos</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · matéria 06, unidade 4</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="184" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Preparar</text>
+    <text x="54" y="158" font-size="13" fill="#334155">Apresente-se pelo</text>
+    <text x="54" y="176" font-size="13" fill="#334155">nome, sente-se perto,</text>
+    <text x="54" y="194" font-size="13" fill="#334155">ao nível do olhar, e</text>
+    <text x="54" y="212" font-size="13" fill="#334155">garanta privacidade.</text>
+    <rect x="235" y="100" width="184" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="263" cy="128" r="17" fill="#0d4f45"/><text x="263" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="289" y="130" font-size="16" font-weight="700" fill="#16211f">Perguntar</text>
+    <text x="289" y="150" font-size="16" font-weight="700" fill="#16211f">de forma</text>
+    <text x="289" y="170" font-size="16" font-weight="700" fill="#16211f">aberta</text>
+    <text x="249" y="196" font-size="13" fill="#334155">"Como o(a) senhor(a)</text>
+    <text x="249" y="214" font-size="13" fill="#334155">está se sentindo</text>
+    <text x="249" y="232" font-size="13" fill="#334155">hoje?" em vez de</text>
+    <text x="249" y="250" font-size="13" fill="#334155">perguntas de sim ou</text>
+    <text x="249" y="268" font-size="13" fill="#334155">não.</text>
+    <rect x="430" y="100" width="184" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="458" cy="128" r="17" fill="#0d4f45"/><text x="458" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="484" y="130" font-size="16" font-weight="700" fill="#16211f">Respeitar o</text>
+    <text x="484" y="150" font-size="16" font-weight="700" fill="#16211f">silêncio</text>
+    <text x="444" y="176" font-size="13" fill="#334155">Dê tempo. Pausa não é</text>
+    <text x="444" y="194" font-size="13" fill="#334155">vazio: é a pessoa</text>
+    <text x="444" y="212" font-size="13" fill="#334155">organizando o que vai</text>
+    <text x="444" y="230" font-size="13" fill="#334155">dizer.</text>
+    <rect x="625" y="100" width="184" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="653" cy="128" r="17" fill="#0d4f45"/><text x="653" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4</text>
+    <text x="679" y="130" font-size="16" font-weight="700" fill="#16211f">Validar</text>
+    <text x="639" y="158" font-size="13" fill="#334155">"Se entendi bem, o</text>
+    <text x="639" y="176" font-size="13" fill="#334155">senhor está com medo</text>
+    <text x="639" y="194" font-size="13" fill="#334155">da cirurgia. É isso?"</text>
+    <text x="639" y="212" font-size="13" fill="#334155">Confirme sem corrigir.</text>
+    <rect x="820" y="100" width="184" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="848" cy="128" r="17" fill="#0d4f45"/><text x="848" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">5</text>
+    <text x="874" y="130" font-size="16" font-weight="700" fill="#16211f">Comunicar</text>
+    <text x="834" y="158" font-size="13" fill="#334155">Anote o que a pessoa</text>
+    <text x="834" y="176" font-size="13" fill="#334155">disse e leve ao</text>
+    <text x="834" y="194" font-size="13" fill="#334155">enfermeiro o que muda</text>
+    <text x="834" y="212" font-size="13" fill="#334155">o cuidado.</text>
+    <rect x="40" y="310" width="960" height="110" rx="12" fill="#fffbeb" stroke="#b45309"/>
+    <text x="56" y="336" font-size="16" font-weight="700" fill="#b45309">Barreiras comuns</text>
+    <text x="56" y="360" font-size="14" fill="#1f2937">• Pressa e interrupções; olhar o prontuário, e não a pessoa.</text>
+    <text x="56" y="379" font-size="14" fill="#1f2937">• Julgar, dar sermão ou conselho antes de entender.</text>
+    <text x="56" y="398" font-size="14" fill="#1f2937">• Falsa tranquilização: "não é nada", "fique calmo" fecham a conversa em vez de abri-la.</text>
+    <text x="30" y="445" font-size="13" font-weight="600" fill="#b45309">Escuta não é aconselhamento psicológico. O técnico acolhe, registra e comunica; o que ultrapassa o cuidado de</text>
+    <text x="30" y="463" font-size="13" font-weight="600" fill="#b45309">enfermagem vai ao enfermeiro.</text>
+  </g>
+</svg>

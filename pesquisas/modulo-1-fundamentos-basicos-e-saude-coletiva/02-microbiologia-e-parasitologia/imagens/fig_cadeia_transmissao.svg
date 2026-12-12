@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 660" role="img" aria-labelledby="t d" width="1040" height="660">
+  <title id="t">Cadeia de transmissão de infecções</title>
+  <desc id="d">Seis elos em sequência: agente infeccioso, reservatório, porta de saída, modo de transmissão, porta de entrada e hospedeiro suscetível, com as medidas que interrompem cada elo.</desc>
+  <rect width="1040" height="660" fill="#f8fafc"/>
+  <text x="520" y="44" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f172a">Cadeia de transmissão de infecções</text>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0d4f45"/></marker></defs>
+  <text x="520" y="70" text-anchor="middle" font-family="Segoe UI, DejaVu Sans, Arial, sans-serif" font-size="14" fill="#475569">Figura própria do projeto · RM-04 · 2026-12-12 · base: F1–F5 da matéria 02</text>
+  <g font-family="Segoe UI, DejaVu Sans, Arial, sans-serif">
+    <rect x="40" y="100" width="310" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="128" r="17" fill="#0d4f45"/><text x="68" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">1</text>
+    <text x="94" y="130" font-size="16" font-weight="700" fill="#16211f">Agente infeccioso</text>
+    <text x="54" y="158" font-size="14" fill="#334155">Bactéria, vírus, fungo ou parasita</text>
+    <text x="54" y="177" font-size="14" fill="#334155">capaz de causar doença.</text>
+    <text x="54" y="200" font-size="14" fill="#334155">Medida: precauções e limpeza reduzem</text>
+    <text x="54" y="219" font-size="14" fill="#334155">a carga.</text>
+    <path d="M352 195 L368 195" stroke="#0d4f45" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="370" y="100" width="310" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="398" cy="128" r="17" fill="#0d4f45"/><text x="398" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">2</text>
+    <text x="424" y="130" font-size="16" font-weight="700" fill="#16211f">Reservatório</text>
+    <text x="384" y="158" font-size="14" fill="#334155">Onde o agente vive e se multiplica:</text>
+    <text x="384" y="177" font-size="14" fill="#334155">pessoa, animal, água, superfície.</text>
+    <text x="384" y="200" font-size="14" fill="#334155">Medida: limpeza, desinfecção,</text>
+    <text x="384" y="219" font-size="14" fill="#334155">saneamento.</text>
+    <path d="M682 195 L698 195" stroke="#0d4f45" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="700" y="100" width="310" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="728" cy="128" r="17" fill="#0d4f45"/><text x="728" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">3</text>
+    <text x="754" y="130" font-size="16" font-weight="700" fill="#16211f">Porta de saída</text>
+    <text x="714" y="158" font-size="14" fill="#334155">Por onde deixa o reservatório: tosse,</text>
+    <text x="714" y="177" font-size="14" fill="#334155">secreções, sangue, fezes, feridas.</text>
+    <text x="714" y="200" font-size="14" fill="#334155">Medida: etiqueta respiratória,</text>
+    <text x="714" y="219" font-size="14" fill="#334155">curativo, descarte correto.</text>
+    <rect x="40" y="310" width="310" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="68" cy="338" r="17" fill="#0d4f45"/><text x="68" y="344" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">4</text>
+    <text x="94" y="340" font-size="16" font-weight="700" fill="#16211f">Modo de transmissão</text>
+    <text x="54" y="368" font-size="14" fill="#334155">Contato (inclusive as mãos),</text>
+    <text x="54" y="387" font-size="14" fill="#334155">gotículas, aerossóis, alimento ou</text>
+    <text x="54" y="406" font-size="14" fill="#334155">água, vetor.</text>
+    <text x="54" y="429" font-size="14" fill="#334155">Medida: higiene das mãos e precaução</text>
+    <text x="54" y="448" font-size="14" fill="#334155">adequada.</text>
+    <path d="M352 405 L368 405" stroke="#0d4f45" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="370" y="310" width="310" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="398" cy="338" r="17" fill="#0d4f45"/><text x="398" y="344" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">5</text>
+    <text x="424" y="340" font-size="16" font-weight="700" fill="#16211f">Porta de entrada</text>
+    <text x="384" y="368" font-size="14" fill="#334155">Pele com lesão, mucosas, vias</text>
+    <text x="384" y="387" font-size="14" fill="#334155">respiratórias, trato digestivo,</text>
+    <text x="384" y="406" font-size="14" fill="#334155">cateteres.</text>
+    <text x="384" y="429" font-size="14" fill="#334155">Medida: técnica asséptica e cuidado</text>
+    <text x="384" y="448" font-size="14" fill="#334155">com dispositivos.</text>
+    <path d="M682 405 L698 405" stroke="#0d4f45" stroke-width="3" marker-end="url(#a)"/>
+    <rect x="700" y="310" width="310" height="190" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+    <circle cx="728" cy="338" r="17" fill="#0d4f45"/><text x="728" y="344" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">6</text>
+    <text x="754" y="340" font-size="16" font-weight="700" fill="#16211f">Hospedeiro suscetível</text>
+    <text x="714" y="368" font-size="14" fill="#334155">Quem pode adoecer: recém-nascido,</text>
+    <text x="714" y="387" font-size="14" fill="#334155">idoso, imunossuprimido, não vacinado.</text>
+    <text x="714" y="410" font-size="14" fill="#334155">Medida: vacinação e proteção de quem</text>
+    <text x="714" y="429" font-size="14" fill="#334155">tem maior risco.</text>
+    <rect x="40" y="528" width="960" height="70" rx="12" fill="#ecfdf5" stroke="#0d4f45"/>
+    <text x="56" y="554" font-size="16" font-weight="700" fill="#0d4f45">Interromper qualquer elo basta para quebrar a cadeia</text>
+    <text x="56" y="578" font-size="14" fill="#1f2937">• Higiene das mãos e precauções agem no elo 4, que é onde o técnico mais atua; a vacinação age no elo 6.</text>
+    <text x="30" y="626" font-size="13" font-weight="600" fill="#b45309">Figura didática: ilustra o raciocínio. A norma aplicável é a vigente (ANVISA/MS) e o protocolo da instituição; o</text>
+    <text x="30" y="644" font-size="13" font-weight="600" fill="#b45309">enfermeiro decide o isolamento.</text>
+  </g>
+</svg>
