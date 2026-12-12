@@ -41,7 +41,7 @@ Ordem: mesclar #18 → trocar base do #19 → mesclar #19.
 3. **Fontes da 09 a abrir:** a RDC que restabeleceu a Portaria 272/1998; a diretriz BRASPEN de enfermagem (só resumo lido); o conteúdo do Guia Alimentar; IDDSI; Lei 8.234/1991; Portaria MS 343/2005; IMC de adultos e idosos (o PDF do SISVAN de 2011 só trata de crianças; a página oficial indica atualização em 2023).
 4. **Seguir a pesquisa:** matéria **10 (Clínica Médica)**, que depende de 07, 08 e 09, ou concluir o Módulo I. Abrir o banco de imagens **junto** com a pesquisa (regra do catálogo).
 5. **Itens:** só redigir os 1.350 itens previstos do Módulo I **depois** dos pareceres.
-6. **Banco real:** criar o serviço PostgreSQL no Coolify só com aprovação do mantenedor e as decisões **D1 (retenção de backup), D3 (bucket), D4 (DPO e base legal para menores), D5 (onde mora o código), D6 (pseudonimização), D7 (prazo da `auditoria`), D8**. Ver [`../docs/planejamento/DICIONARIO_DE_DADOS.md`](../docs/planejamento/DICIONARIO_DE_DADOS.md) §10 e a pesquisa de persistência.
+6. **Banco real:** criar o serviço PostgreSQL no Coolify só com aprovação do mantenedor e as decisões **D1 (retenção de backup), D3 (bucket), D4 (DPO e base legal para menores), D5 (onde mora o código), D6 (pseudonimização), D7 (prazo da `auditoria`), D8 (prazo dos `eventos_aprendizagem`)**. Ver a tabela de decisões em [`../docs/planejamento/DICIONARIO_DE_DADOS.md`](../docs/planejamento/DICIONARIO_DE_DADOS.md) e a pesquisa de persistência.
 7. **Decisão pendente:** o que fazer com a branch `mock/landing-enfermagem` (recomendação: apontar o app do Coolify para `master`).
 8. **BMAD no checkout principal:** `git pull`, `sh ~/.local/bin/waves-wire-project.sh .`, abrir `claude` uma vez na raiz.
 
