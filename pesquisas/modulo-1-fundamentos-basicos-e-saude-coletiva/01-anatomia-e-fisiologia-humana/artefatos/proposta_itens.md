@@ -1,6 +1,6 @@
 # Proposta de Itens — 01 Anatomia e Fisiologia Humana
 
-**Total:** 300 itens únicos · **Status:** especificação aprovada para produção
+**Total:** 300 itens únicos · **Status:** especificação 🟪 (revisão humana pendente)
 **Regra:** nenhum item de anatomia pode exigir diagnóstico ou prescrição.
 
 ---

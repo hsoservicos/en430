@@ -104,8 +104,9 @@ não anatomia descritiva exaustiva de nível superior.
 3. Fixar **uma fonte por parâmetro** para as faixas de referência de sinais vitais.
 4. Confirmar a escala de consciência adotada pela instituição (Glasgow ou outra).
 5. Definir se o produto será comercial (afeta o uso da fonte F7, CC BY-NC-SA).
-6. Confirmar link vigente do Parecer Normativo COFEN nº 001/2019 (F3) e da Resolução CNE/CP
-   nº 2/2024 (F17).
+6. ~~Confirmar link vigente do Parecer Normativo COFEN nº 001/2019 (F3) e da Resolução CNE/CP
+   nº 2/2024 (F17).~~ Feito em 2026-12-12 (ver `fontes/README.md` §6); resta abrir os textos e ler
+   as fontes novas F19 e F20.
 7. Testar acessibilidade dos materiais M1 e M2 com leitor de tela.
 
 ## 8. Pacote de validação

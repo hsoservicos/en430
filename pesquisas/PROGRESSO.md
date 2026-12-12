@@ -18,15 +18,15 @@
 | Campos de estágio mapeados | 4 |
 | Fichas de pesquisa criadas | 21 |
 | Pesquisas concluídas (✅) | 0 |
-| Pesquisas em revisão (🟪) | 6 |
+| Pesquisas em revisão (🟪) | 8 |
 | Pesquisas em andamento (🟦) | 0 |
 | Pesquisas aguardando confirmação (🟨) | 0 |
 | **Avanço concluído** | **0 / 17 (0%)** |
-| **Avanço com artefatos produzidos** | **6 / 17 (35,3%)** |
+| **Avanço com artefatos produzidos** | **8 / 17 (47,0%)** |
 | Bancos de imagens criados (RM-04) | 6 (37 imagens) |
 
-**Próxima matéria sugerida:** `09 — Nutrição e Dietética` (Módulo II, prioridade Média) — 01, 03,
-04, 05, 07 e 08 estão em revisão. Nenhuma pesquisa é iniciada sem confirmação explícita.
+**Próxima matéria sugerida:** `09 — Nutrição e Dietética` (Módulo II, prioridade Média) — 01 a 08
+estão em revisão. Nenhuma pesquisa é iniciada sem confirmação explícita.
 
 **Bloqueio:** a 08 depende de fontes institucionais (medicamentos de alta vigilância, protocolo de
 diluição, manual da bomba). Em 2026-12-11, U4 e U8 foram desbloqueadas; seguem bloqueadas U6, U7 e U10.
@@ -51,11 +51,11 @@ diluição, manual da bomba). Em 2026-12-11, U4 e U8 foram desbloqueadas; seguem
 | # | Matéria | Prior. | Status | Confirmada em | Atualizado em | Artefatos | Pendência |
 |:-:|---------|:------:|:------:|:-------------:|:-------------:|:---------:|-----------|
 | 01 | [Anatomia e Fisiologia Humana](modulo-1-fundamentos-basicos-e-saude-coletiva/01-anatomia-e-fisiologia-humana/) | Alta | 🟪 | 2026-11-21 | 2026-11-21 | 7 | Validação por enfermeiro e educador |
-| 02 | [Microbiologia e Parasitologia](modulo-1-fundamentos-basicos-e-saude-coletiva/02-microbiologia-e-parasitologia/) | Média | ⬜ | — | — | 0 | — |
+| 02 | [Microbiologia e Parasitologia](modulo-1-fundamentos-basicos-e-saude-coletiva/02-microbiologia-e-parasitologia/) | Média | 🟪 | 2026-12-12 | 2026-12-12 | 13 | Validação por enfermeiro e educador (pacote não criado); abrir os textos das fontes F1 a F7; banco de imagens (RM-04) |
 | 03 | [Biossegurança e Controle de Infecção (CCIH)](modulo-1-fundamentos-basicos-e-saude-coletiva/03-biosseguranca-e-controle-de-infeccao-ccih/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 6 | Validação por enfermeiro e educador (pacote não enviado); texto consolidado da NR-1 |
 | 04 | [Políticas Públicas de Saúde e SUS](modulo-1-fundamentos-basicos-e-saude-coletiva/04-politicas-publicas-de-saude-e-sus/) | Alta | 🟪 | 2026-11-23 | 2026-11-23 | 6 | Validação por enfermeiro e educador |
 | 05 | [Ética, Bioética e Legislação em Enfermagem](modulo-1-fundamentos-basicos-e-saude-coletiva/05-etica-bioetica-e-legislacao-em-enfermagem/) | Alta | 🟪 | 2026-11-23 | 2026-12-11 | 6 | Validação por enfermeiro e educador (pacote criado, não enviado) |
-| 06 | [Psicologia Aplicada à Saúde e Humanização](modulo-1-fundamentos-basicos-e-saude-coletiva/06-psicologia-aplicada-a-saude-e-humanizacao/) | Média | ⬜ | — | — | 0 | — |
+| 06 | [Psicologia Aplicada à Saúde e Humanização](modulo-1-fundamentos-basicos-e-saude-coletiva/06-psicologia-aplicada-a-saude-e-humanizacao/) | Média | 🟪 | 2026-12-12 | 2026-12-12 | 9 | Validação por enfermeiro, educador e psicólogo(a) (pacote não criado); texto vigente da PNH; conduta de risco; banco de imagens (RM-04) |
 
 ---
 
@@ -152,3 +152,6 @@ artefatos — é medido à parte (nº de imagens, licenças e unidades cobertas)
 | 2026-12-11 | 03, 05, 07, 08 | Fontes | 13 fontes ⚪ do MVP reabertas nos sítios oficiais: 10 passam a 🟢 ou 🔵 (03 F10, F20; 05 F11, F22; 07 F6, F19; 08 F5, F7, F12, F13) e 3 ficam parciais (03 F11, 07 F7, 07 F17). Nova fonte 07 F20 (Res. COFEN 787/2025) |
 | 2026-12-11 | 08 | Fontes | F5 fixada nos nove certos da ANVISA; U4 e U8 desbloqueadas; U6, U7 e U10 seguem bloqueadas por Q1 |
 | 2026-12-11 | 05, 07, 08 | Pacote de validação | `validacao/README.md` criado nas três matérias (8, 8 e 9 arquivos; 917, 891 e 879 linhas); envio pendente de designação; prazo de 15 dias corridos a partir do envio; status segue 🟪 |
+| 2026-12-12 | 01 | Fontes | Fontes normativas reconferidas (F1, F2, F3, F5, F17, F18): nenhuma revogada; F17 confirmada como incorporação de áreas ao CNCT; F3 é recomendação (400 h de estágio), não norma do MEC; F5 em atualização (consulta pública do MEC, 2026). Fontes novas F19 (Res. CNS 812/2026) e F20 ⚪. Status da proposta de itens corrigido para 🟪. Matéria segue 🟪 |
+| 2026-12-12 | 02 | Pesquisa | Matéria 02 pesquisada: 13 fontes, ficha, mapa (9 unidades, 45 h), matriz, proposta de 200 itens (Aplicar + Analisar 37%) e de materiais; status ⬜ → 🟪. Lista de notificação compulsória alterada três vezes em 2026 (risco de desatualização). Pendentes: validação humana, pacote, banco de imagens |
+| 2026-12-12 | 06 | Pesquisa | Matéria 06 pesquisada: 9 fontes, ficha, mapa (9 unidades, 50 h), matriz, proposta de 200 itens (Aplicar + Analisar 39%) e de materiais; status ⬜ → 🟪. Texto vigente da PNH não confirmado; RAPS em revisão; matéria sensível, exige psicólogo(a) na validação. **Módulo I: 6 de 6 matérias com artefatos (🟪), 0 de 6 concluídas (✅)** |

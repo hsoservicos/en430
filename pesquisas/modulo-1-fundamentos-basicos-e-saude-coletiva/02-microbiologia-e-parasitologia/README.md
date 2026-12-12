@@ -8,7 +8,7 @@
 | Prioridade | Média |
 | Cobertura atual no projeto | 🔴 inexistente |
 | Pré-requisitos | 01 (Anatomia), 03 (Biossegurança, em paralelo) |
-| Status | ⬜ Não iniciado |
+| Status | 🟪 Em revisão (artefatos produzidos; validação humana pendente) |
 
 ## 1. Escopo na ementa
 
@@ -53,26 +53,27 @@ segundo plano.
 
 ## 5. Entregáveis
 
-- [ ] `fontes/README.md` — fontes datadas e licenciadas.
-- [ ] `artefatos/ficha_materia.md`
-- [ ] `artefatos/mapa_unidades.md`
-- [ ] `artefatos/matriz_competencias.md`
-- [ ] `artefatos/proposta_itens.md` — 200 itens por unidade, tipo, Bloom e dificuldade.
-- [ ] `artefatos/proposta_materiais.md`
+- [x] `fontes/README.md` — fontes datadas e licenciadas.
+- [x] `artefatos/ficha_materia.md`
+- [x] `artefatos/mapa_unidades.md`
+- [x] `artefatos/matriz_competencias.md`
+- [x] `artefatos/proposta_itens.md` — 200 itens por unidade, tipo, Bloom e dificuldade.
+- [x] `artefatos/proposta_materiais.md`
 
 ## 6. Critérios de conclusão
 
-- [ ] 9 unidades mapeadas e ampliadas.
-- [ ] Fontes primárias identificadas e datadas.
-- [ ] Objetivos observáveis por unidade.
-- [ ] Competências e pré-requisitos declarados.
-- [ ] 200 itens-alvo especificados.
-- [ ] Materiais e recursos indicados.
-- [ ] Riscos de desatualização anotados.
-- [ ] Registro e `PROGRESSO.md` atualizados.
+- [x] 9 unidades mapeadas e ampliadas.
+- [x] Fontes primárias identificadas e datadas.
+- [x] Objetivos observáveis por unidade.
+- [x] Competências e pré-requisitos declarados.
+- [x] 200 itens-alvo especificados.
+- [x] Materiais e recursos indicados.
+- [x] Riscos de desatualização anotados.
+- [x] Registro e `PROGRESSO.md` atualizados.
 
 ## 7. Registro de execução
 
 | Data | Etapa | Resultado |
 |------|-------|-----------|
 | 2026-11-21 | Ficha criada | Escopo proposto; aguardando confirmação para iniciar a pesquisa |
+| 2026-12-12 | Pesquisa e artefatos | Fontes (8 normativas e 5 de referência; nenhuma com selo 🟢, textos não reabertos), ficha, mapa de 9 unidades, matriz, proposta de 200 itens e de materiais. **Alerta:** a lista de notificação compulsória teve três alterações em 2026. Status 🟪; validação humana, banco de imagens (RM-04) e pacote de validação pendentes |
