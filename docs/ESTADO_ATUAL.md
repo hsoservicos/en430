@@ -414,6 +414,13 @@ Esta seção **supera** o "Commit publicado `7a873c2`" da §9, que fica como his
 > elaboração do projeto enfermagem. As pendências do EN_430 abaixo (HTTPS, `SECRET_KEY`, senha mínima,
 > P3) são **manutenção**, não metas de produto.
 
+**Posição em 2026-12-12.** A `master` está em `13516b7` (PRs #10, #11 e #12 integrados). O commit
+**publicado em produção segue `53e5944`**: os três PRs só trouxeram documentos e nenhum deploy foi
+necessário. Entraram a sincronização com a linha do mock, o
+[ADR-002](planejamento/ADR-002_ESTACIONAR_EN430_E_FOCO_NO_ENFERMAGEM.md), a
+[auditoria do Módulo I](auditorias/AUDITORIA_MODULO_I_2026-12-12.md) e a
+[pesquisa de persistência de dados](planejamento/PESQUISA_PERSISTENCIA_DE_DADOS.md).
+
 **Linhas de trabalho.** `master` e `mock/landing-enfermagem` tinham se afastado em `353b7fe` (13
 commits em cada uma; achado G4 da auditoria). O merge da frente de pesquisa, governança e mockups
 na `master` fecha essa divergência; a branch do mock, porém, **não contém** os commits da `master`
@@ -436,3 +443,7 @@ S1, S2, P1, P2, G1, G3, R1 e R2 corrigidos; V1 parcial.
 | Validar o webhook do mock com o próximo push real | desenvolvimento |
 | Decidir entre merge de volta `master` → mock ou repontar o app do mock para a `master` | mantenedor |
 | Demais achados abertos: P3, G2, G4 (parcial), G5–G8 | desenvolvimento |
+| Módulo I: reconferir as 18 fontes da matéria 01 (RM-02) e corrigir o status da proposta de itens; pesquisar 02 e 06 | desenvolvimento |
+| Persistência: decidir D1 a D5 (retenção de backup, ferramenta de migrations, bucket, DPO, onde mora o código) e fechar o dicionário de dados | mantenedor e desenvolvimento |
+| Próxima matéria do projeto: 09 Nutrição (libera a 10, do R1) ou concluir o Módulo I | mantenedor |
+| BMAD no checkout principal: `git pull`, `sh ~/.local/bin/waves-wire-project.sh .` e abrir o `claude` na raiz | mantenedor |
