@@ -15,6 +15,10 @@ Especificação: [`DICIONARIO_DE_DADOS.md`](../docs/planejamento/DICIONARIO_DE_D
 | `migrations/NNNN_nome.up.sql` e `.down.sql` | 6 migrations em SQL puro, cada uma com a reversão |
 | `migrar.php` | Executor de migrations (51 linhas, só PDO): `up`, `down [n]`, `status`, `check` |
 | `testes/esquema.sql` | 24 verificações do esquema, rodadas numa transação desfeita no fim |
+| `seeds/gerar_curriculo_modulo1.php` | Gera o seed a partir da pesquisa do Módulo I (`--check` falha se estiver defasado) |
+| `seeds/0001_curriculo_modulo1.sql` | **GERADO, não edite:** 1 curso, 6 componentes, 60 unidades, 60 objetivos (300 h) |
+| `testes/seed.sql` | 7 verificações do seed (rodado duas vezes: idempotência) |
+| `ci/rodar.sh`, `ci/Dockerfile` | Validação completa, a mesma do GitHub Actions (`.github/workflows/banco.yml`) |
 
 | Migration | Cria |
 |-----------|------|
@@ -52,6 +56,30 @@ php banco/migrar.php banco/migrations up       # aplica as pendentes, cada uma n
 php banco/migrar.php banco/migrations down 1   # desfaz a última
 php banco/migrar.php banco/migrations check    # saída 1 se houver pendente (para o pipeline)
 ```
+
+## Validação completa (local ou CI)
+
+```sh
+PGPASSWORD=... PGHOST=127.0.0.1 PGPORT=5432 sh banco/ci/rodar.sh
+```
+
+Precisa de Docker e de um PostgreSQL 18 acessível (o script cria e apaga o banco `enfermagem_ci`; **use só
+um servidor descartável**). Passos: seed em dia com a pesquisa → `check` com pendentes → subir → 24 testes →
+seed duas vezes + 7 testes → descer (0 tabelas, 0 funções) → subir de novo → 24 testes. Qualquer falha aborta
+com saída ≠ 0. Verificado em PostgreSQL 18.7 e PHP 8.6.0.
+
+## O seed do currículo
+
+Vem **somente** da pesquisa (`README` do módulo para carga horária e prioridade; `mapa_unidades.md` de cada
+matéria para unidades e objetivos). Travas do gerador, todas testadas:
+
+- as horas das unidades precisam somar a carga horária da matéria (senão, erro);
+- verbo de objetivo sem nível de Bloom conhecido **falha** em vez de receber um nível por omissão;
+- seed defasado em relação à pesquisa faz `--check` sair com 1 (o CI barra).
+
+**O que o seed NÃO é:** não é conteúdo validado (as 6 matérias seguem 🟪, RM-01); não cria PPC (`ppc_versions`
+vazio, Q1 indefinida), nem conteúdos, questões ou fontes; o eixo do curso é `a confirmar (CNCT)`; o nível de
+Bloom é heurística pelo verbo e precisa de revisão do educador. Serve para desenvolver e testar, não para produção.
 
 ## Imagem PHP com `pdo_pgsql`
 

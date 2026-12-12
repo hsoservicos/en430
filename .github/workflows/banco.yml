@@ -1,0 +1,51 @@
+name: Banco de dados
+
+# Valida o esquema do projeto enfermagem (banco/) em PostgreSQL 18: sobe as migrations, roda os testes,
+# carrega o seed do currículo duas vezes, desce tudo, confere o banco vazio e sobe de novo.
+# Roda só quando o esquema, o seed ou a pesquisa que o alimenta mudam. NÃO toca o EN_430 nem a imagem de
+# produção (o `Dockerfile` da raiz não copia banco/).
+on:
+  push:
+    branches: [master]
+    paths: &caminhos
+      - 'banco/**'
+      - '.github/workflows/banco.yml'
+      - 'pesquisas/modulo-1-fundamentos-basicos-e-saude-coletiva/README.md'
+      - 'pesquisas/modulo-1-fundamentos-basicos-e-saude-coletiva/*/artefatos/mapa_unidades.md'
+  pull_request:
+    # sem filtro de base: PRs empilhados (base em outra branch) também são validados
+    paths: *caminhos
+
+permissions:
+  contents: read
+
+concurrency:
+  group: banco-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  esquema:
+    name: Esquema PostgreSQL 18
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:18
+        env:
+          # Banco descartável do runner: existe só durante o job e não é acessível de fora.
+          POSTGRES_PASSWORD: ci-descartavel
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Validar o esquema, o seed e o ciclo subir-descer-subir
+        env:
+          PGPASSWORD: ci-descartavel
+        run: sh banco/ci/rodar.sh
