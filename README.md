@@ -45,6 +45,10 @@ en430/
 │   ├── referencias/              #   Ementa e anotações da disciplina
 │   └── arquivo/                  #   Artefatos históricos (Python/Flask, imagem)
 │
+├── pesquisas/                    # 🔬 Pesquisa por matéria (17): fichas, fontes, imagens, validação
+├── mockups/                      # 🎨 Mock do novo projeto (apresentação, design system, privacidade)
+├── _bmad/ · .claude/ · .agents/  # 🤖 BMAD + Waves (agentes); guia em docs/ferramentas/
+│
 ├── materiais/                    # 🎓 Material didático
 │   ├── html/                     #   12 artefatos interativos
 │   └── pdf/                      #   16 PDFs para impressão/download

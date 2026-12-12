@@ -25,7 +25,7 @@ Substitui métricas e procedimentos de documentos históricos (auditorias e guia
 | **Health check** | `GET /` → 200 |
 | **Status** | `running:healthy` |
 | **Deploy** | **manual** (auto-deploy desligado desde 2026-11-23; app estacionado): `coolify deploy uuid 2iweyqxekxmminhiwgyv5bvk` |
-| **Commit publicado** | `7a873c2` (deploy de 2026-12-11, ver §9) |
+| **Commit publicado** | `53e5944` (deploy de 2026-12-11, ver §10) |
 
 **Rotas principais:**
 
@@ -54,6 +54,8 @@ desenvolvimento de novos projetos.
 - O projeto e a aplicação `aprendizado-em-ia` foram **removidos da instância Coolify**.
 - Não participa do build nem do runtime do sistema de avaliação.
 - Está ignorado pelo Git do `en430` (`.gitignore`).
+- Foi a **referência** da instalação do BMAD e do Waves no `en430` (mesmas versões e mesmo script de
+  ligação; ver §11).
 
 ---
 
@@ -70,12 +72,20 @@ en430/
 ├── docs/
 │   ├── ESTADO_ATUAL.md         # Este documento
 │   ├── README.md               # Índice da documentação e padrões
+│   ├── GOVERNANCA_PROGRESSO.md # RM-01 (RM-02, RM-03 e RM-04 em arquivos próprios)
 │   ├── ementa.md               # Matriz curricular do curso técnico
-│   ├── planejamento/           # Plano de expansão e PRD do programa de apoio
+│   ├── planejamento/           # PRD, plano de expansão, roadmap e infraestrutura do novo projeto
 │   ├── deploy/                 # COOLIFY.md (oficial) + guias legados Apache/XAMPP
-│   ├── auditorias/             # Auditoria e relatório de evolução (históricos)
+│   ├── auditorias/             # Auditorias (incl. a geral de 2026-12-11) e evidências RM-03
+│   ├── ferramentas/            # BMAD_E_WAVES.md
+│   ├── juridico/               # Termos, Política de Privacidade e aviso de dados
 │   ├── referencias/            # Ementa e anotações da disciplina
 │   └── arquivo/                # Artefatos históricos
+│
+├── pesquisas/                  # Pesquisa por matéria (17): ficha, artefatos, fontes, imagens, validação
+├── mockups/                    # Mock do novo projeto: apresentação, design system e privacidade
+├── _bmad/ · _bmad-output/      # BMAD 6.12.4 (+ Waves) e saída dos agentes
+├── .claude/ · .agents/ · .opencode/   # 61 skills, agente e hooks do Waves
 │
 ├── materiais/
 │   ├── html/                   # 12 materiais interativos
@@ -84,6 +94,9 @@ en430/
 ├── scripts/                    # Instaladores + verificar_links.py
 ├── sistema_avaliacao/          # Aplicação PHP + documentação técnica
 └── aprendizado_em_ia/          # Repo independente (base de apoio, ignorado)
+
+# Linhas de trabalho: `master` (aplicação, produção, ferramentas) e `mock/landing-enfermagem`
+# (pesquisa, governança, mockups; publica /mockups). Sincronizadas em 2026-12-11 (§12).
 ```
 
 ---
@@ -352,3 +365,69 @@ o código antigo" registradas nas linhas de 2026-12-11 da §8.4, que ficam como 
 
 **Pendências que seguem abertas:** *Always Use HTTPS* na Cloudflare para `en430` (HTTP ainda
 responde 200 sem redirect) e remoção da `SECRET_KEY` sem uso no Coolify.
+
+---
+
+## 10. Deploy de 2026-12-11 — banco canônico de 495 questões e sorteio sem repetição
+
+Publicação manual dos PRs [#7](https://github.com/hsoservicos/en430/pull/7) (P1) e
+[#8](https://github.com/hsoservicos/en430/pull/8) (P2 e complemento do P1) e do
+[#9](https://github.com/hsoservicos/en430/pull/9) (BMAD e Waves, sem efeito no runtime).
+Esta seção **supera** o "Commit publicado `7a873c2`" da §9, que fica como histórico.
+
+| Item | Valor |
+|------|-------|
+| Commit publicado | `53e5944` — merge do PR #9 sobre `e6d2856` (PR #8) |
+| Deploy Coolify | `3ewtonqw4qtgtvt2vwdtfzzy` → `finished`; app `running:healthy` |
+| Diagnóstico do P2 | os 2.803 registros são os 495 enunciados copiados de 5 a 7 vezes com prefixos (`recriar_questoes.php`); **495 é o banco canônico** |
+| Banco de produção | **não alterado** (segue com 2.803 registros); o sorteio trata a cópia com prefixo como o mesmo enunciado |
+| Script legado | `recriar_questoes.php` só executa com `--confirmar-legado` |
+
+| Verificação | Resultado |
+|---|---|
+| `GET /`, `/login`, `/cadastro`, `/admin-login`, `/politica-de-privacidade` | 200 |
+| `GET /scripts/migrate.php` | 403 |
+| Home | "495 questões" |
+| PHPUnit na imagem publicada (`2iweyqxekxmminhiwgyv5bvk:53e5944…`) | 195 testes, 951 asserções, 0 falhas |
+| Sorteio com banco de 2.803 registros simulado | 0 de 200 provas com questão repetida (antes: 50 de 200) |
+| CI `Segurança da imagem` na `master` | sucesso em `53e5944` |
+
+---
+
+## 11. Ferramentas de desenvolvimento e mock (2026-12-11)
+
+| Item | Valor |
+|------|-------|
+| **BMAD Method** | 6.12.4 (`core` + `bmm`), em Português (Brasil); 50 skills; guia em [`ferramentas/BMAD_E_WAVES.md`](ferramentas/BMAD_E_WAVES.md) |
+| **Riaworks Waves** | CLI 3.6.12.4; 11 skills, `waves-agent` e 5 hooks `waves relay` em `.claude/settings.json`. `waves validate` ok, exceto o `sprint-status.yaml` (nasce no sprint planning) |
+| Pendência de ativação | no checkout principal: `sh ~/.local/bin/waves-wire-project.sh .` (a política local fica fora do git) e abrir o `claude` uma vez na raiz |
+| **Mock publicado** | <https://enfermagem.appservice.tec.br/>; app `ey4wpwwencsnvj9xluoxnyjj`, branch `mock/landing-enfermagem`, base `/mockups`; deploy `hy90e7jcgeaubrrjgy1lpxk1` no commit `6b48763` (correção de rolagem do PR #5; teste M1 24/24 no site publicado) |
+| **Webhook do GitHub** | id `723834612` (evento `push`) → `https://cpainel.appservice.tec.br/webhooks/source/github/events/manual`; segredo trocado e gravado no Coolify. Auto-deploy ligado no mock e desligado no EN_430. **Ainda não validado com push real**: conferir no próximo merge na branch do mock |
+| Segredos de webhook do app do mock | os quatro (GitHub, GitLab, Bitbucket, Gitea) foram trocados em 2026-12-11 |
+
+---
+
+## 12. Sincronização de 2026-12-11 e pendências
+
+**Linhas de trabalho.** `master` e `mock/landing-enfermagem` tinham se afastado em `353b7fe` (13
+commits em cada uma; achado G4 da auditoria). O merge da frente de pesquisa, governança e mockups
+na `master` fecha essa divergência; a branch do mock, porém, **não contém** os commits da `master`
+(aplicação, banco, BMAD e Waves) até receber um merge de volta ou ser repontada para a `master`.
+
+**PRs desta rodada (todos integrados):** #1 imagem Docker · #2 segredos · #3 `ESTADO_ATUAL` · #4
+fontes do MVP e pacotes de validação · #5 rolagem do mock · #6 relatório da auditoria · #7 P1 · #8
+P2 · #9 BMAD e Waves.
+
+**Achados da auditoria** (detalhe na seção 6.1 de `auditorias/AUDITORIA_GERAL_ANDAMENTO_2026-12-11.md`):
+S1, S2, P1, P2, G1, G3, R1 e R2 corrigidos; V1 parcial.
+
+| Pendência | Responsável |
+|-----------|-------------|
+| Designar enfermeiro e educador e **enviar os 4 pacotes do MVP** (03, 05, 07, 08); nenhuma matéria vai a ✅ sem o parecer | mantenedor |
+| Definir **Q1** (instituição): libera U6, U7 e U10 da 08 e as fontes F8 e F18 | mantenedor |
+| *Always Use HTTPS* na Cloudflare para `en430` (S3) | mantenedor |
+| Remover a `SECRET_KEY` sem uso do Coolify | mantenedor |
+| Senha mínima de estudante (4 caracteres) | desenvolvimento |
+| Validar o webhook do mock com o próximo push real | desenvolvimento |
+| Decidir entre merge de volta `master` → mock ou repontar o app do mock para a `master` | mantenedor |
+| Demais achados abertos: P3, G2, G4 (parcial), G5–G8 | desenvolvimento |

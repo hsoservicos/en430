@@ -6,6 +6,18 @@
 .freebuff
 aprendizado_em_ia
 
+# Pesquisa, mockups e ferramentas de agentes: fora do runtime (a imagem só copia
+# sistema_avaliacao/, materiais/ e docs/juridico/)
+pesquisas
+mockups
+_bmad
+_bmad-output
+.claude
+.agents
+.opencode
+.waves
+_waves
+
 # Documentação e arquivos fora do runtime
 # (exceção abaixo: a política é copiada para a imagem pelo Dockerfile)
 docs/**
