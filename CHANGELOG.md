@@ -14,6 +14,10 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Adicionado
 
+- **ADR-002 — EN_430 estacionado e foco no projeto enfermagem (2026-12-11):** o EN_430 permanece no
+  ar, sem evolução funcional, e recebe só manutenção (vulnerabilidades, segurança, disponibilidade,
+  privacidade e erro crítico); a elaboração (pesquisa, validação, design e aplicações Web com BMAD e
+  Waves) passa ao projeto enfermagem (`docs/planejamento/ADR-002_ESTACIONAR_EN430_E_FOCO_NO_ENFERMAGEM.md`).
 - **Sincronização das linhas `master` e `mock/landing-enfermagem` (2026-12-11):** a `master` recebe a
   pesquisa (17 matérias), a governança (RM-02 a RM-04), os mockups e as auditorias, que viviam só na
   branch do mock (achado G4). `ESTADO_ATUAL.md` ganha as seções 10 a 12 (deploy `53e5944`, BMAD e

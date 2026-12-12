@@ -18,7 +18,7 @@ real da instância Coolify (`servitec-local`, v4.3.14) capturada em novembro de 
 | **Domínio** | `https://en430.appservice.tec.br` (HTTPS forçado) |
 | **Materiais** | `https://en430.appservice.tec.br/materiais/html/index_estudos.html` |
 | **Health check** | `GET /` · HTTP 200 · intervalo 5s |
-| **Auto-deploy** | **Desabilitado desde 2026-11-23** — EN_430 estacionado; publicação só por deploy manual |
+| **Auto-deploy** | **Desabilitado desde 2026-11-23** — EN_430 estacionado (apenas manutenção, [ADR-002](../planejamento/ADR-002_ESTACIONAR_EN430_E_FOCO_NO_ENFERMAGEM.md)); publicação só por deploy manual |
 | **Status** | `running:healthy` |
 | **Última publicação** | 2026-11-21 (branch `master`) |
 | **Materiais de estudo** | `/materiais/html/index_estudos.html` (HTML) e `/materiais/pdf/` |

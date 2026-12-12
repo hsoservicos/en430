@@ -1,5 +1,9 @@
 # 🎓 EN_430 — Introdução à Enfermagem
 
+> 🅿️ **Projeto estacionado (2026-12-11):** o EN_430 segue no ar e recebe **apenas manutenção**
+> (segurança, disponibilidade, privacidade). O esforço de elaboração está no **projeto enfermagem**.
+> Ver [ADR-002](docs/planejamento/ADR-002_ESTACIONAR_EN430_E_FOCO_NO_ENFERMAGEM.md) e [ESTADO_ATUAL](docs/ESTADO_ATUAL.md).
+
 <div align="center">
 
 ![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=flat&logo=php&logoColor=white)

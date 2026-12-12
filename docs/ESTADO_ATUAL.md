@@ -3,6 +3,7 @@
 **Atualizado em:** 2026-12-11
 **Versão:** 2.2.0
 **Branch de produção:** `master`
+**Situação do EN_430:** 🅿️ **estacionado — apenas manutenção** (decisão de 2026-12-11, [ADR-002](planejamento/ADR-002_ESTACIONAR_EN430_E_FOCO_NO_ENFERMAGEM.md)); o esforço de elaboração está no **projeto enfermagem**.
 
 Este documento é a fonte de verdade sobre a condição atual do repositório.
 Substitui métricas e procedimentos de documentos históricos (auditorias e guias antigos).
@@ -23,7 +24,7 @@ Substitui métricas e procedimentos de documentos históricos (auditorias e guia
 | **Porta** | 80 (Apache + PHP 8.6) |
 | **Banco** | SQLite em volume persistente `/data/avaliacao.db` |
 | **Health check** | `GET /` → 200 |
-| **Status** | `running:healthy` |
+| **Status** | `running:healthy` · **estacionado**: só manutenção de segurança, disponibilidade, privacidade e erro crítico ([ADR-002](planejamento/ADR-002_ESTACIONAR_EN430_E_FOCO_NO_ENFERMAGEM.md)) |
 | **Deploy** | **manual** (auto-deploy desligado desde 2026-11-23; app estacionado): `coolify deploy uuid 2iweyqxekxmminhiwgyv5bvk` |
 | **Commit publicado** | `53e5944` (deploy de 2026-12-11, ver §10) |
 
@@ -408,6 +409,10 @@ Esta seção **supera** o "Commit publicado `7a873c2`" da §9, que fica como his
 ---
 
 ## 12. Sincronização de 2026-12-11 e pendências
+
+> **Decisão de 2026-12-11 ([ADR-002](planejamento/ADR-002_ESTACIONAR_EN430_E_FOCO_NO_ENFERMAGEM.md)):** o EN_430 fica estacionado e o foco passa à
+> elaboração do projeto enfermagem. As pendências do EN_430 abaixo (HTTPS, `SECRET_KEY`, senha mínima,
+> P3) são **manutenção**, não metas de produto.
 
 **Linhas de trabalho.** `master` e `mock/landing-enfermagem` tinham se afastado em `353b7fe` (13
 commits em cada uma; achado G4 da auditoria). O merge da frente de pesquisa, governança e mockups
