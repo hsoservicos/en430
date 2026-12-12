@@ -199,3 +199,4 @@ passa a ser verificada neste painel.
 | 2026-11-23 | — | Stack | Verificação da stack: PHP 8.6 + Apache + Composer/PHPUnit mantidos; `pdo_pgsql` e `redis` ainda não instalados na imagem |
 | 2026-12-11 | — | Decisão | ADR-002 registrada: EN_430 estacionado (só manutenção, com fronteira escrita) e foco na elaboração do projeto enfermagem; reafirma o ADR-001. Não decide Q1–Q8 nem onde o código do enfermagem viverá |
 | 2026-12-12 | — | Pesquisa | Pesquisa de persistência de dados publicada em `PESQUISA_PERSISTENCIA_DE_DADOS.md` (PostgreSQL 18 suportado até 2030-11-14, backup do Coolify só por dump, 6 lacunas P1–P6); 5 decisões D1–D5 pendentes; nenhum recurso criado |
+| 2026-12-12 | — | Dicionário de dados | `DICIONARIO_DE_DADOS.md` publicado: 31 tabelas do MVP, retenção por tabela e decisões D1 a D10; resolve as lacunas P2 e P3 da pesquisa de persistência. Nenhum banco criado; as decisões D3 a D8 dependem de DPO, jurídico ou direção |

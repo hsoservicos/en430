@@ -85,6 +85,9 @@ Isso toca o modelo de dados (idade, consentimento do responsável) e depende da 
 | P5 | Sem política de **anonimização** definida na prática (o PRD diz "anonimizar/excluir") | PRD §16.4 | Definir o que fica (agregado) e como não reidentificar |
 | P6 | O campo `questoes_ids` em JSON do EN_430 é substituída por `avaliacao_questao`, mas **não há mapeamento** do que reaproveitar do banco canônico de 495 questões | EXPANSAO §5.4 | O conteúdo do EN_430 só entra como fonte de consulta (ADR-002); a carga inicial do banco precisa nascer da pesquisa validada |
 
+> **Atualização de 2026-12-12:** o modelo desta seção foi detalhado no
+> [dicionário de dados](DICIONARIO_DE_DADOS.md), que **resolve P2 e P3** e propõe caminho para P4 e P5.
+
 ## 4. Modelo de dados proposto para o MVP (mínimo, a validar)
 
 Escopo do MVP: 4 componentes, formativa, autoria, LGPD (roadmap, G1). Entram só as entidades que o MVP usa.

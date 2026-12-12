@@ -14,6 +14,7 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 
 ### Adicionado
 
+- **Dicionário de dados do projeto enfermagem (2026-12-12):** proposta de 31 tabelas do MVP em PostgreSQL 18, com retenção por tabela, regras de pseudonimização e decisões D1 a D10 (`docs/planejamento/DICIONARIO_DE_DADOS.md`). Nenhum banco foi criado.
 - **ADR-002 — EN_430 estacionado e foco no projeto enfermagem (2026-12-11):** o EN_430 permanece no
   ar, sem evolução funcional, e recebe só manutenção (vulnerabilidades, segurança, disponibilidade,
   privacidade e erro crítico); a elaboração (pesquisa, validação, design e aplicações Web com BMAD e
