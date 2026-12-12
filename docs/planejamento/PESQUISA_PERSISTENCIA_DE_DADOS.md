@@ -55,13 +55,13 @@ de WAL, que é outra configuração.
 Fonte: [Coolify — Backups](https://coolify.io/docs/databases/backups) e
 [Coolify — PostgreSQL](https://coolify.io/docs/databases/postgresql), consultadas em 2026-12-12.
 
-### 2.4 Ferramenta de migrations: sem recomendação firmada ⚪
+### 2.4 Ferramenta de migrations: testada em 2026-12-12 🟢 (ver resultado abaixo)
 Duas opções conhecidas para PHP: **Phinx** (adapter para PostgreSQL; exige PHP 8.1 ou superior no ramo 0.x)
 e **Doctrine Migrations** (linha 3.7 vista; depende do DBAL). **Não confirmei** a compatibilidade com
 PHP 8.6 nem o suporte ao PostgreSQL 18 de nenhuma das duas, e as fontes da busca eram listagens de pacotes.
 Fonte: [Phinx no GitHub](https://github.com/cakephp/phinx) e
 [Doctrine Migrations no Packagist](https://packagist.org/packages/doctrine/migrations).
-**Não decidir pela leitura.** Fazer o teste da seção 5 (passo 3) e escolher pelos critérios: roda em
+**Teste feito em 2026-12-12** (seção 7). Critérios do teste originais e escolher pelos critérios: roda em
 PHP 8.6, aplica e desfaz uma migration no PostgreSQL 18, funciona sem framework e é pequena. A terceira
 opção é um executor próprio de arquivos SQL numerados, que o projeto já pratica com `migrate.php`.
 
@@ -127,3 +127,32 @@ aprovação sua.
 | D3 | Bucket externo de backup | Provedor e custo (hoje não existe) |
 | D4 | Quem designa o DPO e valida a base legal para menores | Direção, ligada à Q1 e à Q2 |
 | D5 | Onde mora o código do enfermagem | Neste repositório ou em um novo (ADR-002, §5) |
+
+## 7. Resultado do teste das ferramentas de migrations (2026-12-12)
+
+Teste em PHP 8.6.0 e PostgreSQL 18.7, em banco descartável, com as mesmas migrations: duas simples (criar e
+alterar tabela) e o **SQL real da migration 0001** (várias instruções e uma função com `$$`).
+
+| Critério | Executor próprio | Phinx 0.16.12 | Doctrine Migrations 3.10.0 |
+|----------|:----------------:|:-------------:|:--------------------------:|
+| Instala em PHP 8.6 | não precisa (só PDO) | ✅ | ✅ |
+| Dependências | **nenhuma** (51 linhas) | 8 pastas de fornecedor, 6,8 MB | 6 pastas, 6,3 MB (inclui DBAL 4.6) |
+| Sobe e desce | ✅ | ✅ | ✅ |
+| **Roda o SQL real das 6 migrations** | ✅ nativo | ✅ via `execute()` | ❌ **falha**: "cannot insert multiple commands into a prepared statement" |
+| Verificação para o pipeline | `check` (saída 1 com pendente) | `status` (saída 3 com pendente, 0 em dia) | `up-to-date` (saída 1 com pendente, 0 em dia) |
+| Migration quebrada | reverte (transação por migration) | não testado | reverte todas (`all_or_nothing`) |
+| Manutenção | do projeto | de terceiros | de terceiros |
+
+**Leitura:** o esquema usa recursos nativos do PostgreSQL (função, gatilhos, coluna gerada, índice por
+expressão) que são melhores escritos em SQL puro. O Doctrine força dividir o SQL em instruções soltas, o que
+é frágil com funções. O Phinx funciona, mas acrescenta uma dependência de terceiros para fazer o que o
+executor próprio faz em 51 linhas. **Recomendação: executor próprio** (D2), com as ressalvas de que a
+equipe passa a manter esse código e de que ele não tem, hoje, trava contra execução concorrente
+(`pg_advisory_lock`) nem registro de soma de verificação do arquivo. Decisão final do mantenedor.
+
+### 7.1 Procedimento do `pdo_pgsql` — provado, com uma armadilha
+
+`docker-php-ext-install pdo_pgsql` com `libpq-dev` funciona em `php:8.6-cli`. **Armadilha:** remover o
+`libpq-dev` com `apt-get purge --auto-remove` leva junto o `libpq5` e a extensão deixa de carregar. É preciso
+`apt-mark manual libpq5` antes. Com isso, a imagem fica só com a biblioteca de execução. Falta passar o Trivy
+na imagem final do projeto (a imagem de teste não foi escaneada).
