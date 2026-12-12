@@ -1,10 +1,10 @@
 # Ficha da Matéria — 09 Nutrição e Dietética
 
 **Módulo:** II — Bases Técnicas e Assistência Clínica Geral · **CH:** 40h · **Itens-alvo:** 150
-**Status:** 🟦 Em pesquisa · **Data:** 2026-12-12 · **Fontes:** [`../fontes/README.md`](../fontes/README.md)
+**Status:** 🟪 Em revisão · **Data:** 2026-12-12 · **Fontes:** [`../fontes/README.md`](../fontes/README.md)
 
-> **Por que 🟦 e não 🟪:** os artefatos e o banco de imagens (RM-04) estão prontos, mas **falta o pacote de
-> validação**. Só passa a 🟪 com o pacote preparado.
+> **Por que 🟪 e não ✅:** artefatos, banco de imagens (RM-04) e pacote de validação estão prontos, mas o pacote
+> **não foi enviado** e **não há parecer humano**. A matéria só chega a ✅ com o parecer registrado.
 
 ---
 
@@ -126,5 +126,5 @@ e do médico**, com base em F1, F2 e F5. O quadro está na [`matriz_competencias
 - [x] 150 itens-alvo especificados.
 - [x] Riscos de desatualização anotados.
 - [x] Banco de imagens (RM-04): 10 figuras próprias.
-- [ ] Pacote de validação. **Pendente.**
+- [x] Pacote de validação preparado (**não enviado**).
 - [ ] Parecer humano. **Pendente.**

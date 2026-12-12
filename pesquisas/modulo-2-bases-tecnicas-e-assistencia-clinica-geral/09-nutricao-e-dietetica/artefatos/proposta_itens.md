@@ -1,6 +1,6 @@
 # Proposta de Itens — 09 Nutrição e Dietética
 
-**Total:** 150 itens únicos · **Status:** especificação 🟦 (revisão humana pendente; **nenhum item redigido**)
+**Total:** 150 itens únicos · **Status:** especificação 🟪 (revisão humana pendente; **nenhum item redigido**)
 **Regra:** nenhum item exige prescrever dieta, escolher fórmula, alterar consistência, passar sonda, alterar a
 velocidade da infusão sem autorização, instalar TNP ou decidir conduta clínica (matriz §5). **Nenhum item traz número
 de norma não confirmada** (F3, F10, F13 e F14 ficam fora).

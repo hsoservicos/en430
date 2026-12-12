@@ -8,7 +8,7 @@
 | Prioridade | Média |
 | Cobertura atual no projeto | 🟡 pesquisa e especificação; nenhum item redigido |
 | Pré-requisitos | 01, 07, 08 |
-| Status | 🟦 Em pesquisa (artefatos e banco de imagens prontos; falta o pacote de validação) |
+| Status | 🟪 Em revisão (artefatos, imagens e pacote de validação prontos; pacote **não enviado**, sem parecer humano) |
 
 ## 1. Escopo na ementa
 
@@ -57,6 +57,8 @@ enfermagem** (administração, cuidados, monitorização) e o que é da nutricio
 - [x] `artefatos/matriz_competencias.md`
 - [x] `artefatos/proposta_itens.md` — 150 itens.
 - [x] `artefatos/proposta_materiais.md` — tabela de dietas e fluxo de TNE.
+- [x] `imagens/` — banco de imagens (RM-04), 10 figuras próprias.
+- [x] `validacao/README.md` — pacote de revisão técnica e pedagógica (**não enviado**).
 
 ## 6. Critérios de conclusão
 
@@ -69,7 +71,8 @@ enfermagem** (administração, cuidados, monitorização) e o que é da nutricio
 - [x] Riscos de desatualização anotados.
 - [x] Registro e `PROGRESSO.md` atualizados.
 - [x] Banco de imagens (RM-04) — [`imagens/`](imagens/README.md), 10 figuras próprias.
-- [ ] Pacote de validação — **pendente**.
+- [x] Pacote de validação — [`validacao/`](validacao/README.md), preparado e **não enviado**.
+- [ ] Parecer humano — **pendente**.
 
 ## 7. Registro de execução
 
@@ -78,3 +81,4 @@ enfermagem** (administração, cuidados, monitorização) e o que é da nutricio
 | 2026-11-21 | Ficha criada | Escopo proposto; aguardando confirmação para iniciar a pesquisa |
 | 2026-12-12 | Pesquisa | 14 fontes (textos da RDC 503/2021, da Norma do COFEN 453/2014, do Voto 075/2021 e da Nota Técnica 165/2026 do CFN lidos); ficha, mapa (9 unidades, 40 h), matriz com quadro "quem faz o quê", proposta de 150 itens (Aplicar + Analisar 41,3%) e de materiais. **Achados:** a RDC 503 atribui a administração da NE ao **enfermeiro** (o técnico atua por delegação), o que corrige a leitura solta "técnico administra"; a Portaria 272/1998 (TNP) tem situação incerta; a Norma do COFEN cita a RDC 63/2000 já revogada. Status ⬜ → 🟦 (não sobe a 🟪 sem imagens). Sem 🟢 |
 | 2026-12-12 | Imagens | Banco criado: 10 figuras próprias (U1 a U9), sem fotografias; duas fotos licenciadas de bomba enteral descartadas por marca em destaque; conferência com a RDC 503 corrigiu a figura da U8 (art. 268). Status segue 🟦: falta o pacote de validação |
+| 2026-12-12 | Pacote de validação | `validacao/README.md` preparado (artefatos, imagens e fontes; perguntas para enfermeiro de terapia nutricional, nutricionista e educador), **não enviado**. Status 🟦 → 🟪 (critério: artefatos + banco de imagens + pacote); sem parecer humano, sem ✅ |

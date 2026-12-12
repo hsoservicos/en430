@@ -1,6 +1,6 @@
 # Proposta de Materiais — 09 Nutrição e Dietética
 
-**Status:** 🟦 · **Data:** 2026-12-12
+**Status:** 🟪 · **Data:** 2026-12-12
 **Regra:** todo material cita a fonte e a data de consulta; nenhuma figura de terceiros é reproduzida (RM-02 §5).
 Ilustração (RM-04): banco em [`../imagens/README.md`](../imagens/README.md), 10 figuras próprias (§8).
 
@@ -92,7 +92,7 @@ carência hídrica no idoso (1); aceitação baixa de dieta (1).
 ## 7. Pendências
 
 1. ~~**Banco de imagens (RM-04):**~~ criado em 2026-12-12 (10 figuras próprias, sem revisão humana).
-2. **Pacote de validação:** a preparar, com **nutricionista e enfermeiro de terapia nutricional**.
+2. ~~**Pacote de validação**~~ preparado em [`../validacao/`](../validacao/README.md) (**não enviado**); exige **nutricionista e enfermeiro de terapia nutricional**.
 3. Responder as **seis perguntas** da ficha §8.
 4. Abrir a **RDC de restabelecimento da Portaria 272/1998** e a **diretriz BRASPEN**; conferir alterações da **RDC 503**.
 5. Definir o **modelo de relato** (SBAR simples) com o revisor.

@@ -1,6 +1,6 @@
 # Matriz de Competências — 09 Nutrição e Dietética
 
-**Status:** 🟦 · **Data:** 2026-12-12 · **Competência geral:** ver [`ficha_materia.md`](ficha_materia.md) §1
+**Status:** 🟪 · **Data:** 2026-12-12 · **Competência geral:** ver [`ficha_materia.md`](ficha_materia.md) §1
 
 ---
 
